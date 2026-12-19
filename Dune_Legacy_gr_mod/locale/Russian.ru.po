@@ -1397,7 +1397,7 @@ msgstr "Нет доступных карт"
 #: src/MapEditor/MapEditor.cpp:132 src/MapEditor/MapEditorInterface.cpp:103
 #: src/MapEditor/NewMapWindow.cpp:58
 msgid "New Map"
-msgstr "Новая карта"
+msgstr "New Map"
 
 #: src/MapEditor/MapEditorInterface.cpp:96
 msgid "Leave Mapeditor"
@@ -2612,4 +2612,51 @@ msgstr "Дефицит"
 msgid "Charging"
 msgstr "Скорость заряда"
 
+msgid "Salvo"
+msgstr "Залп"
 
+msgid "Use all ready targeted palace abilities at once: click the centre of the area, the targets are spread around it"
+msgstr "Применить сразу все готовые прицельные абилки дворцов: укажите центр области, цели распределятся вокруг него"
+
+
+msgid "Automatic save failed!"
+msgstr "Не удалось сохранить карту автоматически!"
+
+msgid "Map saved automatically"
+msgstr "Карта сохранена автоматически"
+
+msgid "Cannot save the map!"
+msgstr "Не удалось сохранить карту!"
+
+msgid "The map cannot be played"
+msgstr "Карту нельзя запустить"
+
+msgid "Test"
+msgstr "Тест"
+
+msgid "Play this map now. You get the house selected on the right, the computer plays the others. Game options: the last used ones."
+msgstr "Сразу сыграть на этой карте. Вы играете за дом, выбранный справа, за остальных играет компьютер. Параметры игры берутся последние использованные."
+
+msgid "Selected"
+msgstr "Выбрано"
+
+msgid "Different"
+msgstr "Разные"
+
+msgid "Maps in the folder of the game"
+msgstr "Карты из папки игры"
+
+msgid "Auto"
+msgstr "Авто"
+
+msgid "Automatic saves of the map editor"
+msgstr "Автосохранения редактора карт"
+
+msgid "Another random seed"
+msgstr "Другое случайное число"
+
+msgid "Show more units"
+msgstr "Показать другие юниты"
+
+msgid "Page"
+msgstr "Страница"
