@@ -1,0 +1,2615 @@
+# German translations for dunelegacy package.
+# Copyright (C) 2012 THE dunelegacy'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the dunelegacy package.
+# Richard Schaller <richard.schaller@gmx.de>, 2012.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dunelegacy 0.96.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2013-02-17 01:13+0100\n"
+"PO-Revision-Date: 2026-11-28 15:00+0300\n"
+"Last-Translator: Richard Schaller <richard.schaller@gmx.de>\n"
+"Language-Team: Russian <>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: include/GUI/ObjectInterfaces/BuilderInterface.h:46
+#: include/GUI/ObjectInterfaces/BuilderInterface.h:52
+msgid "Upgrade"
+msgstr "Улучшить"
+
+#: include/GUI/ObjectInterfaces/BuilderInterface.h:49
+msgid "Upgrade this structure (Hotkey: U)"
+msgstr "Улучшить это здание (клавиша: U)"
+
+#: include/GUI/ObjectInterfaces/DefaultStructureInterface.h:47
+msgid "Repair this structure (Hotkey: R)"
+msgstr "Отремонтировать это здание (клавиша: R)"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:68
+#: include/GUI/ObjectInterfaces/UnitInterface.h:55
+msgid "Move to a position (Hotkey: M)"
+msgstr "Переместиться в указанную точку (клавиша: M)"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:76
+#: include/GUI/ObjectInterfaces/UnitInterface.h:63
+msgid "Attack a unit, structure or position (Hotkey: A)"
+msgstr "Атаковать юнит, здание или точку (клавиша: A)"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:84
+#: include/GUI/ObjectInterfaces/UnitInterface.h:71
+msgid "Capture a building (Hotkey: C)"
+msgstr "Захватить здание (клавиша: C)"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:94
+#: include/GUI/ObjectInterfaces/UnitInterface.h:82
+msgid "Return harvester to refinery (Hotkey: R)"
+msgstr "Вернуть харвестер на переработку (клавиша: R)"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:101
+#: include/GUI/ObjectInterfaces/UnitInterface.h:90
+msgid "Build a new construction yard"
+msgstr "Развернуть новый строительный двор"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:108
+#: include/GUI/ObjectInterfaces/UnitInterface.h:98
+msgid "Self-destruct this unit"
+msgstr "Самоуничтожить этот юнит"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:116
+#: include/GUI/ObjectInterfaces/UnitInterface.h:107
+msgid "Guard"
+msgstr "Охрана"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:118
+#: include/GUI/ObjectInterfaces/UnitInterface.h:109
+msgid "Unit will not move from location"
+msgstr "Юнит не будет покидать эту позицию"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:125
+#: include/GUI/ObjectInterfaces/UnitInterface.h:116
+msgid "Area Guard"
+msgstr "Охрана района"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:127
+#: include/GUI/ObjectInterfaces/UnitInterface.h:118
+msgid "Unit will engage any unit within guard range"
+msgstr "Юнит будет атаковать любого противника в радиусе охраны"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:134
+#: include/GUI/ObjectInterfaces/UnitInterface.h:125
+msgid "Stop"
+msgstr "Стоп"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:136
+#: include/GUI/ObjectInterfaces/UnitInterface.h:127
+msgid "Unit will not move, nor attack"
+msgstr "Юнит не будет двигаться и атаковать"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:143
+#: include/GUI/ObjectInterfaces/UnitInterface.h:134
+msgid "Ambush"
+msgstr "Засада"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:145
+#: include/GUI/ObjectInterfaces/UnitInterface.h:136
+msgid "Unit will not move until enemy unit spotted"
+msgstr "Юнит не будет двигаться, пока не обнаружит противника"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:152
+#: include/GUI/ObjectInterfaces/UnitInterface.h:143
+msgid "Hunt"
+msgstr "Охота"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h:154
+#: include/GUI/ObjectInterfaces/UnitInterface.h:145
+msgid "Unit will immediately start to engage an enemy unit"
+msgstr "Юнит немедленно начнёт атаковать противника"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h
+#: include/GUI/ObjectInterfaces/UnitInterface.h
+msgid "Scout"
+msgstr "Разведка"
+
+#: include/GUI/ObjectInterfaces/MultiUnitInterface.h
+#: include/GUI/ObjectInterfaces/UnitInterface.h
+msgid "Unit will explore nearby areas and engage visible enemies"
+msgstr "Юнит будет разведывать окрестности и атаковать обнаруженных противников"
+
+#: include/GUI/ObjectInterfaces/PalaceInterface.h:49
+msgid "READY"
+msgstr "ГОТОВ"
+
+#: include/GUI/ObjectInterfaces/RefineryAndSiloInterface.h:69
+msgid "Capacity"
+msgstr "Вместимость"
+
+#: include/GUI/ObjectInterfaces/RefineryAndSiloInterface.h:70
+msgid "Stored"
+msgstr "Запас"
+
+#: include/GUI/ObjectInterfaces/WindTrapInterface.h:69
+msgid "Required"
+msgstr "Требуется"
+
+#: include/GUI/ObjectInterfaces/WindTrapInterface.h:70
+msgid "Produced"
+msgstr "Произведено"
+
+#: include/GUI/ObjectInterfaces/SpiceTrapInterface.h:93
+msgid "Spice production"
+msgstr "Спайс"
+
+#: include/GUI/ObjectInterfaces/SpiceTrapInterface.h:94
+msgid " cr/sec"
+msgstr " кр/сек"
+
+#: src/Choam.cpp:114
+msgid "New Starport prices"
+msgstr "Новые цены космопорта"
+
+#: src/CutScenes/Finale.cpp:122 src/CutScenes/Intro.cpp:137
+#: src/CutScenes/Meanwhile.cpp:51 src/FileClasses/GFXManager.cpp:89
+#: src/FileClasses/GFXManager.cpp:90 src/FileClasses/GFXManager.cpp:94
+#: src/FileClasses/GFXManager.cpp:98 src/FileClasses/GFXManager.cpp:99
+#: src/FileClasses/GFXManager.cpp:106 src/FileClasses/GFXManager.cpp:107
+#: src/FileClasses/GFXManager.cpp:666 src/FileClasses/GFXManager.cpp:667
+#: src/FileClasses/PictureFactory.cpp:202
+#: src/FileClasses/PictureFactory.cpp:203 src/FileClasses/TextManager.cpp:51
+#: src/FileClasses/TextManager.cpp:52 src/FileClasses/TextManager.cpp:53
+#: src/FileClasses/TextManager.cpp:54 src/FileClasses/TextManager.cpp:58
+#: src/FileClasses/TextManager.cpp:59 src/FileClasses/TextManager.cpp:60
+#: src/main.cpp:501 src/Menu/MapChoice.cpp:429
+msgid "LanguageFileExtension"
+msgstr "ENG"
+
+#: src/FileClasses/FileManager.cpp:108
+msgid "LanguagePakFiles"
+msgstr "ENGLISH.PAK,HARK.PAK,ATRE.PAK,ORDOS.PAK"
+
+#: src/FileClasses/TextManager.cpp:78
+msgid "@TEXTH.ENG|0#Description of House Harkonnen"
+msgstr "@TEXTH.ENG|0"
+
+#: src/FileClasses/TextManager.cpp:79
+msgid "@TEXTH.ENG|4#Description of Harkonnen mission 1"
+msgstr "@TEXTH.ENG|4"
+
+#: src/FileClasses/TextManager.cpp:80
+msgid "@TEXTH.ENG|8#Description of Harkonnen mission 2"
+msgstr "@TEXTH.ENG|8"
+
+#: src/FileClasses/TextManager.cpp:81
+msgid "@TEXTH.ENG|12#Description of Harkonnen mission 3"
+msgstr "@TEXTH.ENG|12"
+
+#: src/FileClasses/TextManager.cpp:82
+msgid "@TEXTH.ENG|16#Description of Harkonnen mission 4"
+msgstr "@TEXTH.ENG|16"
+
+#: src/FileClasses/TextManager.cpp:83
+msgid "@TEXTH.ENG|20#Description of Harkonnen mission 5"
+msgstr "@TEXTH.ENG|20"
+
+#: src/FileClasses/TextManager.cpp:84
+msgid "@TEXTH.ENG|24#Description of Harkonnen mission 6"
+msgstr "@TEXTH.ENG|24"
+
+#: src/FileClasses/TextManager.cpp:85
+msgid "@TEXTH.ENG|28#Description of Harkonnen mission 7"
+msgstr "@TEXTH.ENG|28"
+
+#: src/FileClasses/TextManager.cpp:86
+msgid "@TEXTH.ENG|32#Description of Harkonnen mission 8"
+msgstr "@TEXTH.ENG|32"
+
+#: src/FileClasses/TextManager.cpp:87
+msgid "@TEXTH.ENG|36#Description of Harkonnen mission 9"
+msgstr "@TEXTH.ENG|36"
+
+#: src/FileClasses/TextManager.cpp:94
+msgid "@TEXTH.ENG|5#Winning text of Harkonnen mission 1"
+msgstr "@TEXTH.ENG|5"
+
+#: src/FileClasses/TextManager.cpp:95
+msgid "@TEXTH.ENG|9#Winning text of Harkonnen mission 2"
+msgstr "@TEXTH.ENG|9"
+
+#: src/FileClasses/TextManager.cpp:96
+msgid "@TEXTH.ENG|13#Winning text of Harkonnen mission 3"
+msgstr "@TEXTH.ENG|13"
+
+#: src/FileClasses/TextManager.cpp:97
+msgid "@TEXTH.ENG|17#Winning text of Harkonnen mission 4"
+msgstr "@TEXTH.ENG|17"
+
+#: src/FileClasses/TextManager.cpp:98
+msgid "@TEXTH.ENG|21#Winning text of Harkonnen mission 5"
+msgstr "@TEXTH.ENG|21"
+
+#: src/FileClasses/TextManager.cpp:99
+msgid "@TEXTH.ENG|25#Winning text of Harkonnen mission 6"
+msgstr "@TEXTH.ENG|25"
+
+#: src/FileClasses/TextManager.cpp:100
+msgid "@TEXTH.ENG|29#Winning text of Harkonnen mission 7"
+msgstr "@TEXTH.ENG|29"
+
+#: src/FileClasses/TextManager.cpp:101
+msgid "@TEXTH.ENG|33#Winning text of Harkonnen mission 8"
+msgstr "@TEXTH.ENG|33"
+
+#: src/FileClasses/TextManager.cpp:102
+msgid "@TEXTH.ENG|37#Winning text of Harkonnen mission 9"
+msgstr "@TEXTH.ENG|37"
+
+#: src/FileClasses/TextManager.cpp:109
+msgid "@TEXTH.ENG|6#Losing text of Harkonnen mission 1"
+msgstr "@TEXTH.ENG|6"
+
+#: src/FileClasses/TextManager.cpp:110
+msgid "@TEXTH.ENG|10#Losing text of Harkonnen mission 2"
+msgstr "@TEXTH.ENG|10"
+
+#: src/FileClasses/TextManager.cpp:111
+msgid "@TEXTH.ENG|14#Losing text of Harkonnen mission 3"
+msgstr "@TEXTH.ENG|14"
+
+#: src/FileClasses/TextManager.cpp:112
+msgid "@TEXTH.ENG|18#Losing text of Harkonnen mission 4"
+msgstr "@TEXTH.ENG|18"
+
+#: src/FileClasses/TextManager.cpp:113
+msgid "@TEXTH.ENG|22#Losing text of Harkonnen mission 5"
+msgstr "@TEXTH.ENG|22"
+
+#: src/FileClasses/TextManager.cpp:114
+msgid "@TEXTH.ENG|26#Losing text of Harkonnen mission 6"
+msgstr "@TEXTH.ENG|26"
+
+#: src/FileClasses/TextManager.cpp:115
+msgid "@TEXTH.ENG|30#Losing text of Harkonnen mission 7"
+msgstr "@TEXTH.ENG|30"
+
+#: src/FileClasses/TextManager.cpp:116
+msgid "@TEXTH.ENG|34#Losing text of Harkonnen mission 8"
+msgstr "@TEXTH.ENG|34"
+
+#: src/FileClasses/TextManager.cpp:117
+msgid "@TEXTH.ENG|38#Losing text of Harkonnen mission 9"
+msgstr "@TEXTH.ENG|38"
+
+#: src/FileClasses/TextManager.cpp:124
+msgid "@TEXTH.ENG|7#Advice text for Harkonnen mission 1"
+msgstr "@TEXTH.ENG|7"
+
+#: src/FileClasses/TextManager.cpp:125
+msgid "@TEXTH.ENG|11#Advice text for Harkonnen mission 2"
+msgstr "@TEXTH.ENG|11"
+
+#: src/FileClasses/TextManager.cpp:126
+msgid "@TEXTH.ENG|15#Advice text for Harkonnen mission 3"
+msgstr "@TEXTH.ENG|15"
+
+#: src/FileClasses/TextManager.cpp:127
+msgid "@TEXTH.ENG|19#Advice text for Harkonnen mission 4"
+msgstr "@TEXTH.ENG|19"
+
+#: src/FileClasses/TextManager.cpp:128
+msgid "@TEXTH.ENG|23#Advice text for Harkonnen mission 5"
+msgstr "@TEXTH.ENG|23"
+
+#: src/FileClasses/TextManager.cpp:129
+msgid "@TEXTH.ENG|27#Advice text for Harkonnen mission 6"
+msgstr "@TEXTH.ENG|27"
+
+#: src/FileClasses/TextManager.cpp:130
+msgid "@TEXTH.ENG|31#Advice text for Harkonnen mission 7"
+msgstr "@TEXTH.ENG|31"
+
+#: src/FileClasses/TextManager.cpp:131
+msgid "@TEXTH.ENG|35#Advice text for Harkonnen mission 8"
+msgstr "@TEXTH.ENG|35"
+
+#: src/FileClasses/TextManager.cpp:132
+msgid "@TEXTH.ENG|39#Advice text for Harkonnen mission 9"
+msgstr "@TEXTH.ENG|39"
+
+#: src/FileClasses/TextManager.cpp:147
+msgid "@TEXTA.ENG|0#Description of House Atreides"
+msgstr "@TEXTA.ENG|0"
+
+#: src/FileClasses/TextManager.cpp:148
+msgid "@TEXTA.ENG|4#Description of Atreides mission 1"
+msgstr "@TEXTA.ENG|4"
+
+#: src/FileClasses/TextManager.cpp:149
+msgid "@TEXTA.ENG|8#Description of Atreides mission 2"
+msgstr "@TEXTA.ENG|8"
+
+#: src/FileClasses/TextManager.cpp:150
+msgid "@TEXTA.ENG|12#Description of Atreides mission 3"
+msgstr "@TEXTA.ENG|12"
+
+#: src/FileClasses/TextManager.cpp:151
+msgid "@TEXTA.ENG|16#Description of Atreides mission 4"
+msgstr "@TEXTA.ENG|16"
+
+#: src/FileClasses/TextManager.cpp:152
+msgid "@TEXTA.ENG|20#Description of Atreides mission 5"
+msgstr "@TEXTA.ENG|20"
+
+#: src/FileClasses/TextManager.cpp:153
+msgid "@TEXTA.ENG|24#Description of Atreides mission 6"
+msgstr "@TEXTA.ENG|24"
+
+#: src/FileClasses/TextManager.cpp:154
+msgid "@TEXTA.ENG|28#Description of Atreides mission 7"
+msgstr "@TEXTA.ENG|28"
+
+#: src/FileClasses/TextManager.cpp:155
+msgid "@TEXTA.ENG|32#Description of Atreides mission 8"
+msgstr "@TEXTA.ENG|32"
+
+#: src/FileClasses/TextManager.cpp:156
+msgid "@TEXTA.ENG|36#Description of Atreides mission 9"
+msgstr "@TEXTA.ENG|36"
+
+#: src/FileClasses/TextManager.cpp:163
+msgid "@TEXTA.ENG|5#Winning text of Atreides mission 1"
+msgstr "@TEXTA.ENG|5"
+
+#: src/FileClasses/TextManager.cpp:164
+msgid "@TEXTA.ENG|9#Winning text of Atreides mission 2"
+msgstr "@TEXTA.ENG|9"
+
+#: src/FileClasses/TextManager.cpp:165
+msgid "@TEXTA.ENG|13#Winning text of Atreides mission 3"
+msgstr "@TEXTA.ENG|13"
+
+#: src/FileClasses/TextManager.cpp:166
+msgid "@TEXTA.ENG|17#Winning text of Atreides mission 4"
+msgstr "@TEXTA.ENG|17"
+
+#: src/FileClasses/TextManager.cpp:167
+msgid "@TEXTA.ENG|21#Winning text of Atreides mission 5"
+msgstr "@TEXTA.ENG|21"
+
+#: src/FileClasses/TextManager.cpp:168
+msgid "@TEXTA.ENG|25#Winning text of Atreides mission 6"
+msgstr "@TEXTA.ENG|25"
+
+#: src/FileClasses/TextManager.cpp:169
+msgid "@TEXTA.ENG|29#Winning text of Atreides mission 7"
+msgstr "@TEXTA.ENG|29"
+
+#: src/FileClasses/TextManager.cpp:170
+msgid "@TEXTA.ENG|33#Winning text of Atreides mission 8"
+msgstr "@TEXTA.ENG|33"
+
+#: src/FileClasses/TextManager.cpp:171
+msgid "@TEXTA.ENG|37#Winning text of Atreides mission 9"
+msgstr "@TEXTA.ENG|37"
+
+#: src/FileClasses/TextManager.cpp:178
+msgid "@TEXTA.ENG|6#Losing text of Atreides mission 1"
+msgstr "@TEXTA.ENG|6"
+
+#: src/FileClasses/TextManager.cpp:179
+msgid "@TEXTA.ENG|10#Losing text of Atreides mission 2"
+msgstr "@TEXTA.ENG|10"
+
+#: src/FileClasses/TextManager.cpp:180
+msgid "@TEXTA.ENG|14#Losing text of Atreides mission 3"
+msgstr "@TEXTA.ENG|14"
+
+#: src/FileClasses/TextManager.cpp:181
+msgid "@TEXTA.ENG|18#Losing text of Atreides mission 4"
+msgstr "@TEXTA.ENG|18"
+
+#: src/FileClasses/TextManager.cpp:182
+msgid "@TEXTA.ENG|22#Losing text of Atreides mission 5"
+msgstr "@TEXTA.ENG|22"
+
+#: src/FileClasses/TextManager.cpp:183
+msgid "@TEXTA.ENG|26#Losing text of Atreides mission 6"
+msgstr "@TEXTA.ENG|26"
+
+#: src/FileClasses/TextManager.cpp:184
+msgid "@TEXTA.ENG|30#Losing text of Atreides mission 7"
+msgstr "@TEXTA.ENG|30"
+
+#: src/FileClasses/TextManager.cpp:185
+msgid "@TEXTA.ENG|34#Losing text of Atreides mission 8"
+msgstr "@TEXTA.ENG|34"
+
+#: src/FileClasses/TextManager.cpp:186
+msgid "@TEXTA.ENG|38#Losing text of Atreides mission 9"
+msgstr "@TEXTA.ENG|38"
+
+#: src/FileClasses/TextManager.cpp:193
+msgid "@TEXTA.ENG|7#Advice text for Atreides mission 1"
+msgstr "@TEXTA.ENG|7"
+
+#: src/FileClasses/TextManager.cpp:194
+msgid "@TEXTA.ENG|11#Advice text for Atreides mission 2"
+msgstr "@TEXTA.ENG|11"
+
+#: src/FileClasses/TextManager.cpp:195
+msgid "@TEXTA.ENG|15#Advice text for Atreides mission 3"
+msgstr "@TEXTA.ENG|15"
+
+#: src/FileClasses/TextManager.cpp:196
+msgid "@TEXTA.ENG|19#Advice text for Atreides mission 4"
+msgstr "@TEXTA.ENG|19"
+
+#: src/FileClasses/TextManager.cpp:197
+msgid "@TEXTA.ENG|23#Advice text for Atreides mission 5"
+msgstr "@TEXTA.ENG|23"
+
+#: src/FileClasses/TextManager.cpp:198
+msgid "@TEXTA.ENG|27#Advice text for Atreides mission 6"
+msgstr "@TEXTA.ENG|27"
+
+#: src/FileClasses/TextManager.cpp:199
+msgid "@TEXTA.ENG|31#Advice text for Atreides mission 7"
+msgstr "@TEXTA.ENG|31"
+
+#: src/FileClasses/TextManager.cpp:200
+msgid "@TEXTA.ENG|35#Advice text for Atreides mission 8"
+msgstr "@TEXTA.ENG|35"
+
+#: src/FileClasses/TextManager.cpp:201
+msgid "@TEXTA.ENG|39#Advice text for Atreides mission 9"
+msgstr "@TEXTA.ENG|39"
+
+#: src/FileClasses/TextManager.cpp:216
+msgid "@TEXTO.ENG|0#Description of House Ordos"
+msgstr "@TEXTO.ENG|0"
+
+#: src/FileClasses/TextManager.cpp:217
+msgid "@TEXTO.ENG|4#Description of Ordos mission 1"
+msgstr "@TEXTO.ENG|4"
+
+#: src/FileClasses/TextManager.cpp:218
+msgid "@TEXTO.ENG|8#Description of Ordos mission 2"
+msgstr "@TEXTO.ENG|8"
+
+#: src/FileClasses/TextManager.cpp:219
+msgid "@TEXTO.ENG|12#Description of Ordos mission 3"
+msgstr "@TEXTO.ENG|12"
+
+#: src/FileClasses/TextManager.cpp:220
+msgid "@TEXTO.ENG|16#Description of Ordos mission 4"
+msgstr "@TEXTO.ENG|16"
+
+#: src/FileClasses/TextManager.cpp:221
+msgid "@TEXTO.ENG|20#Description of Ordos mission 5"
+msgstr "@TEXTO.ENG|20"
+
+#: src/FileClasses/TextManager.cpp:222
+msgid "@TEXTO.ENG|24#Description of Ordos mission 6"
+msgstr "@TEXTO.ENG|24"
+
+#: src/FileClasses/TextManager.cpp:223
+msgid "@TEXTO.ENG|28#Description of Ordos mission 7"
+msgstr "@TEXTO.ENG|28"
+
+#: src/FileClasses/TextManager.cpp:224
+msgid "@TEXTO.ENG|32#Description of Ordos mission 8"
+msgstr "@TEXTO.ENG|32"
+
+#: src/FileClasses/TextManager.cpp:225
+msgid "@TEXTO.ENG|36#Description of Ordos mission 9"
+msgstr "@TEXTO.ENG|36"
+
+#: src/FileClasses/TextManager.cpp:232
+msgid "@TEXTO.ENG|5#Winning text of Ordos mission 1"
+msgstr "@TEXTO.ENG|5"
+
+#: src/FileClasses/TextManager.cpp:233
+msgid "@TEXTO.ENG|9#Winning text of Ordos mission 2"
+msgstr "@TEXTO.ENG|9"
+
+#: src/FileClasses/TextManager.cpp:234
+msgid "@TEXTO.ENG|13#Winning text of Ordos mission 3"
+msgstr "@TEXTO.ENG|13"
+
+#: src/FileClasses/TextManager.cpp:235
+msgid "@TEXTO.ENG|17#Winning text of Ordos mission 4"
+msgstr "@TEXTO.ENG|17"
+
+#: src/FileClasses/TextManager.cpp:236
+msgid "@TEXTO.ENG|21#Winning text of Ordos mission 5"
+msgstr "@TEXTO.ENG|21"
+
+#: src/FileClasses/TextManager.cpp:237
+msgid "@TEXTO.ENG|25#Winning text of Ordos mission 6"
+msgstr "@TEXTO.ENG|25"
+
+#: src/FileClasses/TextManager.cpp:238
+msgid "@TEXTO.ENG|29#Winning text of Ordos mission 7"
+msgstr "@TEXTO.ENG|29"
+
+#: src/FileClasses/TextManager.cpp:239
+msgid "@TEXTO.ENG|33#Winning text of Ordos mission 8"
+msgstr "@TEXTO.ENG|33"
+
+#: src/FileClasses/TextManager.cpp:240
+msgid "@TEXTO.ENG|37#Winning text of Ordos mission 9"
+msgstr "@TEXTO.ENG|37"
+
+#: src/FileClasses/TextManager.cpp:247
+msgid "@TEXTO.ENG|6#Losing text of Ordos mission 1"
+msgstr "@TEXTO.ENG|6"
+
+#: src/FileClasses/TextManager.cpp:248
+msgid "@TEXTO.ENG|10#Losing text of Ordos mission 2"
+msgstr "@TEXTO.ENG|10"
+
+#: src/FileClasses/TextManager.cpp:249
+msgid "@TEXTO.ENG|14#Losing text of Ordos mission 3"
+msgstr "@TEXTO.ENG|14"
+
+#: src/FileClasses/TextManager.cpp:250
+msgid "@TEXTO.ENG|18#Losing text of Ordos mission 4"
+msgstr "@TEXTO.ENG|18"
+
+#: src/FileClasses/TextManager.cpp:251
+msgid "@TEXTO.ENG|22#Losing text of Ordos mission 5"
+msgstr "@TEXTO.ENG|22"
+
+#: src/FileClasses/TextManager.cpp:252
+msgid "@TEXTO.ENG|26#Losing text of Ordos mission 6"
+msgstr "@TEXTO.ENG|26"
+
+#: src/FileClasses/TextManager.cpp:253
+msgid "@TEXTO.ENG|30#Losing text of Ordos mission 7"
+msgstr "@TEXTO.ENG|30"
+
+#: src/FileClasses/TextManager.cpp:254
+msgid "@TEXTO.ENG|34#Losing text of Ordos mission 8"
+msgstr "@TEXTO.ENG|34"
+
+#: src/FileClasses/TextManager.cpp:255
+msgid "@TEXTO.ENG|38#Losing text of Ordos mission 9"
+msgstr "@TEXTO.ENG|38"
+
+#: src/FileClasses/TextManager.cpp:262
+msgid "@TEXTO.ENG|7#Advice text for Ordos mission 1"
+msgstr "@TEXTO.ENG|7"
+
+#: src/FileClasses/TextManager.cpp:263
+msgid "@TEXTO.ENG|11#Advice text for Ordos mission 2"
+msgstr "@TEXTO.ENG|11"
+
+#: src/FileClasses/TextManager.cpp:264
+msgid "@TEXTO.ENG|15#Advice text for Ordos mission 3"
+msgstr "@TEXTO.ENG|15"
+
+#: src/FileClasses/TextManager.cpp:265
+msgid "@TEXTO.ENG|19#Advice text for Ordos mission 4"
+msgstr "@TEXTO.ENG|19"
+
+#: src/FileClasses/TextManager.cpp:266
+msgid "@TEXTO.ENG|23#Advice text for Ordos mission 5"
+msgstr "@TEXTO.ENG|23"
+
+#: src/FileClasses/TextManager.cpp:267
+msgid "@TEXTO.ENG|27#Advice text for Ordos mission 6"
+msgstr "@TEXTO.ENG|27"
+
+#: src/FileClasses/TextManager.cpp:268
+msgid "@TEXTO.ENG|31#Advice text for Ordos mission 7"
+msgstr "@TEXTO.ENG|31"
+
+#: src/FileClasses/TextManager.cpp:269
+msgid "@TEXTO.ENG|35#Advice text for Ordos mission 8"
+msgstr "@TEXTO.ENG|35"
+
+#: src/FileClasses/TextManager.cpp:270
+msgid "@TEXTO.ENG|39#Advice text for Ordos mission 9"
+msgstr "@TEXTO.ENG|39"
+
+#: src/FileClasses/TextManager.cpp:285
+msgid "House Fremen\n"
+"Arrakis, the home planet of House Fremen, is one giant sand desert. Perfectly adapted to the warm, dry climate, the Fremen have huge advantage in defending their planet."
+msgstr "Дом Фременов:\n"
+"Арракис, родная планета Фременов, представляет собой одну огромную песчаную пустыню. Идеально приспособленные к жаркому и сухому климату, Фремены получают огромное преимущество при защите своей планеты."
+
+#: src/FileClasses/TextManager.cpp:286
+msgid "@TEXTA.ENG|4|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 1"
+msgstr "@TEXTA.ENG|4|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:287
+msgid "@TEXTA.ENG|8|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 2"
+msgstr "@TEXTA.ENG|8|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:288
+msgid "@TEXTA.ENG|12|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 3"
+msgstr "@TEXTA.ENG|12|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:289
+msgid "@TEXTA.ENG|16|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 4"
+msgstr "@TEXTA.ENG|16|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:290
+msgid "@TEXTA.ENG|20|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 5"
+msgstr "@TEXTA.ENG|20|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:291
+msgid "@TEXTA.ENG|24|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 6"
+msgstr "@TEXTA.ENG|24|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:292
+msgid "@TEXTA.ENG|28|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 7"
+msgstr "@TEXTA.ENG|28|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:293
+msgid "@TEXTA.ENG|32|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Description of Fremen mission 8"
+msgstr "@TEXTA.ENG|32|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:294
+msgid "@TEXTA.ENG|36|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary|remaining Ordos and Harkonnen troops->remaining Ordos, Mercenary and Harkonnen troops#Description of Fremen mission 9"
+msgstr "@TEXTA.ENG|36|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary|remaining Ordos and Harkonnen troops->remaining Ordos, Mercenary and Harkonnen troops"
+
+#: src/FileClasses/TextManager.cpp:301
+msgid "@TEXTA.ENG|5|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 1"
+msgstr "@TEXTA.ENG|5|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:302
+msgid "@TEXTA.ENG|9|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 2"
+msgstr "@TEXTA.ENG|9|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:303
+msgid "@TEXTA.ENG|13|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 3"
+msgstr "@TEXTA.ENG|13|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:304
+msgid "@TEXTA.ENG|17|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 4"
+msgstr "@TEXTA.ENG|17|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:305
+msgid "@TEXTA.ENG|21|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 5"
+msgstr "@TEXTA.ENG|21|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:306
+msgid "@TEXTA.ENG|25|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 6"
+msgstr "@TEXTA.ENG|25|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:307
+msgid "@TEXTA.ENG|29|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 7"
+msgstr "@TEXTA.ENG|29|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:308
+msgid "@TEXTA.ENG|33|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 8"
+msgstr "@TEXTA.ENG|33|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:309
+msgid "@TEXTA.ENG|37|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Winning text of Fremen mission 9"
+msgstr "@TEXTA.ENG|37|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:316
+msgid "@TEXTA.ENG|6|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 1"
+msgstr "@TEXTA.ENG|6|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:317
+msgid "@TEXTA.ENG|10|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 2"
+msgstr "@TEXTA.ENG|10|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:318
+msgid "@TEXTA.ENG|14|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 3"
+msgstr "@TEXTA.ENG|14|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:319
+msgid "@TEXTA.ENG|18|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 4"
+msgstr "@TEXTA.ENG|18|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:320
+msgid "@TEXTA.ENG|22|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 5"
+msgstr "@TEXTA.ENG|22|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:321
+msgid "@TEXTA.ENG|26|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 6"
+msgstr "@TEXTA.ENG|26|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:322
+msgid "@TEXTA.ENG|30|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 7"
+msgstr "@TEXTA.ENG|30|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:323
+msgid "@TEXTA.ENG|34|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 8"
+msgstr "@TEXTA.ENG|34|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:324
+msgid "@TEXTA.ENG|38|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Losing text of Fremen mission 9"
+msgstr "@TEXTA.ENG|38|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:331
+msgid "@TEXTA.ENG|7|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 1"
+msgstr "@TEXTA.ENG|7|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:332
+msgid "@TEXTA.ENG|11|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 2"
+msgstr "@TEXTA.ENG|11|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:333
+msgid "@TEXTA.ENG|15|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 3"
+msgstr "@TEXTA.ENG|15|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:334
+msgid "@TEXTA.ENG|19|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 4"
+msgstr "@TEXTA.ENG|19|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:335
+msgid "@TEXTA.ENG|23|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 5"
+msgstr "@TEXTA.ENG|23|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:336
+msgid "@TEXTA.ENG|27|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 6"
+msgstr "@TEXTA.ENG|27|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:337
+msgid "@TEXTA.ENG|31|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 7"
+msgstr "@TEXTA.ENG|31|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:338
+msgid "@TEXTA.ENG|35|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 8"
+msgstr "@TEXTA.ENG|35|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:339
+msgid "@TEXTA.ENG|39|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary#Advice text for Fremen mission 9"
+msgstr "@TEXTA.ENG|39|Atreides->Fremen|Ordos->Corrino|Harkonnen->Mercenary"
+
+#: src/FileClasses/TextManager.cpp:354
+msgid "House Corrino\n"
+"Originating from an forgotten planet, House Corrino has moved from planet to planet since then. Conquering foreign planets has specialized their combat skills which got them a reputation of being cruel."
+msgstr "Дом Коррино:\n"
+"Происходящий с давно забытой планеты, Дом Коррино с тех пор перемещается с мира на мир. Завоевание чужих планет отточило его боевые навыки и принесло ему репутацию жестокого Дома."
+
+#: src/FileClasses/TextManager.cpp:355
+msgid "@TEXTH.ENG|4|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 1"
+msgstr "@TEXTH.ENG|4|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:356
+msgid "@TEXTH.ENG|8|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 2"
+msgstr "@TEXTH.ENG|8|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:357
+msgid "@TEXTH.ENG|12|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 3"
+msgstr "@TEXTH.ENG|12|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:358
+msgid "@TEXTH.ENG|16|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 4"
+msgstr "@TEXTH.ENG|16|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:359
+msgid "@TEXTH.ENG|20|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino|the Emperor was->the Atreides were#Description of Corrino mission 5"
+msgstr "@TEXTH.ENG|20|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino|the Emperor was->the Atreides were"
+
+#: src/FileClasses/TextManager.cpp:360
+msgid "@TEXTH.ENG|24|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 6"
+msgstr "@TEXTH.ENG|24|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:361
+msgid "@TEXTH.ENG|28|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 7"
+msgstr "@TEXTH.ENG|28|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:362
+msgid "@TEXTH.ENG|32|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Description of Corrino mission 8"
+msgstr "@TEXTH.ENG|32|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:363
+msgid "@TEXTH.ENG|36|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino|the Emperor's->their leader's#Description of Corrino mission 9"
+msgstr "@TEXTH.ENG|36|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino|the Emperor's->their leader's"
+
+#: src/FileClasses/TextManager.cpp:370
+msgid "@TEXTH.ENG|5|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 1"
+msgstr "@TEXTH.ENG|5|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:371
+msgid "@TEXTH.ENG|9|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 2"
+msgstr "@TEXTH.ENG|9|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:372
+msgid "@TEXTH.ENG|13|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 3"
+msgstr "@TEXTH.ENG|13|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:373
+msgid "@TEXTH.ENG|17|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 4"
+msgstr "@TEXTH.ENG|17|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:374
+msgid "@TEXTH.ENG|21|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 5"
+msgstr "@TEXTH.ENG|21|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:375
+msgid "@TEXTH.ENG|25|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 6"
+msgstr "@TEXTH.ENG|25|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:376
+msgid "@TEXTH.ENG|29|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 7"
+msgstr "@TEXTH.ENG|29|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:377
+msgid "@TEXTH.ENG|33|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Winning text of Corrino mission 8"
+msgstr "@TEXTH.ENG|33|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:378
+msgid "@TEXTH.ENG|37|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino|the Emperor->the leader#Winning text of Corrino mission 9"
+msgstr "@TEXTH.ENG|37|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino|the Emperor->the leader"
+
+#: src/FileClasses/TextManager.cpp:385
+msgid "@TEXTH.ENG|6|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 1"
+msgstr "@TEXTH.ENG|6|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:386
+msgid "@TEXTH.ENG|10|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 2"
+msgstr "@TEXTH.ENG|10|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:387
+msgid "@TEXTH.ENG|14|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 3"
+msgstr "@TEXTH.ENG|14|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:388
+msgid "@TEXTH.ENG|18|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 4"
+msgstr "@TEXTH.ENG|18|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:389
+msgid "@TEXTH.ENG|22|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 5"
+msgstr "@TEXTH.ENG|22|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:390
+msgid "@TEXTH.ENG|26|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 6"
+msgstr "@TEXTH.ENG|26|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:391
+msgid "@TEXTH.ENG|30|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 7"
+msgstr "@TEXTH.ENG|30|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:392
+msgid "@TEXTH.ENG|34|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 8"
+msgstr "@TEXTH.ENG|34|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:393
+msgid "@TEXTH.ENG|38|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Losing text of Corrino mission 9"
+msgstr "@TEXTH.ENG|38|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:400
+msgid "@TEXTH.ENG|7|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 1"
+msgstr "@TEXTH.ENG|7|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:401
+msgid "@TEXTH.ENG|11|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 2"
+msgstr "@TEXTH.ENG|11|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:402
+msgid "@TEXTH.ENG|15|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 3"
+msgstr "@TEXTH.ENG|15|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:403
+msgid "@TEXTH.ENG|19|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 4"
+msgstr "@TEXTH.ENG|19|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:404
+msgid "@TEXTH.ENG|23|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 5"
+msgstr "@TEXTH.ENG|23|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:405
+msgid "@TEXTH.ENG|27|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 6"
+msgstr "@TEXTH.ENG|27|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:406
+msgid "@TEXTH.ENG|31|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 7"
+msgstr "@TEXTH.ENG|31|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:407
+msgid "@TEXTH.ENG|35|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 8"
+msgstr "@TEXTH.ENG|35|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:408
+msgid "@TEXTH.ENG|39|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino#Advice text for Corrino mission 9"
+msgstr "@TEXTH.ENG|39|Atreides->Mercenary|Ordos->Fremen|Harkonnen->Corrino"
+
+#: src/FileClasses/TextManager.cpp:424
+msgid "House Mercenary\n"
+"The home planet of the Mercenary consists of huge oceans and large deserts. House Mercenary is one of the oldest and most influencial intergalactical trading organization. To strengthen their power they don't hesitate to use military force."
+msgstr "Дом Наёмников:\n"
+"Родная планета Наёмников покрыта огромными океанами и обширными пустынями. Дом Наёмников — одна из старейших и влиятельнейших межгалактических торговых организаций. Ради укрепления своей власти он не колеблется применять военную силу."
+
+#: src/FileClasses/TextManager.cpp:425
+msgid "@TEXTO.ENG|4|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 1"
+msgstr "@TEXTO.ENG|4|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:426
+msgid "@TEXTO.ENG|8|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 2"
+msgstr "@TEXTO.ENG|8|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:427
+msgid "@TEXTO.ENG|12|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 3"
+msgstr "@TEXTO.ENG|12|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:428
+msgid "@TEXTO.ENG|16|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 4"
+msgstr "@TEXTO.ENG|16|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:429
+msgid "@TEXTO.ENG|20|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 5"
+msgstr "@TEXTO.ENG|20|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:430
+msgid "@TEXTO.ENG|24|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 6"
+msgstr "@TEXTO.ENG|24|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:431
+msgid "@TEXTO.ENG|28|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 7"
+msgstr "@TEXTO.ENG|28|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:432
+msgid "@TEXTO.ENG|32|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 8"
+msgstr "@TEXTO.ENG|32|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:433
+msgid "@TEXTO.ENG|36|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Description of Mercenary mission 9"
+msgstr "@TEXTO.ENG|36|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:440
+msgid "@TEXTO.ENG|5|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 1"
+msgstr "@TEXTO.ENG|5|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:441
+msgid "@TEXTO.ENG|9|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 2"
+msgstr "@TEXTO.ENG|9|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:442
+msgid "@TEXTO.ENG|13|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 3"
+msgstr "@TEXTO.ENG|13|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:443
+msgid "@TEXTO.ENG|17|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 4"
+msgstr "@TEXTO.ENG|17|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:444
+msgid "@TEXTO.ENG|21|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 5"
+msgstr "@TEXTO.ENG|21|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:445
+msgid "@TEXTO.ENG|25|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 6"
+msgstr "@TEXTO.ENG|25|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:446
+msgid "@TEXTO.ENG|29|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 7"
+msgstr "@TEXTO.ENG|29|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:447
+msgid "@TEXTO.ENG|33|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 8"
+msgstr "@TEXTO.ENG|33|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:448
+msgid "@TEXTO.ENG|37|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Winning text of Mercenary mission 9"
+msgstr "@TEXTO.ENG|37|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:455
+msgid "@TEXTO.ENG|6|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 1"
+msgstr "@TEXTO.ENG|6|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:456
+msgid "@TEXTO.ENG|10|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 2"
+msgstr "@TEXTO.ENG|10|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:457
+msgid "@TEXTO.ENG|14|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 3"
+msgstr "@TEXTO.ENG|14|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:458
+msgid "@TEXTO.ENG|18|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 4"
+msgstr "@TEXTO.ENG|18|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:459
+msgid "@TEXTO.ENG|22|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 5"
+msgstr "@TEXTO.ENG|22|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:460
+msgid "@TEXTO.ENG|26|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 6"
+msgstr "@TEXTO.ENG|26|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:461
+msgid "@TEXTO.ENG|30|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 7"
+msgstr "@TEXTO.ENG|30|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:462
+msgid "@TEXTO.ENG|34|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 8"
+msgstr "@TEXTO.ENG|34|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:463
+msgid "@TEXTO.ENG|38|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Losing text of Mercenary mission 9"
+msgstr "@TEXTO.ENG|38|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:470
+msgid "@TEXTO.ENG|7|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 1"
+msgstr "@TEXTO.ENG|7|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:471
+msgid "@TEXTO.ENG|11|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 2"
+msgstr "@TEXTO.ENG|11|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:472
+msgid "@TEXTO.ENG|15|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 3"
+msgstr "@TEXTO.ENG|15|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:473
+msgid "@TEXTO.ENG|19|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 4"
+msgstr "@TEXTO.ENG|19|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:474
+msgid "@TEXTO.ENG|23|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 5"
+msgstr "@TEXTO.ENG|23|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:475
+msgid "@TEXTO.ENG|27|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 6"
+msgstr "@TEXTO.ENG|27|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:476
+msgid "@TEXTO.ENG|31|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 7"
+msgstr "@TEXTO.ENG|31|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:477
+msgid "@TEXTO.ENG|35|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 8"
+msgstr "@TEXTO.ENG|35|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/FileClasses/TextManager.cpp:478
+msgid "@TEXTO.ENG|39|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen#Advice text for Mercenary mission 9"
+msgstr "@TEXTO.ENG|39|Atreides->Corrino|Ordos->Mercenary|Harkonnen->Fremen"
+
+#: src/Game.cpp:670
+msgid "You Have Completed Your Mission."
+msgstr "Вы выполнили свою миссию."
+
+#: src/Game.cpp:672
+msgid "You Have Failed Your Mission."
+msgstr "Вы провалили свою миссию."
+
+#: src/Game.cpp:894
+msgid "@DUNE.ENG|226#Harvester"
+msgstr "@DUNE.ENG|226"
+
+#: src/Game.cpp:899
+msgid "@DUNE.ENG|124#full and awaiting pickup"
+msgstr "@DUNE.ENG|124"
+
+#: src/Game.cpp:901
+msgid "@DUNE.ENG|123#full and returning"
+msgstr "@DUNE.ENG|123"
+
+#: src/Game.cpp:903
+msgid "@DUNE.ENG|122#full and harvesting"
+msgstr "@DUNE.ENG|122"
+
+#: src/Game.cpp:905
+msgid "@DUNE.ENG|121#full"
+msgstr "@DUNE.ENG|121"
+
+#: src/Game.cpp:910
+msgid "@DUNE.ENG|128#empty and awaiting pickup"
+msgstr "@DUNE.ENG|128"
+
+#: src/Game.cpp:912
+msgid "@DUNE.ENG|127#empty and returning"
+msgstr "@DUNE.ENG|127"
+
+#: src/Game.cpp:914
+msgid "@DUNE.ENG|126#empty and harvesting"
+msgstr "@DUNE.ENG|126"
+
+#: src/Game.cpp:916
+msgid "@DUNE.ENG|125#empty"
+msgstr "@DUNE.ENG|125"
+
+#: src/Game.cpp:2108 src/Game.cpp:2118 src/GUI/dune/GameOptionsWindow.cpp:107
+msgid "Game speed"
+msgstr "Скорость игры"
+
+#: src/Game.cpp:2248
+msgid "Screenshot saved"
+msgstr "Снимок экрана сохранён"
+
+#: src/Game.cpp:2296
+msgid "Game resumed!"
+msgstr "Игра продолжена!"
+
+#: src/Game.cpp:2299
+msgid "Game paused!"
+msgstr "Игра приостановлена!"
+
+#: src/Game.cpp:2331 src/Game.cpp:2352
+msgid "@DUNE.ENG|135#Cannot place slab here."
+msgstr "@DUNE.ENG|135"
+
+#: src/Game.cpp:2365
+#, c-format
+msgid "@DUNE.ENG|134#Cannot place %%s here."
+msgstr "@DUNE.ENG|134"
+
+#: src/Game.cpp:1681
+msgid "DESYNC DETECTED!!! WASTED!!!"
+msgstr "DESYNC DETECTED!!! ПОТРАЧЕНО!!!"
+
+#: src/GUI/dune/BuilderList.cpp:68
+msgid "Order"
+msgstr "Заказать"
+
+#: src/GUI/dune/BuilderList.cpp:283
+msgid "SOLD OUT"
+msgstr "РАСПРОДАНО"
+
+#: src/GUI/dune/BuilderList.cpp:305
+msgid "ALREADY\n"
+"BUILT"
+msgstr "УЖЕ\n"
+"ПОСТРОЕНО"
+
+#: src/GUI/dune/BuilderList.cpp:330
+msgid "PLACE IT"
+msgstr "РАЗМЕСТИТЬ"
+
+#: src/GUI/dune/BuilderList.cpp:338
+msgid "ON HOLD"
+msgstr "ПРИОСТАНОВЛЕНО"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:34
+msgid "Game Options"
+msgstr "Настройки игры"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:43
+msgid "Concrete Required"
+msgstr "Требуются бетонные плиты"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:45
+#, no-c-format
+msgid "If checked building on bare rock will result in 50% structure health penalty."
+msgstr "При включении здания на голом камне получают штраф 50% к прочности."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:50
+msgid "Structures Degrade On Concrete"
+msgstr "Здания разрушаются даже на бетоне"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:51
+msgid "If checked structures will degrade on power shortage even if built on concrete."
+msgstr "При включении здания разрушаются при нехватке энергии даже на бетонных плитах."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:56
+msgid "Fog of War"
+msgstr "Туман войны"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:57
+msgid "If checked explored terrain will become foggy when no unit or structure is next to it."
+msgstr "При включении исследованная местность снова покрывается туманом, если рядом нет юнитов или зданий."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:62
+msgid "Start with Explored Map"
+msgstr "Начинать с открытой картой"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:63
+msgid "If checked the complete map is unhidden at the beginning of the game."
+msgstr "При включении вся карта открыта в начале игры."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:68
+msgid "Instant Build"
+msgstr "Мгновенное строительство"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:69
+msgid "If checked the building of structures and units does not take any time."
+msgstr "При включении строительство зданий и производство юнитов не требуют времени."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:74
+msgid "Only One Palace per House"
+msgstr "Только один дворец на Дом"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:75
+msgid "If checked only one palace can be build per house."
+msgstr "При включении каждый Дом может построить только один дворец."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:80
+msgid "Rocket-Turrets Need Power"
+msgstr "Ракетным турелям нужна энергия"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:81
+msgid "If checked rocket turrets are dysfunctional on power shortage."
+msgstr "При включении ракетные турели не работают при нехватке энергии."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:86
+msgid "Killed Sandworms Respawn"
+msgstr "Убитые песчаные черви возрождаются"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:87
+msgid "If checked killed sandworms respawn after some time."
+msgstr "При включении убитые песчаные черви через некоторое время возрождаются."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:92
+msgid "Killed Sandworms Drop Spice"
+msgstr "Убитые песчаные черви оставляют пряность"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:93
+msgid "If checked killed sandworms drop some spice."
+msgstr "При включении убитые песчаные черви оставляют немного пряности."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:98
+msgid "All Palaces has Death Hand"
+msgstr "Death Hand во всех дворцах"
+
+#: src/GUI/dune/GameOptionsWindow.cpp:99
+msgid "Special weapon of every palace, whatever the house, is the Death Hand missile."
+msgstr "Особым оружием каждого дворца, независимо от того, к какому дому он принадлежит, является ракета «Рука смерти»."
+
+#: src/GUI/dune/GameOptionsWindow.cpp:126
+#: src/GUI/dune/InGameSettingsMenu.cpp:101 src/MapEditor/ChoamWindow.cpp:134
+#: src/MapEditor/MapSettingsWindow.cpp:283
+#: src/MapEditor/PlayerSettingsWindow.cpp:191
+#: src/MapEditor/ReinforcementsWindow.cpp:192
+#: src/MapEditor/TeamsWindow.cpp:185 src/Menu/CustomGameStatsMenu.cpp:180
+msgid "OK"
+msgstr "ОК"
+
+#: src/GUI/dune/InGameMenu.cpp:56
+msgid "Resume Game"
+msgstr "Продолжить игру"
+
+#: src/GUI/dune/InGameMenu.cpp:63 src/GUI/dune/InGameMenu.cpp:198
+msgid "Save Game"
+msgstr "Сохранить игру"
+
+#: src/GUI/dune/InGameMenu.cpp:70 src/GUI/dune/InGameMenu.cpp:206
+#: src/Menu/CustomGameMenu.cpp:231 src/Menu/SinglePlayerMenu.cpp:156
+msgid "Load Game"
+msgstr "Загрузить игру"
+
+#: src/GUI/dune/InGameMenu.cpp:79
+msgid "Game Settings"
+msgstr "Настройки игры"
+
+#: src/GUI/dune/InGameMenu.cpp:88
+msgid "Restart Game"
+msgstr "Перезапустить игру"
+
+#: src/GUI/dune/InGameMenu.cpp:97
+msgid "Quit to Menu"
+msgstr "Выйти в меню"
+
+#: src/GUI/dune/InGameMenu.cpp:166 src/GUI/dune/InGameMenu.cpp:223
+msgid "Do you really want to quit this game?"
+msgstr "Вы действительно хотите выйти из этой игры?"
+
+#: src/GUI/dune/InGameMenu.cpp:211
+msgid "Do you really want to restart this game?"
+msgstr "Вы действительно хотите перезапустить эту игру?"
+
+#: src/GUI/dune/InGameMenu.cpp:212 src/GUI/dune/InGameMenu.cpp:224
+#: src/GUI/dune/LoadSaveWindow.cpp:164 src/MapEditor/LoadMapWindow.cpp:159
+#: src/MapEditor/MapEditorInterface.cpp:872
+msgid "No"
+msgstr "Нет"
+
+#: src/GUI/dune/InGameMenu.cpp:213 src/GUI/dune/InGameMenu.cpp:225
+#: src/GUI/dune/LoadSaveWindow.cpp:165 src/MapEditor/LoadMapWindow.cpp:160
+#: src/MapEditor/MapEditorInterface.cpp:872
+msgid "Yes"
+msgstr "Да"
+
+#: src/GUI/dune/InGameSettingsMenu.cpp:106 src/GUI/dune/LoadSaveWindow.cpp:101
+#: src/MapEditor/ChoamWindow.cpp:122 src/MapEditor/LoadMapWindow.cpp:122
+#: src/MapEditor/MapSettingsWindow.cpp:271 src/MapEditor/NewMapWindow.cpp:207
+#: src/MapEditor/PlayerSettingsWindow.cpp:175
+#: src/MapEditor/ReinforcementsWindow.cpp:180
+#: src/MapEditor/TeamsWindow.cpp:173
+#: include/GUI/dune/StarPortTransferWindow.h:153
+msgid "Cancel"
+msgstr "Отмена"
+
+#: src/GUI/dune/LoadSaveWindow.cpp:93
+msgid "Save"
+msgstr "Сохранить"
+
+#: src/GUI/dune/LoadSaveWindow.cpp:163 src/MapEditor/LoadMapWindow.cpp:158
+#, c-format
+msgid "Do you really want to delete '%s' ?"
+msgstr "Вы действительно хотите удалить «%s»?"
+
+#: src/GUI/dune/LoadSaveWindow.cpp:230
+msgid "Invalid file name! File names must not contain \\ or / and must not be empty!"
+msgstr "Недопустимое имя файла! Имена файлов не должны содержать \\ или / и не могут быть пустыми!"
+
+#: src/GUI/dune/WaitingForOtherPlayers.cpp:44
+#: src/MapEditor/ReinforcementsWindow.cpp:101 src/MapEditor/TeamsWindow.cpp:92
+msgid "Remove"
+msgstr "Удалить"
+
+#: src/GUI/dune/WaitingForOtherPlayers.cpp:67
+msgid "Waiting for other players... "
+msgstr "Ожидание других игроков... "
+
+#: src/House.cpp:294
+msgid "@DUNE.ENG|145#As insufficient spice storage is available, spice is lost."
+msgstr "@DUNE.ENG|145"
+
+#: src/House.cpp:449
+#, c-format
+msgid "House '%s' has been defeated."
+msgstr "Дом «%s» разгромлен."
+
+#: src/MapEditor/ChoamWindow.cpp:61 src/MapEditor/MapEditorInterface.cpp:152
+msgid "Choam"
+msgstr "CHOAM"
+
+#: src/MapEditor/ChoamWindow.cpp:70
+msgid "These units are available at the starport. The given amount of these units is available at the start of the game and every 30s one unit is added."
+msgstr "Эти юниты доступны в космопорте. Указанное количество доступно в начале игры, затем каждые 30 с добавляется ещё один юнит."
+
+#: src/MapEditor/LoadMapWindow.cpp:60 src/MapEditor/MapEditorInterface.cpp:110
+#: src/MapEditor/NewMapWindow.cpp:215
+msgid "Load Map"
+msgstr "Загрузить карту"
+
+#: src/MapEditor/LoadMapWindow.cpp:72 src/Menu/CustomGameMenu.cpp:76
+msgid "SP User Maps"
+msgstr "Карты СП"
+
+#: src/MapEditor/LoadMapWindow.cpp:78 src/Menu/CustomGameMenu.cpp:86
+msgid "MP User Maps"
+msgstr "Карты МП"
+
+#: src/MapEditor/LoadMapWindow.cpp:97 src/Menu/CustomGameMenu.cpp:116
+#: src/Menu/CustomGamePlayers.cpp:86
+msgid "Choose map"
+msgstr "Выбрать карту"
+
+#: src/MapEditor/LoadMapWindow.cpp:104 src/Menu/CustomGameMenu.cpp:123
+#: src/Menu/CustomGamePlayers.cpp:140
+msgid "Size"
+msgstr "Размер"
+
+#: src/MapEditor/LoadMapWindow.cpp:107 src/Menu/CustomGameMenu.cpp:125
+#: src/Menu/CustomGamePlayers.cpp:142
+msgid "Players"
+msgstr "Игроки"
+
+#: src/MapEditor/LoadMapWindow.cpp:110 src/Menu/CustomGameMenu.cpp:127
+#: src/Menu/CustomGamePlayers.cpp:144
+msgid "Author"
+msgstr "Автор"
+
+#: src/MapEditor/LoadMapWindow.cpp:113 src/Menu/CustomGameMenu.cpp:129
+#: src/Menu/CustomGamePlayers.cpp:146
+msgid "License"
+msgstr "Лицензия"
+
+#: src/MapEditor/LoadMapWindow.cpp:134 src/Menu/CustomGameMenu.cpp:147
+msgid "Load"
+msgstr "Загрузить"
+
+#: src/MapEditor/LoadMapWindow.cpp:255 src/Menu/CustomGameMenu.cpp:277
+msgid "No map available"
+msgstr "Нет доступных карт"
+
+#: src/MapEditor/MapEditor.cpp:132 src/MapEditor/MapEditorInterface.cpp:103
+#: src/MapEditor/NewMapWindow.cpp:58
+msgid "New Map"
+msgstr "Новая карта"
+
+#: src/MapEditor/MapEditorInterface.cpp:96
+msgid "Leave Mapeditor"
+msgstr "Выйти из редактора карт"
+
+#: src/MapEditor/MapEditorInterface.cpp:117
+#: src/MapEditor/MapEditorInterface.cpp:912
+msgid "Save Map"
+msgstr "Сохранить карту"
+
+#: src/MapEditor/MapEditorInterface.cpp:124
+msgid "Undo"
+msgstr "Отменить"
+
+#: src/MapEditor/MapEditorInterface.cpp:131
+msgid "Redo"
+msgstr "Повторить"
+
+#: src/MapEditor/MapEditorInterface.cpp:138
+#: src/MapEditor/PlayerSettingsWindow.cpp:54
+msgid "Player Settings"
+msgstr "Настройки игроков"
+
+#: src/MapEditor/MapEditorInterface.cpp:145
+#: src/MapEditor/MapSettingsWindow.cpp:58
+msgid "Map Settings"
+msgstr "Настройки карты"
+
+#: src/MapEditor/MapEditorInterface.cpp:159
+#: src/MapEditor/ReinforcementsWindow.cpp:56
+msgid "Reinforcements"
+msgstr "Подкрепления"
+
+#: src/MapEditor/MapEditorInterface.cpp:166 src/MapEditor/TeamsWindow.cpp:54
+msgid "Teams"
+msgstr "Команды"
+
+#: src/MapEditor/MapEditorInterface.cpp:175
+#: src/MapEditor/MapEditorInterface.cpp:184
+#: src/MapEditor/MapEditorInterface.cpp:193
+#: src/MapEditor/MapEditorInterface.cpp:202
+#: src/MapEditor/MapEditorInterface.cpp:211 src/MapEditor/NewMapWindow.cpp:162
+msgid "Mirror mode"
+msgstr "Режим зеркала"
+
+#: src/MapEditor/MapEditorInterface.cpp:175 src/MapEditor/NewMapWindow.cpp:165
+msgid "Off"
+msgstr "Выкл."
+
+#: src/MapEditor/MapEditorInterface.cpp:184 src/MapEditor/NewMapWindow.cpp:166
+msgid "Horizontal"
+msgstr "Горизонтально"
+
+#: src/MapEditor/MapEditorInterface.cpp:193 src/MapEditor/NewMapWindow.cpp:167
+msgid "Vertical"
+msgstr "Вертикально"
+
+#: src/MapEditor/MapEditorInterface.cpp:202 src/MapEditor/NewMapWindow.cpp:168
+msgid "Horizontal and vertical"
+msgstr "Горизонтально и вертикально"
+
+#: src/MapEditor/MapEditorInterface.cpp:211 src/MapEditor/NewMapWindow.cpp:169
+msgid "Inverse"
+msgstr "Инверсия"
+
+#: src/MapEditor/MapEditorInterface.cpp:352
+msgid "Set starting screen"
+msgstr "Задать стартовый экран"
+
+#: src/MapEditor/MapEditorInterface.cpp:681
+msgid "Health"
+msgstr "Прочность"
+
+#: src/MapEditor/MapEditorInterface.cpp:694
+msgid "Attack mode"
+msgstr "Режим атаки"
+
+#: src/MapEditor/MapEditorInterface.cpp:711
+msgid "Rotate left"
+msgstr "Повернуть влево"
+
+#: src/MapEditor/MapEditorInterface.cpp:718
+msgid "Rotate right"
+msgstr "Повернуть вправо"
+
+#: src/MapEditor/MapEditorInterface.cpp:749
+#: src/MapEditor/ReinforcementsWindow.cpp:111
+#: src/MapEditor/TeamsWindow.cpp:102 src/Menu/CustomGamePlayers.cpp:258
+#: src/Menu/CustomGamePlayers.cpp:315
+msgid "Player"
+msgstr "Игрок"
+
+#: src/MapEditor/MapEditorInterface.cpp:872
+msgid "Do you really want to quit and lose unsaved changes to this map?"
+msgstr "Вы действительно хотите выйти из редактора карт и потерять несохранённые изменения?"
+
+#: src/MapEditor/MapEditorInterface.cpp:888 src/Menu/CustomGameMenu.cpp:71
+msgid "SP Maps"
+msgstr "Карты СП"
+
+#: src/MapEditor/MapEditorInterface.cpp:892 src/Menu/CustomGameMenu.cpp:81
+msgid "MP Maps"
+msgstr "Карты МП"
+
+#: src/MapEditor/MapSettingsWindow.cpp:68
+msgid "Picture on winning"
+msgstr "Изображение при победе"
+
+#: src/MapEditor/MapSettingsWindow.cpp:94
+msgid "Picture on losing"
+msgstr "Изображение при поражении"
+
+#: src/MapEditor/MapSettingsWindow.cpp:120
+msgid "Picture for briefing"
+msgstr "Изображение для брифинга"
+
+#: src/MapEditor/MapSettingsWindow.cpp:152
+msgid "Conditions for finishing the game"
+msgstr "Условия окончания игры"
+
+#: src/MapEditor/MapSettingsWindow.cpp:157
+#: src/MapEditor/MapSettingsWindow.cpp:196
+msgid "Timeout reached"
+msgstr "Время истекло"
+
+#: src/MapEditor/MapSettingsWindow.cpp:169
+#: src/MapEditor/MapSettingsWindow.cpp:203
+msgid "Spice quota reached"
+msgstr "Достигнута квота пряности"
+
+#: src/MapEditor/MapSettingsWindow.cpp:176
+msgid "Player has no units/structures left"
+msgstr "У игрока не осталось юнитов или зданий"
+
+#: src/MapEditor/MapSettingsWindow.cpp:183
+#: src/MapEditor/MapSettingsWindow.cpp:217
+msgid "Others have no units/structures left"
+msgstr "У остальных не осталось юнитов или зданий"
+
+#: src/MapEditor/MapSettingsWindow.cpp:191
+msgid "Conditions for winning the game (in case it is finished)"
+msgstr "Условия победы в случае окончания игры"
+
+#: src/MapEditor/MapSettingsWindow.cpp:210
+msgid "Player has units/structures left"
+msgstr "У игрока остались юниты или здания"
+
+#: src/MapEditor/MapSettingsWindow.cpp:225
+msgid "Tech Level"
+msgstr "Уровень технологий"
+
+#: src/MapEditor/MapSettingsWindow.cpp:231
+msgid "Level 1:  Windtrap, Refinery, Barracks, Soldier"
+msgstr "Уровень 1:  Ветрогенератор, перерабатывающий завод, казармы, солдат"
+
+#: src/MapEditor/MapSettingsWindow.cpp:232
+msgid "Level 2:  Radar, WOR, Silo, Trooper"
+msgstr "Уровень 2:  радар, WOR, силос, трупер"
+
+#: src/MapEditor/MapSettingsWindow.cpp:233
+msgid "Level 3:  Light Factory, Trike"
+msgstr "Уровень 3:  лёгкая фабрика, трайк"
+
+#: src/MapEditor/MapSettingsWindow.cpp:234
+msgid "Level 4:  Wall, Quad, Medium Factory, Hexer, Harvester, MCV"
+msgstr "Уровень 4:  стены, квад, средняя фабрика, гексер, харвестер, МСБ"
+
+#: src/MapEditor/MapSettingsWindow.cpp:235
+msgid "Level 5:  Gun Turret, Rocket Quad, Tetrax, Heavy Factory, Tank, Rapair Yard, Hightech Factory, Heavy Refinery"
+msgstr "Уровень 5:  пуш турель, ракетный квад, тетракс, тяж фабрика, танк, высокотехнологичная фабрика, ремонтная мастерская, тяж переработка"
+
+#: src/MapEditor/MapSettingsWindow.cpp:236
+msgid "Level 6:  Hexer MLRS, Hover Tank, Mobile Howitzer, Starport, Rocket Turret, Siege Tank, Launcher, Laser Tank"
+msgstr "Уровень 6:  средняя РСЗО, ховер, мобильная гаубица, космопорт, ракетная турель, осадный танк, ракетная установка, лазтанк"
+
+#: src/MapEditor/MapSettingsWindow.cpp:237
+msgid "Level 7:  House IX, All Super Tanks, Ornithopter"
+msgstr "Уровень 7:  IX центр, все супер танки, орнитоптер"
+
+#: src/MapEditor/MapSettingsWindow.cpp:238
+msgid "Level 8:  Palace, Trident"
+msgstr "Уровень 8:  дворец, Трезубец"
+
+#: src/MapEditor/MapSettingsWindow.cpp:245 src/MapEditor/NewMapWindow.cpp:181
+msgid "Author:"
+msgstr "Автор:"
+
+#: src/MapEditor/MapSettingsWindow.cpp:256 src/MapEditor/NewMapWindow.cpp:192
+msgid "License:"
+msgstr "Лицензия:"
+
+#: src/MapEditor/NewMapWindow.cpp:70
+msgid "Empty Map"
+msgstr "Пустая карта"
+
+#: src/MapEditor/NewMapWindow.cpp:74
+msgid "Random Map"
+msgstr "Случайная карта"
+
+#: src/MapEditor/NewMapWindow.cpp:78
+msgid "Dune2-compatible  Map"
+msgstr "Карта, совместимая с Dune II"
+
+#: src/MapEditor/NewMapWindow.cpp:90
+msgid "Map Width:"
+msgstr "Ширина карты:"
+
+#: src/MapEditor/NewMapWindow.cpp:98
+msgid "Map Height:"
+msgstr "Высота карты:"
+
+#: src/MapEditor/NewMapWindow.cpp:108
+msgid "Map Scale:"
+msgstr "Размер карты:"
+
+#: src/MapEditor/NewMapWindow.cpp:111
+msgid "Tiny (21x21)"
+msgstr "Крошечная (21x21)"
+
+#: src/MapEditor/NewMapWindow.cpp:112
+msgid "Small (32x32)"
+msgstr "Малая (32x32)"
+
+#: src/MapEditor/NewMapWindow.cpp:113
+msgid "Normal (62x62)"
+msgstr "Обычная (62x62)"
+
+#: src/MapEditor/NewMapWindow.cpp:120
+msgid "Random Seed:"
+msgstr "Случайное зерно:"
+
+#: src/MapEditor/NewMapWindow.cpp:133
+msgid "Rock:"
+msgstr "Скалы:"
+
+#: src/MapEditor/NewMapWindow.cpp:146
+msgid "Spice:"
+msgstr "Пряность:"
+
+#: src/MapEditor/NewMapWindow.cpp:223
+msgid "Create"
+msgstr "Создать"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:72
+#: src/MapEditor/ReinforcementsWindow.cpp:355
+#: src/MapEditor/TeamsWindow.cpp:373 src/Menu/CustomGamePlayers.cpp:205
+#: src/Menu/CustomGameStatsMenu.cpp:105
+msgid "House"
+msgstr "Дом"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:75
+#, c-format
+msgid "Player %d:"
+msgstr "Игрок %d:"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:80
+msgid "any"
+msgstr "любой"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:98
+msgid "Credits"
+msgstr "Кредиты"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:110
+#: src/Menu/CustomGamePlayers.cpp:237 src/Menu/CustomGamePlayers.cpp:244
+msgid "Team"
+msgstr "Команда"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:143
+msgid "Quota"
+msgstr "Квота"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:152
+msgid "Max Units"
+msgstr "Макс. юнитов"
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:183
+#: src/MapEditor/PlayerSettingsWindow.cpp:208
+#: src/MapEditor/PlayerSettingsWindow.cpp:227
+msgid "Advanced..."
+msgstr "Расширенные..."
+
+#: src/MapEditor/PlayerSettingsWindow.cpp:209
+msgid "Basic..."
+msgstr "Основные..."
+
+#: src/MapEditor/ReinforcementsWindow.cpp:65
+msgid "Reinforcements are brought by a carryall. Multiple reinforcements at the same time are combined."
+msgstr "Подкрепления доставляются керриоллом. Несколько подкреплений, прибывших одновременно, объединяются."
+
+#: src/MapEditor/ReinforcementsWindow.cpp:81 src/MapEditor/TeamsWindow.cpp:72
+msgid "Move up"
+msgstr "Переместить вверх"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:87 src/MapEditor/TeamsWindow.cpp:78
+msgid "Move down"
+msgstr "Переместить вниз"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:95 src/MapEditor/TeamsWindow.cpp:86
+msgid "Add"
+msgstr "Добавить"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:120
+#: src/MapEditor/ReinforcementsWindow.cpp:354
+#: src/MapEditor/TeamsWindow.cpp:112 src/MapEditor/TeamsWindow.cpp:372
+#, c-format
+msgid "Player %d"
+msgstr "Игрок %d"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:127
+msgid "Unit"
+msgstr "Юнит"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:145
+msgid "Drop Location"
+msgstr "Место высадки"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:161
+msgid "Time"
+msgstr "Время"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:170
+msgid "Repeat"
+msgstr "Повторять"
+
+#: src/MapEditor/ReinforcementsWindow.cpp:263
+#: src/MapEditor/TeamsWindow.cpp:256
+msgid "Dune2-compatible maps support only up to 16 entries!"
+msgstr "Карты, совместимые с Dune II, поддерживают не более 16 записей!"
+
+#: src/MapEditor/TeamsWindow.cpp:119
+msgid "Team Behavior"
+msgstr "Поведение команды"
+
+#: src/MapEditor/TeamsWindow.cpp:137
+msgid "Team Type"
+msgstr "Тип команды"
+
+#: src/MapEditor/TeamsWindow.cpp:142
+msgid "Foot (Infantry, Troopers)"
+msgstr "Пехота (солдаты, штурмовики)"
+
+#: src/MapEditor/TeamsWindow.cpp:143
+msgid "Wheeled (Trike, Raider, Quad)"
+msgstr "Колёсные (трицикл, рейдер, квад)"
+
+#: src/MapEditor/TeamsWindow.cpp:144
+msgid "Tracked (Tank, Launcher, Siege Tank,...)"
+msgstr "Гусеничные (танк, ракетная установка, осадный танк,...)"
+
+#: src/MapEditor/TeamsWindow.cpp:145
+msgid "Winged (Carryall, Ornithopter, Frigate)"
+msgstr "Летающие (керриолл, орнитоптер, фрегат)"
+
+#: src/MapEditor/TeamsWindow.cpp:146
+msgid "Slither (Sandworm)"
+msgstr "Ползущие (песчаный червь)"
+
+#: src/MapEditor/TeamsWindow.cpp:147
+msgid "Harvester (Harvester)"
+msgstr "Харвестер (харвестер)"
+
+#: src/MapEditor/TeamsWindow.cpp:151
+msgid "Units"
+msgstr "Юниты"
+
+#: src/MapEditor/TeamsWindow.cpp:159
+msgid "to"
+msgstr "до"
+
+#: src/Menu/CampaignStatsMenu.cpp:58
+#, c-format
+msgid "@DUNE.ENG|21#Score: %d"
+msgstr "@DUNE.ENG|21"
+
+#: src/Menu/CampaignStatsMenu.cpp:62 src/Menu/CustomGameStatsMenu.cpp:172
+#, c-format
+msgid "@DUNE.ENG|22#Time: %d:%02d"
+msgstr "@DUNE.ENG|22"
+
+#: src/Menu/CampaignStatsMenu.cpp:67
+msgid "@DUNE.ENG|23#You have attained the rank"
+msgstr "@DUNE.ENG|23"
+
+#: src/Menu/CampaignStatsMenu.cpp:76
+msgid "@DUNE.ENG|26#Spice harvested by"
+msgstr "@DUNE.ENG|26"
+
+#: src/Menu/CampaignStatsMenu.cpp:81
+msgid "@DUNE.ENG|24#Units destroyed by"
+msgstr "@DUNE.ENG|24"
+
+#: src/Menu/CampaignStatsMenu.cpp:86
+msgid "@DUNE.ENG|25#Buildings destroyed by"
+msgstr "@DUNE.ENG|25"
+
+#: src/Menu/CampaignStatsMenu.cpp:93 src/Menu/CampaignStatsMenu.cpp:131
+#: src/Menu/CampaignStatsMenu.cpp:169
+msgid "@DUNE.ENG|329#You:"
+msgstr "@DUNE.ENG|329"
+
+#: src/Menu/CampaignStatsMenu.cpp:111 src/Menu/CampaignStatsMenu.cpp:149
+#: src/Menu/CampaignStatsMenu.cpp:187
+msgid "@DUNE.ENG|330#Enemy:"
+msgstr "@DUNE.ENG|330"
+
+#: src/Menu/CampaignStatsMenu.cpp:487
+msgid "@DUNE.ENG|282#Emperor"
+msgstr "@DUNE.ENG|282"
+
+#: src/Menu/CampaignStatsMenu.cpp:488
+msgid "@DUNE.ENG|281#Ruler of Arrakis"
+msgstr "@DUNE.ENG|281"
+
+#: src/Menu/CampaignStatsMenu.cpp:489
+msgid "@DUNE.ENG|280#Chief Warlord"
+msgstr "@DUNE.ENG|280"
+
+#: src/Menu/CampaignStatsMenu.cpp:490
+msgid "@DUNE.ENG|279#Warlord"
+msgstr "@DUNE.ENG|279"
+
+#: src/Menu/CampaignStatsMenu.cpp:491
+msgid "@DUNE.ENG|278#Base Commander"
+msgstr "@DUNE.ENG|278"
+
+#: src/Menu/CampaignStatsMenu.cpp:492
+msgid "@DUNE.ENG|277#Outpost Commander"
+msgstr "@DUNE.ENG|277"
+
+#: src/Menu/CampaignStatsMenu.cpp:493
+msgid "@DUNE.ENG|276#Squad Leader"
+msgstr "@DUNE.ENG|276"
+
+#: src/Menu/CampaignStatsMenu.cpp:494
+msgid "@DUNE.ENG|275#Dune Trooper"
+msgstr "@DUNE.ENG|275"
+
+#: src/Menu/CampaignStatsMenu.cpp:495
+msgid "@DUNE.ENG|274#Sand Warrior"
+msgstr "@DUNE.ENG|274"
+
+#: src/Menu/CampaignStatsMenu.cpp:496
+msgid "@DUNE.ENG|273#Desert Mongoose"
+msgstr "@DUNE.ENG|273"
+
+#: src/Menu/CampaignStatsMenu.cpp:497
+msgid "@DUNE.ENG|272#Sand Snake"
+msgstr "@DUNE.ENG|272"
+
+#: src/Menu/CampaignStatsMenu.cpp:498
+msgid "@DUNE.ENG|271#Sand Flea"
+msgstr "@DUNE.ENG|271"
+
+#: src/Menu/CustomGameMenu.cpp:57
+msgid "LAN Game"
+msgstr "Сетевая игра"
+
+#: src/Menu/CustomGameMenu.cpp:57
+msgid "Internet Game"
+msgstr "Игра через Интернет"
+
+#: src/Menu/CustomGameMenu.cpp:57
+msgid "Custom Game"
+msgstr "Своя игра"
+
+#: src/Menu/CustomGameMenu.cpp:100
+#: src/Menu/CustomGamePlayers.cpp.cpp:83
+msgid "Multiple players per house"
+msgstr "Несколько игроков за один Дом"
+
+#: src/Menu/CustomGameMenu.cpp:103
+msgid "Game Options..."
+msgstr "Настройки игры..."
+
+#: src/Menu/CustomGameMenu.cpp:140 src/Menu/CustomGamePlayers.cpp:157
+#: src/Menu/MultiPlayerMenu.cpp:100 src/Menu/OptionsMenu.cpp:225
+#: src/Menu/SinglePlayerSkirmishMenu.cpp:69
+msgid "Back"
+msgstr "Назад"
+
+#: src/Menu/CustomGameMenu.cpp:156 src/Menu/CustomGamePlayers.cpp:185
+msgid "Next"
+msgstr "Далее"
+
+#: src/Menu/CustomGameMenu.cpp:156 src/Menu/CustomGamePlayers.cpp:280
+msgid "Position"
+msgstr "Позиция"
+
+#: src/Menu/CustomGamePlayers.cpp:267 src/Menu/CustomGamePlayers.cpp:299
+#: src/Menu/CustomGamePlayers.cpp:324 src/Menu/CustomGamePlayers.cpp:334
+#: src/Menu/CustomGamePlayers.cpp:1109 src/Menu/CustomGamePlayers.cpp:1175
+msgid "closed"
+msgstr "закрыто"
+
+#: src/Menu/CustomGamePlayers.cpp:276 src/Menu/CustomGamePlayers.cpp:308
+#: src/Menu/CustomGamePlayers.cpp:333 src/Menu/CustomGamePlayers.cpp:332
+#: src/Menu/CustomGamePlayers.cpp:1105 src/Menu/CustomGamePlayers.cpp:1172
+msgid "open"
+msgstr "открыто"
+
+#: src/Menu/CustomGamePlayers.cpp:682
+msgid "At least 2 houses must be controlled\n"
+"by a human player or an AI player!"
+msgstr "Не менее двух Домов должны контролироваться человеком или ИИ!"
+
+#: src/Menu/CustomGamePlayers.cpp:685
+msgid "There must be at least two different teams!"
+msgstr "Должно быть не менее двух разных команд!"
+
+#: src/Menu/CustomGamePlayers.cpp:1285 src/Menu/CustomGamePlayers.cpp:275
+#: src/Menu/CustomGamePlayers.cpp:1285 src/Menu/CustomGamePlayers.cpp:1297
+msgid "Random"
+msgstr "Случайно"
+
+#: src/Menu/CustomGameStatsMenu.cpp:65
+msgid "Built Object"
+msgstr "Построено"
+
+#: src/Menu/CustomGameStatsMenu.cpp:70
+msgid "Destroyed"
+msgstr "Уничтожено"
+
+#: src/Menu/CustomGameStatsMenu.cpp:74
+msgid "Harvested Spice"
+msgstr "Добытая пряность"
+
+#: src/Menu/MainMenu.cpp:68
+msgid "SINGLE PLAYER"
+msgstr "ОДИНОЧНАЯ ИГРА"
+
+#: src/Menu/MainMenu.cpp:75
+msgid "MULTIPLAYER"
+msgstr "СЕТЕВАЯ ИГРА"
+
+#: src/Menu/MainMenu.cpp:82
+msgid "MAP EDITOR"
+msgstr "РЕДАКТОР КАРТ"
+
+#: src/Menu/MainMenu.cpp:88
+msgid "OPTIONS"
+msgstr "НАСТРОЙКИ"
+
+#: src/Menu/MainMenu.cpp:94
+msgid "ABOUT"
+msgstr "ОБ ИГРЕ"
+
+#: src/Menu/MainMenu.cpp:100
+msgid "QUIT"
+msgstr "ВЫХОД"
+
+#: src/Menu/MapChoice.cpp:68
+msgid "@DUNE.ENG|283#Three Houses have come to Dune..."
+msgstr "@DUNE.ENG|283"
+
+#: src/Menu/MapChoice.cpp:69
+msgid "@DUNE.ENG|284#...to take control of the land..."
+msgstr "@DUNE.ENG|284"
+
+#: src/Menu/MapChoice.cpp:70
+msgid "@DUNE.ENG|285#...that has become divided."
+msgstr "@DUNE.ENG|285"
+
+#: src/Menu/MapChoice.cpp:205
+msgid "@DUNE.ENG|286#Select next region"
+msgstr "@DUNE.ENG|286"
+
+#: src/Menu/MultiPlayerMenu.cpp:43
+msgid "Connect"
+msgstr "Подключиться"
+
+#: src/Menu/MultiPlayerMenu.cpp:57
+msgid "Create LAN Game"
+msgstr "Создать сетевую игру"
+
+#: src/Menu/MultiPlayerMenu.cpp:63
+msgid "Create Internet Game"
+msgstr "Создать интернет-игру"
+
+#: src/Menu/MultiPlayerMenu.cpp:74
+msgid "LAN Games"
+msgstr "Сетевые игры"
+
+#: src/Menu/MultiPlayerMenu.cpp:79
+msgid "Internet Games"
+msgstr "Интернет-игры"
+
+#: src/Menu/MultiPlayerMenu.cpp:106
+msgid "Join"
+msgstr "Присоединиться"
+
+#: src/Menu/MultiPlayerMenu.cpp:165 src/Menu/MultiPlayerMenu.cpp:188
+msgid "Connecting..."
+msgstr "Подключение..."
+
+#: src/Menu/MultiPlayerMenu.cpp:384
+msgid "The game host quit the game!"
+msgstr "Хозяин игры вышел из игры!"
+
+#: src/Menu/MultiPlayerMenu.cpp:388
+msgid "The server timed out!"
+msgstr "Время ожидания сервера истекло!"
+
+#: src/Menu/MultiPlayerMenu.cpp:392
+msgid "A player with the same name as yours already exists!"
+msgstr "Игрок с таким именем уже существует!"
+
+#: src/Menu/MultiPlayerMenu.cpp:396
+msgid "There is no free player slot in this game left!"
+msgstr "В игре не осталось свободных мест для игроков!"
+
+#: src/Menu/MultiPlayerMenu.cpp:400
+msgid "The connection to the game host was lost!"
+msgstr "Соединение с хозяином игры потеряно!"
+
+#: src/Menu/OptionsMenu.cpp:70
+msgid "Player Name"
+msgstr "Имя игрока"
+
+#: src/Menu/OptionsMenu.cpp:83
+msgid "Default Game Options"
+msgstr "Настройки дефолта"
+
+#: src/Menu/OptionsMenu.cpp:84
+msgid "Change..."
+msgstr "Изменить..."
+
+#: src/Menu/OptionsMenu.cpp:97
+msgid "Language"
+msgstr "Язык"
+
+#: src/Menu/OptionsMenu.cpp:116
+msgid "Campaign AI"
+msgstr "ИИ кампании"
+
+#: src/Menu/OptionsMenu.cpp:124
+msgid "Play Intro"
+msgstr "Воспроизводить вступление"
+
+#: src/Menu/OptionsMenu.cpp:161
+msgid "Health Bar Key"
+msgstr "Отображение полоски HP"
+
+#: src/Menu/OptionsMenu.cpp:175
+msgid "Toggle"
+msgstr "Нажать"
+
+#: src/Menu/OptionsMenu.cpp:176
+msgid "Hold"
+msgstr "Удерживать"
+
+#: src/Menu/OptionsMenu.cpp:189
+msgid "Range Key"
+msgstr "Отображение дальности"
+
+#: src/Menu/OptionsMenu.cpp:223
+msgid "Damage Numbers"
+msgstr "Цифры урона"
+
+#: src/Menu/OptionsMenu.cpp:225
+msgid "Off"
+msgstr "Выкл."
+
+#: src/Menu/OptionsMenu.cpp:226
+msgid "All"
+msgstr "Все"
+
+#: src/Menu/OptionsMenu.cpp:227
+msgid "Crits"
+msgstr "Только криты"
+
+#: src/Menu/OptionsMenu.cpp:236
+msgid "Small"
+msgstr "Мелкие"
+
+#: src/Menu/OptionsMenu.cpp:237
+msgid "Medium"
+msgstr "Средние"
+
+#: src/Menu/OptionsMenu.cpp:238
+msgid "Large"
+msgstr "Большие"
+
+#: src/Menu/OptionsMenu.cpp:251
+msgid "AutoSave Slots"
+msgstr "Слоты автосэйвов"
+
+#: src/Menu/OptionsMenu.cpp:263
+msgid "AutoSave Interval"
+msgstr "Интервал"
+
+#: src/Menu/OptionsMenu.cpp:265
+msgid "%d min"
+msgstr "%d мин"
+
+#: src/Menu/OptionsMenu.cpp:279
+msgid "Menu Scale"
+msgstr "Масштаб меню"
+
+#: src/Menu/OptionsMenu.cpp:135
+msgid "Video Resolution"
+msgstr "Разрешение видео"
+
+#: src/Menu/OptionsMenu.cpp:172
+msgid "Full Screen"
+msgstr "Полный экран"
+
+#: src/Menu/OptionsMenu.cpp:176
+msgid "Double Buffering"
+msgstr "Двойная буферизация"
+
+#: src/Menu/OptionsMenu.cpp:187
+msgid "Play SFX"
+msgstr "Воспроизводить звуковые эффекты"
+
+#: src/Menu/OptionsMenu.cpp:191
+msgid "Play Music"
+msgstr "Воспроизводить музыку"
+
+#: src/Menu/OptionsMenu.cpp:202
+msgid "Port"
+msgstr "Порт"
+
+#: src/Menu/OptionsMenu.cpp:214
+msgid "MetaServer"
+msgstr "Метасервер"
+
+#: src/Menu/OptionsMenu.cpp:231
+msgid "Accept"
+msgstr "Принять"
+
+#: src/Menu/OptionsMenu.cpp:285
+msgid "Please enter a Player Name."
+msgstr "Введите имя игрока."
+
+#: src/Menu/OptionsMenu.cpp:291
+#, c-format
+msgid "Server Port must be between 1 and 65535!\n"
+"Default Server Port is %d!"
+msgstr "Порт сервера должен быть от 1 до 65535!\n"
+"Порт сервера по умолчанию: %d."
+
+#: src/Menu/OptionsMenu.cpp:297
+msgid "Please enter a MetaServer."
+msgstr "Введите метасервер."
+
+#: src/Menu/SinglePlayerMenu.cpp:73
+msgid "CAMPAIGN"
+msgstr "КАМПАНИЯ"
+
+#: src/Menu/SinglePlayerMenu.cpp:80
+msgid "CUSTOM GAME"
+msgstr "СВОЯ ИГРА"
+
+#: src/Menu/SinglePlayerMenu.cpp:86
+msgid "SKIRMISH"
+msgstr "СРАЖЕНИЕ"
+
+#: src/Menu/SinglePlayerMenu.cpp:92
+msgid "LOAD GAME"
+msgstr "ЗАГРУЗИТЬ ИГРУ"
+
+#: src/Menu/SinglePlayerMenu.cpp:98
+msgid "LOAD REPLAY"
+msgstr "ЗАГРУЗИТЬ ПОВТОР"
+
+#: src/Menu/SinglePlayerMenu.cpp:104
+msgid "BACK"
+msgstr "НАЗАД"
+
+#: src/Menu/SinglePlayerMenu.cpp:163
+msgid "Load Replay"
+msgstr "Загрузить повтор"
+
+#: src/Menu/SinglePlayerSkirmishMenu.cpp:62
+msgid "Start"
+msgstr "Начать"
+
+#: src/sand.cpp:355
+msgid "@DUNE.ENG|253#Barracks"
+msgstr "@DUNE.ENG|253"
+
+#: src/sand.cpp:356
+msgid "@DUNE.ENG|249#Construction Yard"
+msgstr "@DUNE.ENG|249"
+
+#: src/sand.cpp:357
+msgid "@DUNE.ENG|263#Gun Turret"
+msgstr "@DUNE.ENG|263"
+
+#: src/sand.cpp:358
+msgid "@DUNE.ENG|241#Heacy Factory"
+msgstr "@DUNE.ENG|241"
+
+#: src/sand.cpp:359
+msgid "@DUNE.ENG|243#Hightech Factory"
+msgstr "@DUNE.ENG|243"
+
+#: src/sand.cpp:360
+msgid "@DUNE.ENG|245#House IX"
+msgstr "@DUNE.ENG|245"
+
+#: src/sand.cpp:361
+msgid "@DUNE.ENG|239#Light Factory"
+msgstr "@DUNE.ENG|239"
+
+#: src/sand.cpp:362
+msgid "@DUNE.ENG|237#Palace"
+msgstr "@DUNE.ENG|237"
+
+#: src/sand.cpp:363
+msgid "@DUNE.ENG|269#Radar"
+msgstr "@DUNE.ENG|269"
+
+#: src/sand.cpp:364
+msgid "@DUNE.ENG|256#Refinery"
+msgstr "@DUNE.ENG|256"
+
+#: src/sand.cpp:365
+msgid "@DUNE.ENG|259#Repair Yard"
+msgstr "@DUNE.ENG|259"
+
+#: src/sand.cpp:366
+msgid "@DUNE.ENG|265#Rocket Turret"
+msgstr "@DUNE.ENG|265"
+
+#: src/sand.cpp:367
+msgid "@DUNE.ENG|267#Silo"
+msgstr "@DUNE.ENG|267"
+
+#: src/sand.cpp:368
+msgid "@DUNE.ENG|233#Slab"
+msgstr "@DUNE.ENG|233"
+
+#: src/sand.cpp:369
+msgid "@DUNE.ENG|235#Slab (2x2)"
+msgstr "@DUNE.ENG|235"
+
+#: src/sand.cpp:370
+msgid "@DUNE.ENG|255#Starport"
+msgstr "@DUNE.ENG|255"
+
+#: src/sand.cpp:371
+msgid "@DUNE.ENG|261#Wall"
+msgstr "@DUNE.ENG|261"
+
+#: src/sand.cpp:372
+msgid "@DUNE.ENG|251#Windtrap"
+msgstr "@DUNE.ENG|251"
+
+#: src/sand.cpp:373
+msgid "@DUNE.ENG|247#WOR"
+msgstr "@DUNE.ENG|247"
+
+#: src/sand.cpp:375
+msgid "@DUNE.ENG|195#Carryall"
+msgstr "@DUNE.ENG|195"
+
+#: src/sand.cpp:376
+msgid "@DUNE.ENG|217#Devastator"
+msgstr "@DUNE.ENG|217"
+
+#: src/sand.cpp:377
+msgid "@DUNE.ENG|211#Deviator"
+msgstr "@DUNE.ENG|211"
+
+#: src/sand.cpp:378
+msgid "Frigate"
+msgstr "Фрегат"
+
+#: src/sand.cpp:379
+msgid "@DUNE.ENG|227#Harvester"
+msgstr "@DUNE.ENG|227"
+
+#: src/sand.cpp:380
+msgid "@DUNE.ENG|209#Launcher"
+msgstr "@DUNE.ENG|209"
+
+#: src/sand.cpp:381
+msgid "@DUNE.ENG|229#MCV"
+msgstr "@DUNE.ENG|229"
+
+#: src/sand.cpp:382
+msgid "@DUNE.ENG|197#Ornithopter"
+msgstr "@DUNE.ENG|197"
+
+#: src/sand.cpp:383
+msgid "@DUNE.ENG|225#Quad"
+msgstr "@DUNE.ENG|225"
+
+#: src/sand.cpp:384
+msgid "@DUNE.ENG|223#Raider Trike"
+msgstr "@DUNE.ENG|223"
+
+#: src/sand.cpp:385
+msgid "@DUNE.ENG|215#Siege Tank"
+msgstr "@DUNE.ENG|215"
+
+#: src/sand.cpp:386
+msgid "@DUNE.ENG|219#Sonic Tank"
+msgstr "@DUNE.ENG|219"
+
+#: src/sand.cpp:387
+msgid "@DUNE.ENG|213#Tank"
+msgstr "@DUNE.ENG|213"
+
+#: src/sand.cpp:388
+msgid "@DUNE.ENG|221#Trike"
+msgstr "@DUNE.ENG|221"
+
+#: src/sand.cpp:389
+msgid "@DUNE.ENG|207#Saboteur"
+msgstr "@DUNE.ENG|207"
+
+#: src/sand.cpp:390
+msgid "@DUNE.ENG|231#Sandworm"
+msgstr "@DUNE.ENG|231"
+
+#: src/sand.cpp:391
+msgid "@DUNE.ENG|203#Soldier"
+msgstr "@DUNE.ENG|203"
+
+#: src/sand.cpp:392
+msgid "@DUNE.ENG|205#Trooper"
+msgstr "@DUNE.ENG|205"
+
+#: src/sand.cpp:393
+msgid "Sonic/Devast./Devia."
+msgstr "Соник/Деваст./Девиат."
+
+#: src/sand.cpp:394
+msgid "@DUNE.ENG|199#Infantry"
+msgstr "@DUNE.ENG|199"
+
+#: src/sand.cpp:395
+msgid "@DUNE.ENG|201#Troopers"
+msgstr "@DUNE.ENG|201"
+
+#: src/sand.cpp:539
+msgid "top edge"
+msgstr "верхний край"
+
+#: src/sand.cpp:540
+msgid "right edge"
+msgstr "правый край"
+
+#: src/sand.cpp:541
+msgid "bottom edge"
+msgstr "нижний край"
+
+#: src/sand.cpp:542
+msgid "left edge"
+msgstr "левый край"
+
+#: src/sand.cpp:543
+msgid "random"
+msgstr "случайно"
+
+#: src/sand.cpp:544
+msgid "middle"
+msgstr "центр"
+
+#: src/sand.cpp:545
+msgid "enemy base"
+msgstr "база противника"
+
+#: src/sand.cpp:546
+msgid "home base"
+msgstr "собственная база"
+
+#: src/structures/BuilderBase.cpp:227 src/structures/StarPort.cpp:117
+msgid "Not enough money"
+msgstr "Недостаточно кредитов."
+
+#: src/structures/BuilderBase.cpp:320
+msgid "@DUNE.ENG|51#Construction is complete"
+msgstr "@DUNE.ENG|51"
+
+#: src/structures/Palace.cpp:154
+msgid "@DUNE.ENG|81#Missile is approaching"
+msgstr "@DUNE.ENG|81"
+
+#: src/structures/Palace.cpp:168
+msgid "Palace is ready"
+msgstr "Дворец готов."
+
+#: src/structures/Palace.cpp:243
+msgid "Unable to spawn Fremen"
+msgstr "Невозможно призвать Фременов."
+
+#: src/structures/Palace.cpp:258
+msgid "@DUNE.ENG|79#Saboteur is approaching"
+msgstr "@DUNE.ENG|79"
+
+#: src/structures/StarPort.cpp:108
+msgid "This unit is sold out"
+msgstr "Этот юнит закончился на складе"
+
+#: src/structures/StarPort.cpp:271
+msgid "@DUNE.ENG|80#Frigate has arrived"
+msgstr "@DUNE.ENG|80"
+
+#: src/structures/StarPort.cpp:399
+msgid "The order of the sold StarPort was moved to another StarPort"
+msgstr "Заказ был перенаправлен в другой Космопорт"
+
+#: src/structures/StarPort.cpp:423
+msgid "Last StarPort sold: the order was cancelled without a refund"
+msgstr "Последний Космопорт был продан: заказ был отменен без возврата кредитов"
+
+#: src/structures/StarPort.cpp:613
+msgid "A Guild Frigate is coming to pick up your credits"
+msgstr "Фрегат Гильдии прибудет за грузом с вашими кредитами"
+
+#: src/structures/StarPort.cpp:651
+msgid "Carryalls will pick up your credits"
+msgstr "Кэрриолы перевезут груз с вашими кредитами"
+
+#: src/structures/StarPort.cpp:735
+msgid "Credits received from an ally:"
+msgstr "Кредиты получены от союзника:"
+
+#: src/structures/StarPort.cpp:738
+msgid "Credits delivered to an ally:"
+msgstr "Кредиты переданы союзнику:"
+
+#: src/structures/StarPort.cpp:760
+msgid "Credits on board were lost:"
+msgstr "Перевозимые кредиты были потеряны:"
+
+#: src/units/MCV.cpp:89
+msgid "You cannot deploy here."
+msgstr "Здесь нельзя развернуть этот объект."
+
+#: src/GameInterface.cpp:126
+msgid "Repair: "
+msgstr "Ремонт: "
+
+#: src/GameInterface.cpp:128
+msgid "Carryalls take damaged vehicles to the repair yard when their health is below this value (Off, 15%, 20%, 35%, 50%). Click to change."
+msgstr "Кэрриэлы доставляют поврежденные транспортные средства на ремонтную площадку, когда их здоровье становится ниже этого значения (выключено, 15%, 20%, 35%, 50%). Работает, только если у вас есть кэрриэлы. Нажмите, чтобы изменить."
+
+#: src/GameInterface.cpp:130
+msgid "Drop: "
+msgstr "Сброс: "
+
+#: src/GameInterface.cpp:130
+msgid "Back"
+msgstr "Вернуть"
+
+#: src/GameInterface.cpp:130
+msgid "Here"
+msgstr "Оставить"
+
+#: src/GameInterface.cpp:132
+msgid "After the repair: Back = the Carryall takes the vehicle back to where it was picked up, Here = it stays at the repair yard. Click to change."
+msgstr "После ремонта: Вернуть = Кэрриэл доставит технику туда, откуда его забрали. Оставить = он останется на ремонтной площадке. Нажмите, чтобы изменить."
+
+#: src/GameInterface.cpp:146
+msgid "Power: "
+msgstr "Энергия: "
+
+#: src/GameInterface.cpp:157
+msgid "Spice Trap: "
+msgstr "Пасс. добыча: "
+
+#: src/GameInterface.cpp:157
+msgid "s"
+msgstr "сек"
+
+#: src/GameInterface.cpp:170
+msgid "Combat Units: "
+msgstr "Боевых юнитов: "
+
+#: src/GameInterface.cpp:173
+msgid "Harvesters: "
+msgstr "Харвестеры: "
+
+#: src/GameInterface.cpp:176
+msgid "Carryalls: "
+msgstr "Кэрриэлы: "
+
+#: include/GUI/ObjectInterfaces/BuilderInterface.h:57
+msgid "Transfer $"
+msgstr "Отправка $"
+
+#: include/GUI/ObjectInterfaces/BuilderInterface.h:60
+msgid "Send credits to an ally by Frigate or with Carryalls"
+msgstr "Отправить кредиты союзнику"
+
+#: include/GUI/dune/StarPortTransferWindow.h:70
+msgid "Transfer credits to an ally"
+msgstr "Передать кредиты союзнику"
+
+#: include/GUI/dune/StarPortTransferWindow.h:76
+msgid "Recipient"
+msgstr "Получатель"
+
+#: include/GUI/dune/StarPortTransferWindow.h:97
+msgid "Amount"
+msgstr "Сумма"
+
+#: include/GUI/dune/StarPortTransferWindow.h:116
+msgid "Frigate of the Guild (+25% markup)"
+msgstr "Фрегат Гильдии (+25% наценки)"
+
+#: include/GUI/dune/StarPortTransferWindow.h:118
+msgid "Own Carryalls"
+msgstr "Собственные Кэрриэлы"
+
+#: include/GUI/dune/StarPortTransferWindow.h:129
+msgid "Carryalls"
+msgstr "Кэрриэлы"
+
+#: include/GUI/dune/StarPortTransferWindow.h:151
+msgid "Send"
+msgstr "Отправить"
+
+#: include/GUI/dune/StarPortTransferWindow.h:185
+msgid "This StarPort does not exist any more."
+msgstr "Этот Старпорт больше не существует."
+
+#: include/GUI/dune/StarPortTransferWindow.h:247
+msgid "Available:"
+msgstr "Доступно:"
+
+#: include/GUI/dune/StarPortTransferWindow.h:247
+msgid "credits"
+msgstr "кредиты"
+
+#: include/GUI/dune/StarPortTransferWindow.h:253
+msgid "No allied player with a StarPort."
+msgstr "Ни у одного союзного игрока нет Старпорта."
+
+#: include/GUI/dune/StarPortTransferWindow.h:256
+msgid "Guild fee:"
+msgstr "Плата Гильдии:"
+
+#: include/GUI/dune/StarPortTransferWindow.h:256
+msgid "Total costs:"
+msgstr "Общая стоимость:"
+
+#: include/GUI/dune/StarPortTransferWindow.h:257
+msgid "The Frigate loads the credits at this StarPort when it arrives."
+msgstr "Фрегат Гильдии загрузит кредиты по прибытии в этот космопорт."
+
+#: include/GUI/dune/StarPortTransferWindow.h:259
+msgid "One Carryall carries up to"
+msgstr "Один кэрриэл вмещает до"
+
+#: include/GUI/dune/StarPortTransferWindow.h:259
+msgid "credits."
+msgstr "кредиты."
+
+#: include/GUI/dune/StarPortTransferWindow.h:260
+msgid "Your Carryalls:"
+msgstr "Ваши кэрриэлы:"
+
+#: include/GUI/dune/StarPortTransferWindow.h:262
+msgid "Capacity:"
+msgstr "Вместимость:"
+
+#: include/GUI/dune/StarPortTransferWindow.h:263
+msgid "Needed at least:"
+msgstr "Необходимо как минимум:"
+
+#: include/GUI/dune/StarPortTransferWindow.h:263
+msgid "Each carries:"
+msgstr "Каждый несет:"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:67
+msgid "Send power to:"
+msgstr "Отправка энергии:"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:72
+msgid "None"
+msgstr "Н и к о м у"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:105
+msgid "Mode:"
+msgstr "Р е ж и м :"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:109
+msgid "Cover deficit"
+msgstr "Покрывать дефицит"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:115
+msgid "Give maximum"
+msgstr "Отдавать максимум"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:131
+msgid "Sending"
+msgstr "Отправка"
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:131
+msgid " - loss = "
+msgstr " - потери = "
+
+#: include/GUI/ObjectInterfaces/PowerGridCenterInterface.h:136
+msgid "Receiving"
+msgstr "Получение"
+
+#: include/GUI/ObjectInterfaces/PowerStorageInterface.h:55
+msgid "Network"
+msgstr "Запас сети"
+
+#: include/GUI/ObjectInterfaces/PowerStorageInterface.h:61
+msgid "Deficit"
+msgstr "Дефицит"
+
+#: include/GUI/ObjectInterfaces/PowerStorageInterface.h:61
+msgid "Charging"
+msgstr "Скорость заряда"
+
+
