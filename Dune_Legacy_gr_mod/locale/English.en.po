@@ -36,3 +36,220 @@ msgstr "ENG"
 msgid "LanguagePakFiles"
 msgstr "ENGLISH.PAK,HARK.PAK,ATRE.PAK,ORDOS.PAK"
 
+
+
+
+# Descriptions of buildings and units in the tooltips of the production list.
+# Write the text into msgstr, \n starts a new line, long lines are wrapped automatically.
+# The values (hit points, damage, range) are taken from ObjectData.ini and added by the game.
+# Empty msgstr = the tooltip has no description.
+
+msgid "DESC_BARRACKS"
+msgstr ""
+
+msgid "DESC_GUN_TURRET"
+msgstr ""
+
+msgid "DESC_HEAVY_FACTORY"
+msgstr ""
+
+msgid "DESC_HEAVY_REFINERY"
+msgstr ""
+
+msgid "DESC_HIGH_TECH_FACTORY"
+msgstr ""
+
+msgid "DESC_HOLTZMAN_TURRET"
+msgstr ""
+
+msgid "DESC_HOUSE_IX"
+msgstr ""
+
+msgid "DESC_LIGHT_FACTORY"
+msgstr ""
+
+msgid "DESC_MEDIUM_FACTORY"
+msgstr ""
+
+msgid "DESC_PALACE"
+msgstr ""
+
+msgid "DESC_POWER_GRID_CENTER"
+msgstr ""
+
+msgid "DESC_POWER_STORAGE"
+msgstr ""
+
+msgid "DESC_RADAR"
+msgstr ""
+
+msgid "DESC_REFINERY"
+msgstr ""
+
+msgid "DESC_REPAIR_YARD"
+msgstr ""
+
+msgid "DESC_ROCKET_TURRET"
+msgstr ""
+
+msgid "DESC_SLAB1"
+msgstr ""
+
+msgid "DESC_SLAB4"
+msgstr ""
+
+msgid "DESC_SPICE_SILO"
+msgstr ""
+
+msgid "DESC_SPICE_TRAP"
+msgstr ""
+
+msgid "DESC_STARPORT"
+msgstr ""
+
+msgid "DESC_WALL"
+msgstr ""
+
+msgid "DESC_WINDTRAP"
+msgstr ""
+
+msgid "DESC_WOR"
+msgstr ""
+
+msgid "DESC_ARC_TANK"
+msgstr ""
+
+msgid "DESC_CARRYALL"
+msgstr ""
+
+msgid "DESC_DESERT_WARRIOR"
+msgstr ""
+
+msgid "DESC_DEVASTATOR"
+msgstr ""
+
+msgid "DESC_DEVIATOR"
+msgstr ""
+
+msgid "DESC_DOUBLE_TRIKE"
+msgstr ""
+
+msgid "DESC_DRILLING_PLATFORM"
+msgstr ""
+
+msgid "DESC_FEDAYKIN"
+msgstr ""
+
+msgid "DESC_FLAMETHROWER"
+msgstr ""
+
+msgid "DESC_FLAMETHROWER_TETRAX"
+msgstr ""
+
+msgid "DESC_FREMEN_SHOOTER"
+msgstr ""
+
+msgid "DESC_GRENADIER"
+msgstr ""
+
+msgid "DESC_HARVESTER"
+msgstr ""
+
+msgid "DESC_HEXER"
+msgstr ""
+
+msgid "DESC_HEXER_MLRS"
+msgstr ""
+
+msgid "DESC_HOLTZMAN_TANK"
+msgstr ""
+
+msgid "DESC_HOVER_TANK"
+msgstr ""
+
+msgid "DESC_HURRICANE"
+msgstr ""
+
+msgid "DESC_INFANTRY"
+msgstr ""
+
+msgid "DESC_LASER_TANK"
+msgstr ""
+
+msgid "DESC_LAUNCHER"
+msgstr ""
+
+msgid "DESC_MCV"
+msgstr ""
+
+msgid "DESC_MOBILE_HOWITZER"
+msgstr ""
+
+msgid "DESC_MULTIPLE_QUAD"
+msgstr ""
+
+msgid "DESC_NEEDLE_QUAD"
+msgstr ""
+
+msgid "DESC_ORNITHOPTER"
+msgstr ""
+
+msgid "DESC_PROMINENCE"
+msgstr ""
+
+msgid "DESC_QUAD"
+msgstr ""
+
+msgid "DESC_RAIDER_TRIKE"
+msgstr ""
+
+msgid "DESC_RAIL_QUAD"
+msgstr ""
+
+msgid "DESC_RETRIBUTION"
+msgstr ""
+
+msgid "DESC_ROCKET_QUAD"
+msgstr ""
+
+msgid "DESC_SARDAUKAR"
+msgstr ""
+
+msgid "DESC_SIEGE_TANK"
+msgstr ""
+
+msgid "DESC_SNIPER"
+msgstr ""
+
+msgid "DESC_SOLDIER"
+msgstr ""
+
+msgid "DESC_SONIC_QUAD"
+msgstr ""
+
+msgid "DESC_SONIC_TANK"
+msgstr ""
+
+msgid "DESC_SPEAR"
+msgstr ""
+
+msgid "DESC_SUPER_HARVESTER"
+msgstr ""
+
+msgid "DESC_TANK"
+msgstr ""
+
+msgid "DESC_TETRAX"
+msgstr ""
+
+msgid "DESC_TRIDENT"
+msgstr ""
+
+msgid "DESC_TRIKE"
+msgstr ""
+
+msgid "DESC_TROOPER"
+msgstr ""
+
+msgid "DESC_TROOPERS"
+msgstr ""
