@@ -2661,6 +2661,27 @@ msgstr "Показать другие юниты"
 msgid "Page"
 msgstr "Страница"
 
+msgid "This structure was captured recently and cannot be sold yet"
+msgstr "Здание недавно захвачено, продать его пока нельзя"
+
+msgid "Change map..."
+msgstr "Сменить карту..."
+
+msgid "Cannot read the map!"
+msgstr "Не удалось прочитать карту!"
+
+msgid "There are not enough places for all players!"
+msgstr "На карте не хватает мест для всех игроков!"
+
+msgid "The map was changed"
+msgstr "Карта изменена"
+
+msgid "on"
+msgstr "вкл."
+
+msgid "off"
+msgstr "выкл."
+
 
 
 

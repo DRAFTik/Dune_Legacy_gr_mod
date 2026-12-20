@@ -670,6 +670,14 @@ PICTURES LOADED FROM sprites.ini
       Harkonnen  file for zoom 2
       recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
       faction pixels: unknown
+  Ping_Map   (animated ping on the map (horizontal sheet, PingFrames / PingFrameDuration in [Options]))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Ping_Minimap   (animated ping on the minimap (like Ping_Map, only zoom 2 is used, drawn 1:1))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
   BountyContractMarker   (marker beside the health bar of an active bounty target (one static image per zoom level))
       Harkonnen  file for zoom 2
       recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
@@ -855,6 +863,8 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   SpiceBomb              Spice Bomb stages (horizontal sheet, one tile per stage; SpiceBombFrames / SpiceBombFrameStep in [Options])
   StructureOwnerMarker   faction ownership marker overlay for structures
   low_power              icon over the windtraps while the house lacks energy (visible to the owner and allies; horizontal sheet, LowPowerFrames / LowPowerFrameDuration / LowPowerOffsetX / LowPowerOffsetY in [Options]; one file for all houses: 'low_power Harkonnen <zoom> = file.bmp')
+  Ping_Map               animated ping on the map (horizontal sheet, PingFrames / PingFrameDuration in [Options])
+  Ping_Minimap           animated ping on the minimap (like Ping_Map, only zoom 2 is used, drawn 1:1)
   BountyContractMarker   marker beside the health bar of an active bounty target (one static image per zoom level)
   Flamethrower           Flamethrower (infantry sheet, 4 columns x 3 rows)
   Grenadier              Grenadier (infantry sheet, 4 columns x 3 rows)
