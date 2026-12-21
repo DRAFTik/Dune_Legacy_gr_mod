@@ -30,6 +30,10 @@ msgstr "Улучшить это здание (клавиша: U)"
 msgid "Repair this structure (Hotkey: R)"
 msgstr "Отремонтировать это здание (клавиша: R)"
 
+#: include/GUI/ObjectInterfaces/DefaultStructureInterface.h:58
+msgid "Sell this structure for 50% of its original cost"
+msgstr "Продать эту постройку за 50% от её первоначальной стоимости"
+
 #: include/GUI/ObjectInterfaces/MultiUnitInterface.h:68
 #: include/GUI/ObjectInterfaces/UnitInterface.h:55
 msgid "Move to a position (Hotkey: M)"
@@ -1137,6 +1141,30 @@ msgstr "@DUNE.ENG|134"
 #: src/Game.cpp:1681
 msgid "DESYNC DETECTED!!! WASTED!!!"
 msgstr "DESYNC DETECTED!!! ПОТРАЧЕНО!!!"
+
+#: src/Game.cpp:4596
+msgid "A second Radar is needed for an observation window."
+msgstr "Для окна наблюдения нужен второй радар."
+
+#: src/Game.cpp:4830
+msgid "Observation %d"
+msgstr "Наблюдение %d"
+
+#: src/Game.cpp:5158
+msgid "Quick save is not available here."
+msgstr "Быстрое сохранение здесь недоступно."
+
+#: src/Game.cpp:5190
+msgid "Quick load is not available here."
+msgstr "Быстрая загрузка здесь недоступна."
+
+#: src/Game.cpp:5197
+msgid "No quick save found."
+msgstr "Не найдено быстрых сохранений."
+
+#: src/Game.cpp:5209
+msgid "Quick save is corrupted."
+msgstr "Быстрое сохранение повреждено."
 
 #: src/GUI/dune/BuilderList.cpp:68
 msgid "Order"

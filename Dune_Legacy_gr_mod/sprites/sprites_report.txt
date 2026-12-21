@@ -28,6 +28,8 @@ WHAT EACH UNIT DRAWS  ([UnitGraphics] = hull, [UnitGunGraphics] = gun)
   RailQuad             hull = RailQuad           gun = -
   NeedleQuad           hull = NeedleQuad         gun = -
   Retribution          hull = Retribution_Base   gun = Retribution_Gun
+  FlakTank             hull = (original picture) gun = -
+  ScatterTank          hull = (original picture) gun = -
   HoverTank            hull = HoverTank          gun = -
   Hurricane            hull = (original picture) gun = Hurricane_Gun
 
@@ -307,6 +309,17 @@ PICTURES LOADED FROM sprites.ini
   PowerStorage   (Power Storage (2x2 tiles, frames like the Silo))
       Harkonnen  file for zoom 2
       no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  RefineryDual   (Refinery after the upgrade to two slots (3x2 tiles, 23 frames: 0 construction, 1-4 idle, 5-22 slots A/B))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
   PowerGridCenter   (Power Grid Center (2x2 tiles, 12 frames: 0 construction, 1 neutral, 2..11 exchange with Harkonnen..Novebruns))
       Harkonnen  file for zoom 2
       no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
@@ -785,6 +798,7 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   HoltzmanTurret         Holtzman Turret
   SpiceTrap              Spice Trap
   PowerStorage           Power Storage (2x2 tiles, frames like the Silo)
+  RefineryDual           Refinery after the upgrade to two slots (3x2 tiles, 23 frames: 0 construction, 1-4 idle, 5-22 slots A/B)
   PowerGridCenter        Power Grid Center (2x2 tiles, 12 frames: 0 construction, 1 neutral, 2..11 exchange with Harkonnen..Novebruns)
   Wall                   Wall
   Bullet_SmallRocket     
@@ -853,6 +867,10 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   NeedleQuad             Needle Quad (one piece, like the Quad)
   Retribution_Base       hull of Retribution (8 views, tank scheme)
   Retribution_Gun        gun of Retribution (8 views, drawn over the hull like the Tank gun)
+  FlakTank_Base          hull of Flak Tank (8 views, tank scheme)
+  FlakTank_Gun           gun of Flak Tank (8 views, drawn over the hull like the Tank gun)
+  ScatterTank_Base       hull of Scatter Tank (8 views, tank scheme)
+  ScatterTank_Gun        gun of Scatter Tank (8 views, drawn over the hull like the Tank gun)
   MobileHowitzer         Mobile Howitzer travel configuration (8 views)
   MobileHowitzer_Base    Mobile Howitzer deployed hull (8 views)
   MobileHowitzer_Gun     Mobile Howitzer deployed gun (8 views)
