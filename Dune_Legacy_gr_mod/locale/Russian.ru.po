@@ -31,8 +31,8 @@ msgid "Repair this structure (Hotkey: R)"
 msgstr "Отремонтировать это здание (клавиша: R)"
 
 #: include/GUI/ObjectInterfaces/DefaultStructureInterface.h:58
-msgid "Sell this structure for 50% of its original cost"
-msgstr "Продать эту постройку за 50% от её первоначальной стоимости"
+msgid "Sell this structure for %d%% of its original cost"
+msgstr "Продать эту постройку за %d%% от её первоначальной стоимости"
 
 #: include/GUI/ObjectInterfaces/MultiUnitInterface.h:68
 #: include/GUI/ObjectInterfaces/UnitInterface.h:55
@@ -1259,11 +1259,11 @@ msgstr "При включении убитые песчаные черви че�
 
 #: src/GUI/dune/GameOptionsWindow.cpp:92
 msgid "Killed Sandworms Drop Spice"
-msgstr "Убитые песчаные черви оставляют пряность"
+msgstr "Убитые песчаные черви оставляют спайс"
 
 #: src/GUI/dune/GameOptionsWindow.cpp:93
 msgid "If checked killed sandworms drop some spice."
-msgstr "При включении убитые песчаные черви оставляют немного пряности."
+msgstr "При включении убитые песчаные черви оставляют немного спайса."
 
 #: src/GUI/dune/GameOptionsWindow.cpp:98
 msgid "All Palaces has Death Hand"
@@ -1554,7 +1554,7 @@ msgstr "Время истекло"
 #: src/MapEditor/MapSettingsWindow.cpp:169
 #: src/MapEditor/MapSettingsWindow.cpp:203
 msgid "Spice quota reached"
-msgstr "Достигнута квота пряности"
+msgstr "Достигнута квота спайса"
 
 #: src/MapEditor/MapSettingsWindow.cpp:176
 msgid "Player has no units/structures left"
@@ -1663,7 +1663,7 @@ msgstr "Скалы:"
 
 #: src/MapEditor/NewMapWindow.cpp:146
 msgid "Spice:"
-msgstr "Пряность:"
+msgstr "Спайс:"
 
 #: src/MapEditor/NewMapWindow.cpp:223
 msgid "Create"
@@ -1951,7 +1951,7 @@ msgstr "Уничтожено"
 
 #: src/Menu/CustomGameStatsMenu.cpp:74
 msgid "Harvested Spice"
-msgstr "Добытая пряность"
+msgstr "Добытый спайс"
 
 #: src/Menu/MainMenu.cpp:68
 msgid "SINGLE PLAYER"
@@ -2063,7 +2063,7 @@ msgstr "ИИ кампании"
 
 #: src/Menu/OptionsMenu.cpp:124
 msgid "Play Intro"
-msgstr "Воспроизводить вступление"
+msgstr "Вступление"
 
 #: src/Menu/OptionsMenu.cpp:161
 msgid "Health Bar Key"
@@ -2139,11 +2139,11 @@ msgstr "Двойная буферизация"
 
 #: src/Menu/OptionsMenu.cpp:187
 msgid "Play SFX"
-msgstr "Воспроизводить звуковые эффекты"
+msgstr "Звуки"
 
 #: src/Menu/OptionsMenu.cpp:191
 msgid "Play Music"
-msgstr "Воспроизводить музыку"
+msgstr "Музыка"
 
 #: src/Menu/OptionsMenu.cpp:202
 msgid "Port"
@@ -2171,6 +2171,269 @@ msgstr "Порт сервера должен быть от 1 до 65535!\n"
 #: src/Menu/OptionsMenu.cpp:297
 msgid "Please enter a MetaServer."
 msgstr "Введите метасервер."
+
+msgid "Game"
+msgstr "Игра"
+
+msgid "Control"
+msgstr "Управление"
+
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgid "System"
+msgstr "Системное"
+
+
+
+msgid "Game Speed"
+msgstr "Скорость игры"
+
+msgid "Scroll Speed"
+msgstr "Скорость прокрутки"
+
+msgid "Keys"
+msgstr "Клавиши"
+
+msgid "Auto Repair"
+msgstr "Автопочинка юнитов"
+
+msgid "Return after repair"
+msgstr "Возврат после"
+
+msgid "Scroll up"
+msgstr "Камера вверх"
+
+msgid "Scroll down"
+msgstr "Камера вниз"
+
+msgid "Scroll left"
+msgstr "Камера влево"
+
+msgid "Scroll right"
+msgstr "Камера вправо"
+
+msgid "Attack"
+msgstr "Атака (A-клик)"
+
+msgid "Move"
+msgstr "Движение"
+
+msgid "Repair / Return"
+msgstr "Ремонт / Возврат"
+
+msgid "Place structure"
+msgstr "Разместить"
+
+msgid "Deselect all"
+msgstr "Снять выделение"
+
+msgid "Group 1"
+msgstr "Группа 1"
+
+msgid "Group 2"
+msgstr "Группа 2"
+
+msgid "Group 3"
+msgstr "Группа 3"
+
+msgid "Group 4"
+msgstr "Группа 4"
+
+msgid "Group 5"
+msgstr "Группа 5"
+
+msgid "Group 6"
+msgstr "Группа 6"
+
+msgid "Group 7"
+msgstr "Группа 7"
+
+msgid "Group 8"
+msgstr "Группа 8"
+
+msgid "Group 9"
+msgstr "Группа 9"
+
+msgid "Health bars"
+msgstr "Полоски HP"
+msgid "Health Bars"
+msgstr "Полоски HP"
+
+msgid "Weapon range"
+msgstr "Радиус атаки"
+msgid "Weapon Range"
+msgstr "Радиус атаки"
+
+msgid "Standard zoom"
+msgstr "Дефолт зум"
+
+msgid "Zoom 1x"
+msgstr "Зум 1x"
+
+msgid "Zoom 2x"
+msgstr "Зум 2x"
+
+msgid "Zoom 3x"
+msgstr "Зум 3x"
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Game slower"
+msgstr "Замедлить темп"
+
+msgid "Game faster"
+msgstr "Ускорить темп"
+
+msgid "Skip 30 sec."
+msgstr "Пропустить 30 с."
+
+msgid "Skip 2 min."
+msgstr "Пропустить 2 мин."
+
+msgid "Quick save"
+msgstr "Быстрое сохр."
+
+msgid "Quick load"
+msgstr "Быстрая загрузка"
+
+msgid "Chat"
+msgstr "Чат"
+
+msgid "Show time"
+msgstr "Часы"
+
+msgid "Show FPS"
+msgstr "Счётчик FPS"
+
+msgid "Sound on / off"
+msgstr "Звуки вкл/выкл"
+
+msgid "Music on / off"
+msgstr "Музыка вкл/выкл"
+
+msgid "Screenshot"
+msgstr "Скриншот"
+
+msgid "Defaults"
+msgstr "Сброс"
+
+msgid "Fixed: Esc = menu / cancel, Ctrl + group = save group, Shift + group = add, Alt + Enter = full screen, Ctrl + P = screenshot"
+msgstr "Фиксированно: Esc = меню / отмена, Ctrl + группа = сохранить группу, Shift + группа = добавить, Alt + Enter = полноэкранный режим, Ctrl + P = сделать скриншот"
+
+msgid "Click a key to change it."
+msgstr "Нажмите на клавишу, чтобы изменить её."
+
+msgid "Press the new key for \"%s\". Esc = cancel, Delete = no key."
+msgstr "Нажмите на новую кнопку для \"%s\". Esc = отмена, Delete = стереть кнопку."
+
+msgid "Interval"
+msgstr "Интервал"
+
+msgid "By key"
+msgstr "По кнопке"
+
+msgid "Always"
+msgstr "Всегда"
+
+msgid "Attack Move"
+msgstr "А-клик"
+
+msgid "Team Selection Colors"
+msgstr "Командные цвета в лобби"
+
+msgid "Zoom Min / Max / Dots"
+msgstr "Зум Мин / Макс / Точки"
+
+msgid "Dot Size Inf./Veh./Air/Worm"
+msgstr "Размер точек Пех./Тех./Воз./Червь"
+
+msgid "Mentat announcements"
+msgstr "Оповещения ментата"
+
+msgid "Music Volume"
+msgstr "Громкость музыки"
+
+msgid "Sound Volume"
+msgstr "Громкость звуков"
+
+msgid "Options"
+msgstr "Настройки"
+
+msgid "Video"
+msgstr "Графика"
+
+msgid "Sound"
+msgstr "Звуки"
+
+msgid "Other"
+msgstr "Прочее"
+
+
+### СТАТА
+msgid "War"
+msgstr "Бои"
+msgid "Army"
+msgstr "Армия"
+msgid "Economy"
+msgstr "Экономика"
+msgid "Palace"
+msgstr "Дворец"
+
+
+
+msgid "Lost"
+msgstr "Потеряно"
+
+msgid "Exchange"
+msgstr "Размен 1 к Х"
+
+msgid "Kills units/bld."
+msgstr "Уничтожено юн/зд"
+
+msgid "Damage dealt"
+msgstr "Нанесено урона"
+
+msgid "Units built"
+msgstr "Юнитов произведено"
+
+msgid "Army value"
+msgstr "Стоимость армии"
+
+msgid "Aircraft built"
+msgstr "ВВС произведено"
+
+msgid "Aircraft value"
+msgstr "Стоимость ВВС"
+
+msgid "Harvesters lost"
+msgstr "Потеряно харвестеров"
+
+msgid "Captured/sold"
+msgstr "Захвачено/продано"
+
+msgid "Sold for"
+msgstr "Продано"
+
+msgid "Palace uses"
+msgstr "Абилок использовано"
+
+msgid "Palace damage"
+msgstr "Урон абилок"
+
+msgid "Destroyed by palace"
+msgstr "Уничтожено абилками"
+
+msgid "Damage per use"
+msgstr "Средний урон"
+
+
+
+
+
+msgid "Download"
+msgstr "Загрузки карт"
 
 #: src/Menu/SinglePlayerMenu.cpp:73
 msgid "CAMPAIGN"
