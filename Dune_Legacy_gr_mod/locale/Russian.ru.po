@@ -1079,39 +1079,39 @@ msgstr "Вы провалили свою миссию."
 
 #: src/Game.cpp:894
 msgid "@DUNE.ENG|226#Harvester"
-msgstr "@DUNE.ENG|226"
+msgstr "Харвестер"
 
 #: src/Game.cpp:899
 msgid "@DUNE.ENG|124#full and awaiting pickup"
-msgstr "@DUNE.ENG|124"
+msgstr " заполнен на %d%% и ждёт керриолл"
 
 #: src/Game.cpp:901
 msgid "@DUNE.ENG|123#full and returning"
-msgstr "@DUNE.ENG|123"
+msgstr " заполнен на %d%% и возвращается"
 
 #: src/Game.cpp:903
 msgid "@DUNE.ENG|122#full and harvesting"
-msgstr "@DUNE.ENG|122"
+msgstr " заполнен на %d%% и собирает спайс"
 
 #: src/Game.cpp:905
 msgid "@DUNE.ENG|121#full"
-msgstr "@DUNE.ENG|121"
+msgstr " заполнен на %d%%"
 
 #: src/Game.cpp:910
 msgid "@DUNE.ENG|128#empty and awaiting pickup"
-msgstr "@DUNE.ENG|128"
+msgstr " пуст и ждёт керриолл"
 
 #: src/Game.cpp:912
 msgid "@DUNE.ENG|127#empty and returning"
-msgstr "@DUNE.ENG|127"
+msgstr " пуст и возвращается"
 
 #: src/Game.cpp:914
 msgid "@DUNE.ENG|126#empty and harvesting"
-msgstr "@DUNE.ENG|126"
+msgstr " пуст и собирает спайс"
 
 #: src/Game.cpp:916
 msgid "@DUNE.ENG|125#empty"
-msgstr "@DUNE.ENG|125"
+msgstr " пуст"
 
 #: src/Game.cpp:2108 src/Game.cpp:2118 src/GUI/dune/GameOptionsWindow.cpp:107
 msgid "Game speed"
@@ -1121,32 +1121,10 @@ msgstr "Скорость игры"
 msgid "Screenshot saved"
 msgstr "Снимок экрана сохранён"
 
-#: src/Game.cpp:2296
-msgid "Game resumed!"
-msgstr "Игра продолжена!"
-
-#: src/Game.cpp:2299
-msgid "Game paused!"
-msgstr "Игра приостановлена!"
-
-#: src/Game.cpp:2331 src/Game.cpp:2352
-msgid "@DUNE.ENG|135#Cannot place slab here."
-msgstr "@DUNE.ENG|135"
-
-#: src/Game.cpp:2365
-#, c-format
-msgid "@DUNE.ENG|134#Cannot place %%s here."
-msgstr "@DUNE.ENG|134"
-
-#: src/Game.cpp:1681
-msgid "DESYNC DETECTED!!! WASTED!!!"
-msgstr "DESYNC DETECTED!!! ПОТРАЧЕНО!!!"
-
-#: src/Game.cpp:4596
+#: src/Game.cpp (gmod: observation windows of the radars)
 msgid "A second Radar is needed for an observation window."
 msgstr "Для окна наблюдения нужен второй радар."
 
-#: src/Game.cpp:4830
 msgid "Observation %d"
 msgstr "Наблюдение %d"
 
@@ -1165,6 +1143,27 @@ msgstr "Не найдено быстрых сохранений."
 #: src/Game.cpp:5209
 msgid "Quick save is corrupted."
 msgstr "Быстрое сохранение повреждено."
+
+#: src/Game.cpp:2296
+msgid "Game resumed!"
+msgstr "Игра продолжена!"
+
+#: src/Game.cpp:2299
+msgid "Game paused!"
+msgstr "Игра приостановлена!"
+
+#: src/Game.cpp:2331 src/Game.cpp:2352
+msgid "@DUNE.ENG|135#Cannot place slab here."
+msgstr "Здесь нельзя заложить фундамент."
+
+#: src/Game.cpp:2365
+#, c-format
+msgid "@DUNE.ENG|134#Cannot place %%s here."
+msgstr "Нельзя построить здесь: %s."
+
+#: src/Game.cpp:1681
+msgid "DESYNC DETECTED!!! WASTED!!!"
+msgstr "DESYNC DETECTED!!! ПОТРАЧЕНО!!!"
 
 #: src/GUI/dune/BuilderList.cpp:68
 msgid "Order"
@@ -1266,6 +1265,12 @@ msgid "If checked killed sandworms drop some spice."
 msgstr "При включении убитые песчаные черви оставляют немного спайса."
 
 #: src/GUI/dune/GameOptionsWindow.cpp:98
+msgid "Talkative Claude AI"
+msgstr "Говорливый ClaudeAI"
+
+msgid "The Claude AIs tease enemies and allies in the chat, answer to teasing and sometimes tell their real plans."
+msgstr "Боты Claude AI подкалывают в чате врагов и союзников, отвечают на подколы и иногда выдают свои настоящие планы."
+
 msgid "All Palaces has Death Hand"
 msgstr "Death Hand во всех дворцах"
 
@@ -1361,7 +1366,7 @@ msgstr "Ожидание других игроков... "
 
 #: src/House.cpp:294
 msgid "@DUNE.ENG|145#As insufficient spice storage is available, spice is lost."
-msgstr "@DUNE.ENG|145"
+msgstr "Хранилища спайса переполнены. Излишки теряются."
 
 #: src/House.cpp:449
 #, c-format
@@ -1425,7 +1430,7 @@ msgstr "Нет доступных карт"
 #: src/MapEditor/MapEditor.cpp:132 src/MapEditor/MapEditorInterface.cpp:103
 #: src/MapEditor/NewMapWindow.cpp:58
 msgid "New Map"
-msgstr "New Map"
+msgstr "Новая карта"
 
 #: src/MapEditor/MapEditorInterface.cpp:96
 msgid "Leave Mapeditor"
@@ -1799,86 +1804,86 @@ msgstr "до"
 #: src/Menu/CampaignStatsMenu.cpp:58
 #, c-format
 msgid "@DUNE.ENG|21#Score: %d"
-msgstr "@DUNE.ENG|21"
+msgstr "Счёт: %d"
 
 #: src/Menu/CampaignStatsMenu.cpp:62 src/Menu/CustomGameStatsMenu.cpp:172
 #, c-format
 msgid "@DUNE.ENG|22#Time: %d:%02d"
-msgstr "@DUNE.ENG|22"
+msgstr "Время: %d ч %d мин"
 
 #: src/Menu/CampaignStatsMenu.cpp:67
 msgid "@DUNE.ENG|23#You have attained the rank"
-msgstr "@DUNE.ENG|23"
+msgstr "Вы получили звание"
 
 #: src/Menu/CampaignStatsMenu.cpp:76
 msgid "@DUNE.ENG|26#Spice harvested by"
-msgstr "@DUNE.ENG|26"
+msgstr "Собрано спайса"
 
 #: src/Menu/CampaignStatsMenu.cpp:81
 msgid "@DUNE.ENG|24#Units destroyed by"
-msgstr "@DUNE.ENG|24"
+msgstr "Уничтожено юнитов"
 
 #: src/Menu/CampaignStatsMenu.cpp:86
 msgid "@DUNE.ENG|25#Buildings destroyed by"
-msgstr "@DUNE.ENG|25"
+msgstr "Уничтожено зданий"
 
 #: src/Menu/CampaignStatsMenu.cpp:93 src/Menu/CampaignStatsMenu.cpp:131
 #: src/Menu/CampaignStatsMenu.cpp:169
 msgid "@DUNE.ENG|329#You:"
-msgstr "@DUNE.ENG|329"
+msgstr "Вы:"
 
 #: src/Menu/CampaignStatsMenu.cpp:111 src/Menu/CampaignStatsMenu.cpp:149
 #: src/Menu/CampaignStatsMenu.cpp:187
 msgid "@DUNE.ENG|330#Enemy:"
-msgstr "@DUNE.ENG|330"
+msgstr "Враг:"
 
 #: src/Menu/CampaignStatsMenu.cpp:487
 msgid "@DUNE.ENG|282#Emperor"
-msgstr "@DUNE.ENG|282"
+msgstr "Император"
 
 #: src/Menu/CampaignStatsMenu.cpp:488
 msgid "@DUNE.ENG|281#Ruler of Arrakis"
-msgstr "@DUNE.ENG|281"
+msgstr "Правитель Арракиса"
 
 #: src/Menu/CampaignStatsMenu.cpp:489
 msgid "@DUNE.ENG|280#Chief Warlord"
-msgstr "@DUNE.ENG|280"
+msgstr "Верховный полководец"
 
 #: src/Menu/CampaignStatsMenu.cpp:490
 msgid "@DUNE.ENG|279#Warlord"
-msgstr "@DUNE.ENG|279"
+msgstr "Полководец"
 
 #: src/Menu/CampaignStatsMenu.cpp:491
 msgid "@DUNE.ENG|278#Base Commander"
-msgstr "@DUNE.ENG|278"
+msgstr "Командир базы"
 
 #: src/Menu/CampaignStatsMenu.cpp:492
 msgid "@DUNE.ENG|277#Outpost Commander"
-msgstr "@DUNE.ENG|277"
+msgstr "Командир аванпоста"
 
 #: src/Menu/CampaignStatsMenu.cpp:493
 msgid "@DUNE.ENG|276#Squad Leader"
-msgstr "@DUNE.ENG|276"
+msgstr "Командир отряда"
 
 #: src/Menu/CampaignStatsMenu.cpp:494
 msgid "@DUNE.ENG|275#Dune Trooper"
-msgstr "@DUNE.ENG|275"
+msgstr "Боец Дюны"
 
 #: src/Menu/CampaignStatsMenu.cpp:495
 msgid "@DUNE.ENG|274#Sand Warrior"
-msgstr "@DUNE.ENG|274"
+msgstr "Воин песков"
 
 #: src/Menu/CampaignStatsMenu.cpp:496
 msgid "@DUNE.ENG|273#Desert Mongoose"
-msgstr "@DUNE.ENG|273"
+msgstr "Пустынный мангуст"
 
 #: src/Menu/CampaignStatsMenu.cpp:497
 msgid "@DUNE.ENG|272#Sand Snake"
-msgstr "@DUNE.ENG|272"
+msgstr "Песчаная змея"
 
 #: src/Menu/CampaignStatsMenu.cpp:498
 msgid "@DUNE.ENG|271#Sand Flea"
-msgstr "@DUNE.ENG|271"
+msgstr "Песчаная блоха"
 
 #: src/Menu/CustomGameMenu.cpp:57
 msgid "LAN Game"
@@ -1979,19 +1984,19 @@ msgstr "ВЫХОД"
 
 #: src/Menu/MapChoice.cpp:68
 msgid "@DUNE.ENG|283#Three Houses have come to Dune..."
-msgstr "@DUNE.ENG|283"
+msgstr "Три Дома прибыли на Дюну."
 
 #: src/Menu/MapChoice.cpp:69
 msgid "@DUNE.ENG|284#...to take control of the land..."
-msgstr "@DUNE.ENG|284"
+msgstr "Чтобы захватить власть над землёй."
 
 #: src/Menu/MapChoice.cpp:70
 msgid "@DUNE.ENG|285#...that has become divided."
-msgstr "@DUNE.ENG|285"
+msgstr "Землёй, что стала разделённой."
 
 #: src/Menu/MapChoice.cpp:205
 msgid "@DUNE.ENG|286#Select next region"
-msgstr "@DUNE.ENG|286"
+msgstr "Выберите следующий регион"
 
 #: src/Menu/MultiPlayerMenu.cpp:43
 msgid "Connect"
@@ -2172,269 +2177,6 @@ msgstr "Порт сервера должен быть от 1 до 65535!\n"
 msgid "Please enter a MetaServer."
 msgstr "Введите метасервер."
 
-msgid "Game"
-msgstr "Игра"
-
-msgid "Control"
-msgstr "Управление"
-
-msgid "Interface"
-msgstr "Интерфейс"
-
-msgid "System"
-msgstr "Системное"
-
-
-
-msgid "Game Speed"
-msgstr "Скорость игры"
-
-msgid "Scroll Speed"
-msgstr "Скорость прокрутки"
-
-msgid "Keys"
-msgstr "Клавиши"
-
-msgid "Auto Repair"
-msgstr "Автопочинка юнитов"
-
-msgid "Return after repair"
-msgstr "Возврат после"
-
-msgid "Scroll up"
-msgstr "Камера вверх"
-
-msgid "Scroll down"
-msgstr "Камера вниз"
-
-msgid "Scroll left"
-msgstr "Камера влево"
-
-msgid "Scroll right"
-msgstr "Камера вправо"
-
-msgid "Attack"
-msgstr "Атака (A-клик)"
-
-msgid "Move"
-msgstr "Движение"
-
-msgid "Repair / Return"
-msgstr "Ремонт / Возврат"
-
-msgid "Place structure"
-msgstr "Разместить"
-
-msgid "Deselect all"
-msgstr "Снять выделение"
-
-msgid "Group 1"
-msgstr "Группа 1"
-
-msgid "Group 2"
-msgstr "Группа 2"
-
-msgid "Group 3"
-msgstr "Группа 3"
-
-msgid "Group 4"
-msgstr "Группа 4"
-
-msgid "Group 5"
-msgstr "Группа 5"
-
-msgid "Group 6"
-msgstr "Группа 6"
-
-msgid "Group 7"
-msgstr "Группа 7"
-
-msgid "Group 8"
-msgstr "Группа 8"
-
-msgid "Group 9"
-msgstr "Группа 9"
-
-msgid "Health bars"
-msgstr "Полоски HP"
-msgid "Health Bars"
-msgstr "Полоски HP"
-
-msgid "Weapon range"
-msgstr "Радиус атаки"
-msgid "Weapon Range"
-msgstr "Радиус атаки"
-
-msgid "Standard zoom"
-msgstr "Дефолт зум"
-
-msgid "Zoom 1x"
-msgstr "Зум 1x"
-
-msgid "Zoom 2x"
-msgstr "Зум 2x"
-
-msgid "Zoom 3x"
-msgstr "Зум 3x"
-
-msgid "Pause"
-msgstr "Пауза"
-
-msgid "Game slower"
-msgstr "Замедлить темп"
-
-msgid "Game faster"
-msgstr "Ускорить темп"
-
-msgid "Skip 30 sec."
-msgstr "Пропустить 30 с."
-
-msgid "Skip 2 min."
-msgstr "Пропустить 2 мин."
-
-msgid "Quick save"
-msgstr "Быстрое сохр."
-
-msgid "Quick load"
-msgstr "Быстрая загрузка"
-
-msgid "Chat"
-msgstr "Чат"
-
-msgid "Show time"
-msgstr "Часы"
-
-msgid "Show FPS"
-msgstr "Счётчик FPS"
-
-msgid "Sound on / off"
-msgstr "Звуки вкл/выкл"
-
-msgid "Music on / off"
-msgstr "Музыка вкл/выкл"
-
-msgid "Screenshot"
-msgstr "Скриншот"
-
-msgid "Defaults"
-msgstr "Сброс"
-
-msgid "Fixed: Esc = menu / cancel, Ctrl + group = save group, Shift + group = add, Alt + Enter = full screen, Ctrl + P = screenshot"
-msgstr "Фиксированно: Esc = меню / отмена, Ctrl + группа = сохранить группу, Shift + группа = добавить, Alt + Enter = полноэкранный режим, Ctrl + P = сделать скриншот"
-
-msgid "Click a key to change it."
-msgstr "Нажмите на клавишу, чтобы изменить её."
-
-msgid "Press the new key for \"%s\". Esc = cancel, Delete = no key."
-msgstr "Нажмите на новую кнопку для \"%s\". Esc = отмена, Delete = стереть кнопку."
-
-msgid "Interval"
-msgstr "Интервал"
-
-msgid "By key"
-msgstr "По кнопке"
-
-msgid "Always"
-msgstr "Всегда"
-
-msgid "Attack Move"
-msgstr "А-клик"
-
-msgid "Team Selection Colors"
-msgstr "Командные цвета в лобби"
-
-msgid "Zoom Min / Max / Dots"
-msgstr "Зум Мин / Макс / Точки"
-
-msgid "Dot Size Inf./Veh./Air/Worm"
-msgstr "Размер точек Пех./Тех./Воз./Червь"
-
-msgid "Mentat announcements"
-msgstr "Оповещения ментата"
-
-msgid "Music Volume"
-msgstr "Громкость музыки"
-
-msgid "Sound Volume"
-msgstr "Громкость звуков"
-
-msgid "Options"
-msgstr "Настройки"
-
-msgid "Video"
-msgstr "Графика"
-
-msgid "Sound"
-msgstr "Звуки"
-
-msgid "Other"
-msgstr "Прочее"
-
-
-### СТАТА
-msgid "War"
-msgstr "Бои"
-msgid "Army"
-msgstr "Армия"
-msgid "Economy"
-msgstr "Экономика"
-msgid "Palace"
-msgstr "Дворец"
-
-
-
-msgid "Lost"
-msgstr "Потеряно"
-
-msgid "Exchange"
-msgstr "Размен 1 к Х"
-
-msgid "Kills units/bld."
-msgstr "Уничтожено юн/зд"
-
-msgid "Damage dealt"
-msgstr "Нанесено урона"
-
-msgid "Units built"
-msgstr "Юнитов произведено"
-
-msgid "Army value"
-msgstr "Стоимость армии"
-
-msgid "Aircraft built"
-msgstr "ВВС произведено"
-
-msgid "Aircraft value"
-msgstr "Стоимость ВВС"
-
-msgid "Harvesters lost"
-msgstr "Потеряно харвестеров"
-
-msgid "Captured/sold"
-msgstr "Захвачено/продано"
-
-msgid "Sold for"
-msgstr "Продано"
-
-msgid "Palace uses"
-msgstr "Абилок использовано"
-
-msgid "Palace damage"
-msgstr "Урон абилок"
-
-msgid "Destroyed by palace"
-msgstr "Уничтожено абилками"
-
-msgid "Damage per use"
-msgstr "Средний урон"
-
-
-
-
-
-msgid "Download"
-msgstr "Загрузки карт"
-
 #: src/Menu/SinglePlayerMenu.cpp:73
 msgid "CAMPAIGN"
 msgstr "КАМПАНИЯ"
@@ -2469,91 +2211,91 @@ msgstr "Начать"
 
 #: src/sand.cpp:355
 msgid "@DUNE.ENG|253#Barracks"
-msgstr "@DUNE.ENG|253"
+msgstr "Казармы"
 
 #: src/sand.cpp:356
 msgid "@DUNE.ENG|249#Construction Yard"
-msgstr "@DUNE.ENG|249"
+msgstr "Строительный двор"
 
 #: src/sand.cpp:357
 msgid "@DUNE.ENG|263#Gun Turret"
-msgstr "@DUNE.ENG|263"
+msgstr "Пушечная турель"
 
 #: src/sand.cpp:358
 msgid "@DUNE.ENG|241#Heacy Factory"
-msgstr "@DUNE.ENG|241"
+msgstr "Тяжёлая фабрика"
 
 #: src/sand.cpp:359
 msgid "@DUNE.ENG|243#Hightech Factory"
-msgstr "@DUNE.ENG|243"
+msgstr "Высокотехнологичная фабрика"
 
 #: src/sand.cpp:360
 msgid "@DUNE.ENG|245#House IX"
-msgstr "@DUNE.ENG|245"
+msgstr "Центр IX"
 
 #: src/sand.cpp:361
 msgid "@DUNE.ENG|239#Light Factory"
-msgstr "@DUNE.ENG|239"
+msgstr "Лёгкая фабрика"
 
 #: src/sand.cpp:362
 msgid "@DUNE.ENG|237#Palace"
-msgstr "@DUNE.ENG|237"
+msgstr "Дворец"
 
 #: src/sand.cpp:363
 msgid "@DUNE.ENG|269#Radar"
-msgstr "@DUNE.ENG|269"
+msgstr "Радар"
 
 #: src/sand.cpp:364
 msgid "@DUNE.ENG|256#Refinery"
-msgstr "@DUNE.ENG|256"
+msgstr "Переработка"
 
 #: src/sand.cpp:365
 msgid "@DUNE.ENG|259#Repair Yard"
-msgstr "@DUNE.ENG|259"
+msgstr "Ремонтная мастерская"
 
 #: src/sand.cpp:366
 msgid "@DUNE.ENG|265#Rocket Turret"
-msgstr "@DUNE.ENG|265"
+msgstr "Ракетная турель"
 
 #: src/sand.cpp:367
 msgid "@DUNE.ENG|267#Silo"
-msgstr "@DUNE.ENG|267"
+msgstr "Силос"
 
 #: src/sand.cpp:368
 msgid "@DUNE.ENG|233#Slab"
-msgstr "@DUNE.ENG|233"
+msgstr "Бетонная плита"
 
 #: src/sand.cpp:369
 msgid "@DUNE.ENG|235#Slab (2x2)"
-msgstr "@DUNE.ENG|235"
+msgstr "Бетонная плита 2x2"
 
 #: src/sand.cpp:370
 msgid "@DUNE.ENG|255#Starport"
-msgstr "@DUNE.ENG|255"
+msgstr "Космопорт"
 
 #: src/sand.cpp:371
 msgid "@DUNE.ENG|261#Wall"
-msgstr "@DUNE.ENG|261"
+msgstr "Стена"
 
 #: src/sand.cpp:372
 msgid "@DUNE.ENG|251#Windtrap"
-msgstr "@DUNE.ENG|251"
+msgstr "Ветрогенератор"
 
 #: src/sand.cpp:373
 msgid "@DUNE.ENG|247#WOR"
-msgstr "@DUNE.ENG|247"
+msgstr "Казармы WOR"
 
 #: src/sand.cpp:375
 msgid "@DUNE.ENG|195#Carryall"
-msgstr "@DUNE.ENG|195"
+msgstr "Керриолл"
 
 #: src/sand.cpp:376
 msgid "@DUNE.ENG|217#Devastator"
-msgstr "@DUNE.ENG|217"
+msgstr "Девастатор"
 
 #: src/sand.cpp:377
 msgid "@DUNE.ENG|211#Deviator"
-msgstr "@DUNE.ENG|211"
+msgstr "Девиатор"
 
 #: src/sand.cpp:378
 msgid "Frigate"
@@ -2561,59 +2303,59 @@ msgstr "Фрегат"
 
 #: src/sand.cpp:379
 msgid "@DUNE.ENG|227#Harvester"
-msgstr "@DUNE.ENG|227"
+msgstr "Харвестер"
 
 #: src/sand.cpp:380
 msgid "@DUNE.ENG|209#Launcher"
-msgstr "@DUNE.ENG|209"
+msgstr "Ракетная установка"
 
 #: src/sand.cpp:381
 msgid "@DUNE.ENG|229#MCV"
-msgstr "@DUNE.ENG|229"
+msgstr "МСБ"
 
 #: src/sand.cpp:382
 msgid "@DUNE.ENG|197#Ornithopter"
-msgstr "@DUNE.ENG|197"
+msgstr "Орнитоптер"
 
 #: src/sand.cpp:383
 msgid "@DUNE.ENG|225#Quad"
-msgstr "@DUNE.ENG|225"
+msgstr "Квад"
 
 #: src/sand.cpp:384
 msgid "@DUNE.ENG|223#Raider Trike"
-msgstr "@DUNE.ENG|223"
+msgstr "Рейдер"
 
 #: src/sand.cpp:385
 msgid "@DUNE.ENG|215#Siege Tank"
-msgstr "@DUNE.ENG|215"
+msgstr "Осадный танк"
 
 #: src/sand.cpp:386
 msgid "@DUNE.ENG|219#Sonic Tank"
-msgstr "@DUNE.ENG|219"
+msgstr "Звуковой танк"
 
 #: src/sand.cpp:387
 msgid "@DUNE.ENG|213#Tank"
-msgstr "@DUNE.ENG|213"
+msgstr "Танк"
 
 #: src/sand.cpp:388
 msgid "@DUNE.ENG|221#Trike"
-msgstr "@DUNE.ENG|221"
+msgstr "Трайк"
 
 #: src/sand.cpp:389
 msgid "@DUNE.ENG|207#Saboteur"
-msgstr "@DUNE.ENG|207"
+msgstr "Диверсант"
 
 #: src/sand.cpp:390
 msgid "@DUNE.ENG|231#Sandworm"
-msgstr "@DUNE.ENG|231"
+msgstr "Песчаный червь"
 
 #: src/sand.cpp:391
 msgid "@DUNE.ENG|203#Soldier"
-msgstr "@DUNE.ENG|203"
+msgstr "Солдат"
 
 #: src/sand.cpp:392
 msgid "@DUNE.ENG|205#Trooper"
-msgstr "@DUNE.ENG|205"
+msgstr "Трупер"
 
 #: src/sand.cpp:393
 msgid "Sonic/Devast./Devia."
@@ -2621,11 +2363,11 @@ msgstr "Соник/Деваст./Девиат."
 
 #: src/sand.cpp:394
 msgid "@DUNE.ENG|199#Infantry"
-msgstr "@DUNE.ENG|199"
+msgstr "Отряд солдат"
 
 #: src/sand.cpp:395
 msgid "@DUNE.ENG|201#Troopers"
-msgstr "@DUNE.ENG|201"
+msgstr "Отряд труперов"
 
 #: src/sand.cpp:539
 msgid "top edge"
@@ -2665,11 +2407,11 @@ msgstr "Недостаточно кредитов."
 
 #: src/structures/BuilderBase.cpp:320
 msgid "@DUNE.ENG|51#Construction is complete"
-msgstr "@DUNE.ENG|51"
+msgstr "Строительство завершено"
 
 #: src/structures/Palace.cpp:154
 msgid "@DUNE.ENG|81#Missile is approaching"
-msgstr "@DUNE.ENG|81"
+msgstr "Приближается ракета"
 
 #: src/structures/Palace.cpp:168
 msgid "Palace is ready"
@@ -2681,7 +2423,7 @@ msgstr "Невозможно призвать Фременов."
 
 #: src/structures/Palace.cpp:258
 msgid "@DUNE.ENG|79#Saboteur is approaching"
-msgstr "@DUNE.ENG|79"
+msgstr "Приближается диверсант"
 
 #: src/structures/StarPort.cpp:108
 msgid "This unit is sold out"
@@ -2689,7 +2431,7 @@ msgstr "Этот юнит закончился на складе"
 
 #: src/structures/StarPort.cpp:271
 msgid "@DUNE.ENG|80#Frigate has arrived"
-msgstr "@DUNE.ENG|80"
+msgstr "Прибыл фрегат"
 
 #: src/structures/StarPort.cpp:399
 msgid "The order of the sold StarPort was moved to another StarPort"
@@ -3000,211 +2742,931 @@ msgstr "Дальность"
 # Empty msgstr = the tooltip has no description.
 
 msgid "DESC_BARRACKS"
-msgstr ""
+msgstr "Готовят пехоту: солдат, труперов и особых бойцов Дома."
 
 msgid "DESC_GUN_TURRET"
-msgstr ""
+msgstr "Дешёвая оборона от наземной техники. По воздуху не стреляет."
 
 msgid "DESC_HEAVY_FACTORY"
-msgstr ""
+msgstr "Собирает танки, ракетные установки и супертанки Дома. Новые машины открываются улучшениями."
 
 msgid "DESC_HEAVY_REFINERY"
-msgstr ""
+msgstr "Перерабатывает груз суперхарвестеров и вмещает больше спайса. Обычные харвестеры здесь не разгружаются."
 
 msgid "DESC_HIGH_TECH_FACTORY"
-msgstr ""
+msgstr "Строит авиацию и чинит её. Открывает доступ к продвинутой технике."
 
 msgid "DESC_HOLTZMAN_TURRET"
-msgstr ""
+msgstr "Бьёт мощным лучом на большую дальность, но долго перезаряжается. По воздуху не стреляет."
 
 msgid "DESC_HOUSE_IX"
-msgstr ""
+msgstr "Технологический центр. Открывает супертанки и другую особую технику Дома."
 
 msgid "DESC_LIGHT_FACTORY"
-msgstr ""
+msgstr "Собирает быструю лёгкую технику: трайки и квады."
 
 msgid "DESC_MEDIUM_FACTORY"
-msgstr ""
+msgstr "Собирает среднюю технику, харвестеры и МСБ."
 
 msgid "DESC_PALACE"
-msgstr ""
+msgstr "Самое прочное здание базы. Даёт суперспособность Дома, которая перезаряжается со временем."
 
 msgid "DESC_POWER_GRID_CENTER"
-msgstr ""
+msgstr "Передаёт излишки энергии союзнику. Часть энергии теряется по пути."
 
 msgid "DESC_POWER_STORAGE"
-msgstr ""
+msgstr "Копит излишки энергии и отдаёт их, когда базе не хватает мощности."
 
 msgid "DESC_RADAR"
-msgstr ""
+msgstr "Включает мини-карту, пока хватает энергии. Каждый следующий радар даёт ещё одно окно обзора."
 
 msgid "DESC_REFINERY"
-msgstr ""
+msgstr "Перерабатывает спайс в кредиты. Прибывает с харвестером. После улучшения разгружает сразу двоих."
 
 msgid "DESC_REPAIR_YARD"
-msgstr ""
+msgstr "Чинит наземную технику за кредиты. При нехватке энергии работает медленнее."
 
 msgid "DESC_ROCKET_TURRET"
-msgstr ""
+msgstr "Дальнобойная оборона от техники и авиации. Требует много энергии."
 
 msgid "DESC_SLAB1"
-msgstr ""
+msgstr "Фундамент на одну клетку. Здания без фундамента появляются повреждёнными."
 
 msgid "DESC_SLAB4"
-msgstr ""
+msgstr "Фундамент 2x2. Здания без фундамента появляются повреждёнными."
 
 msgid "DESC_SPICE_SILO"
-msgstr ""
+msgstr "Увеличивает запас спайса, который может хранить база."
 
 msgid "DESC_SPICE_TRAP"
-msgstr ""
+msgstr "Сама собирает спайс из воздуха, без харвестеров. Повреждения и нехватка энергии снижают доход."
 
 msgid "DESC_STARPORT"
-msgstr ""
+msgstr "Заказ техники у Гильдии по меняющимся ценам. Груз доставляет фрегат."
 
 msgid "DESC_WALL"
-msgstr ""
+msgstr "Преграждает путь наземным войскам и прикрывает базу."
 
 msgid "DESC_WINDTRAP"
-msgstr ""
+msgstr "Снабжает базу энергией. При повреждении даёт меньше."
 
 msgid "DESC_WOR"
-msgstr ""
+msgstr "Готовит пехоту: солдат, труперов и особых бойцов Дома."
 
 msgid "DESC_ARC_TANK"
-msgstr ""
+msgstr "Бьёт молнией, которая перескакивает на соседние цели. Хорош против групп."
 
 msgid "DESC_CARRYALL"
-msgstr ""
+msgstr "Перевозит харвестеры и технику, доставляет повреждённые машины на ремонт. Не вооружён."
 
 msgid "DESC_DESERT_WARRIOR"
-msgstr ""
+msgstr "Быстрый боец ближнего боя. Подрывает сильно повреждённые здания, но не захватывает их."
 
 msgid "DESC_DEVASTATOR"
-msgstr ""
+msgstr "Тяжёлый и очень медленный танк с мощными пушками. Можно подорвать вручную, взрыв заденет всё вокруг."
 
 msgid "DESC_DEVIATOR"
-msgstr ""
+msgstr "Газовая ракета временно переманивает вражескую технику, а здания выводит из строя. Сам почти беззащитен."
 
 msgid "DESC_DOUBLE_TRIKE"
-msgstr ""
+msgstr "Прочнее обычного трайка, но медленнее. Хорош против пехоты."
 
 msgid "DESC_DRILLING_PLATFORM"
-msgstr ""
+msgstr "Разворачивается на спайсовом бутоне в буровую вышку, где загружаются харвестеры. Нужны 3 свободные клетки по вертикали."
 
 msgid "DESC_FEDAYKIN"
-msgstr ""
+msgstr "Элита Фременов. Звуковая волна поражает всех на своём пути."
+
+msgid "DESC_FLAK_TANK"
+msgstr "Снаряды рвутся в воздухе и осыпают всё вокруг осколками. Бьёт по земле и по авиации."
 
 msgid "DESC_FLAMETHROWER"
-msgstr ""
+msgstr "Поджигает цель и соседние клетки. Силён против пехоты вблизи, при гибели взрывается."
 
 msgid "DESC_FLAMETHROWER_TETRAX"
-msgstr ""
+msgstr "Огнемётная машина ближнего боя. Выжигает пехоту, при гибели взрывается."
 
 msgid "DESC_FREMEN_SHOOTER"
-msgstr ""
+msgstr "Стреляет дробью. Чем ближе цель, тем больше урон. Хорош против пехоты."
 
 msgid "DESC_GRENADIER"
-msgstr ""
+msgstr "Гранаты поражают по площади. Хорош против пехоты и зданий, но не очень точен."
 
 msgid "DESC_HARVESTER"
-msgstr ""
+msgstr "Собирает спайс и отвозит его на переработку. Не вооружён, берегите его от червей."
 
 msgid "DESC_HEXER"
-msgstr ""
+msgstr "Длинная очередь по пехоте и авиации. Против танков почти бесполезен."
 
 msgid "DESC_HEXER_MLRS"
-msgstr ""
+msgstr "Накрывает площадь залпом ракет издалека. Точность низкая, броня слабая."
 
 msgid "DESC_HOLTZMAN_TANK"
-msgstr ""
+msgstr "Мощный луч большой дальности. Медленный и долго перезаряжается."
 
 msgid "DESC_HOVER_TANK"
-msgstr ""
+msgstr "Парит над горами, техникой, стенами и турелями. Плазма бьёт по площади."
 
 msgid "DESC_HURRICANE"
-msgstr ""
+msgstr "Залп из нескольких ракет по земле и воздуху. Прочнее ракетной установки, но медленнее. При гибели взрывается."
 
 msgid "DESC_INFANTRY"
-msgstr ""
+msgstr "Отряд из трёх солдат. Хороши против пехоты, могут захватывать сильно повреждённые здания."
 
 msgid "DESC_LASER_TANK"
-msgstr ""
+msgstr "Луч проходит по площади и задевает соседние цели. Быстрый для своей мощи."
 
 msgid "DESC_LAUNCHER"
-msgstr ""
+msgstr "Дальнобойные ракеты по земле и воздуху. Броня слабая, держите за спиной танков."
 
 msgid "DESC_MCV"
-msgstr ""
+msgstr "Разворачивается в строительный двор. Нужен для новой базы."
 
 msgid "DESC_MOBILE_HOWITZER"
-msgstr ""
+msgstr "Артиллерия с огромной дальностью и взрывом по площади. Вблизи стрелять не может."
 
 msgid "DESC_MULTIPLE_QUAD"
-msgstr ""
+msgstr "Орудия могут стрелять по двум целям сразу. Хорош против пехоты."
 
 msgid "DESC_NEEDLE_QUAD"
-msgstr ""
+msgstr "Иглы застревают в цели и продолжают наносить урон. Эффект накапливается."
 
 msgid "DESC_ORNITHOPTER"
-msgstr ""
+msgstr "Быстрый штурмовик с ракетами. Боится ракетных турелей и зенитного огня."
 
 msgid "DESC_PROMINENCE"
-msgstr ""
+msgstr "Непрерывный тепловой луч. Чем дольше бьёт по одной цели, тем выше урон."
 
 msgid "DESC_QUAD"
-msgstr ""
+msgstr "Крепче трайка и лучше вооружён. Хорош против пехоты и лёгкой техники."
 
 msgid "DESC_RAIDER_TRIKE"
-msgstr ""
+msgstr "Самый быстрый наземный юнит. Броня слабая, хорош для разведки и налётов."
 
 msgid "DESC_RAIL_QUAD"
-msgstr ""
+msgstr "Точный выстрел издалека. Хорош против техники, но долго перезаряжается."
 
 msgid "DESC_RETRIBUTION"
-msgstr ""
+msgstr "Чем меньше здоровья, тем сильнее бьёт. Вне боя сам восстанавливается."
 
 msgid "DESC_ROCKET_QUAD"
-msgstr ""
+msgstr "Лёгкие ракеты против техники и авиации. Слабая броня."
 
 msgid "DESC_SARDAUKAR"
-msgstr ""
+msgstr "Элитная пехота с высоким здоровьем. Стреляет длинными очередями."
+
+msgid "DESC_SCATTER_TANK"
+msgstr "Залп дроби веером, накрывает сразу несколько целей. Бьёт и по авиации."
 
 msgid "DESC_SIEGE_TANK"
-msgstr ""
+msgstr "Крепкий танк с двумя пушками. Хорош против зданий и пехоты, но медленный."
 
 msgid "DESC_SNIPER"
-msgstr ""
+msgstr "Бьёт точно и очень далеко, опасен для пехоты. Сам погибает быстро."
 
 msgid "DESC_SOLDIER"
-msgstr ""
+msgstr "Дешёвый боец против пехоты. Может захватить сильно повреждённое здание."
 
 msgid "DESC_SONIC_QUAD"
-msgstr ""
+msgstr "Быстрый квад со звуковой пушкой. Волна поражает всех на своём пути."
 
 msgid "DESC_SONIC_TANK"
-msgstr ""
+msgstr "Звуковая волна поражает всё на своём пути. Особенно силён против пехоты и зданий."
 
 msgid "DESC_SPEAR"
-msgstr ""
+msgstr "Рельсовая пушка пробивает все цели на линии огня. С каждой целью урон снижается."
 
 msgid "DESC_SUPER_HARVESTER"
-msgstr ""
+msgstr "Прочный харвестер с большим трюмом. Разгружается только на тяжёлой переработке, керриоллы его не возят."
 
 msgid "DESC_TANK"
-msgstr ""
+msgstr "Универсальная боевая машина. Хорош против техники, слабее против пехоты."
 
 msgid "DESC_TETRAX"
-msgstr ""
+msgstr "Лёгкий танк с короткой очередью снарядов. Дешевле обычного танка и хорош против техники."
 
 msgid "DESC_TRIDENT"
-msgstr ""
+msgstr "Сверхтяжёлый танк с тремя пушками. Очень прочный и медленный, при гибели мощно взрывается."
 
 msgid "DESC_TRIKE"
-msgstr ""
+msgstr "Быстрый разведчик с пулемётами. Хорош против пехоты, броня слабая."
 
 msgid "DESC_TROOPER"
-msgstr ""
+msgstr "Ракетчик против техники и авиации. Может захватить сильно повреждённое здание."
 
 msgid "DESC_TROOPERS"
-msgstr ""
+msgstr "Отряд из трёх ракетчиков. Хороши против техники и авиации, могут захватывать сильно повреждённые здания."
+
+# GR_MOD: statistics at the end of the game (tabs)
+msgid "War"
+msgstr "Бои"
+
+msgid "Army"
+msgstr "Армия"
+
+msgid "Economy"
+msgstr "Экономика"
+
+msgid "Palace"
+msgstr "Дворец"
+
+msgid "Lost"
+msgstr "Потеряно"
+
+msgid "Exchange"
+msgstr "Размен 1 к Х"
+
+msgid "Kills units/bld."
+msgstr "Уничтожено юн/зд"
+
+msgid "Damage dealt"
+msgstr "Нанесено урона"
+
+msgid "Units built"
+msgstr "Юнитов произведено"
+
+msgid "Army value"
+msgstr "Стоимость армии"
+
+msgid "Aircraft built"
+msgstr "ВВС произведено"
+
+msgid "Aircraft value"
+msgstr "Стоимость ВВС"
+
+msgid "Harvesters lost"
+msgstr "Потеряно харвестеров"
+
+msgid "Captured/sold"
+msgstr "Захвачено/продано"
+
+msgid "Sold for"
+msgstr "Продано"
+
+msgid "Palace uses"
+msgstr "Абилок использовано"
+
+msgid "Palace damage"
+msgstr "Урон абилок (HP)"
+
+msgid "Destroyed by palace"
+msgstr "Уничтожено абилками (Cr)"
+
+msgid "Damage per use"
+msgstr "Средний урон"
+
+msgid "Download"
+msgstr "Загрузки карт"
+
+
+# GR_MOD: options in tabs and the menu "Keys"
+msgid "(logs/performance_log.txt)"
+msgstr "(logs/performance_log.txt)"
+
+msgid "All keys are back to the defaults (press Accept to keep them)."
+msgstr "Все клавиши сброшены по умолчанию (нажмите «Принять», чтобы сохранить)."
+
+msgid "Always"
+msgstr "Всегда"
+
+msgid "Attack"
+msgstr "Атака (A-клик)"
+
+msgid "Attack Move"
+msgstr "А-клик"
+
+msgid "Auto Repair"
+msgstr "Автопочинка юнитов"
+
+msgid "By key"
+msgstr "По кнопке"
+
+msgid "Chat"
+msgstr "Чат"
+
+msgid "Click a key to change it."
+msgstr "Нажмите на клавишу, чтобы изменить её."
+
+msgid "Control"
+msgstr "Управление"
+
+msgid "Defaults"
+msgstr "Сброс"
+
+msgid "Deselect all"
+msgstr "Снять выделение"
+
+msgid "Dot Size Inf./Veh./Air/Worm"
+msgstr "Размер точек Пех./Тех./Воз./Червь"
+
+msgid "Fixed: Esc = menu / cancel, Ctrl + group = save group, Shift + group = add, Alt + Enter = full screen, Ctrl + P = screenshot"
+msgstr "Фиксированно: Esc = меню / отмена, Ctrl + группа = сохранить группу, Shift + группа = добавить, Alt + Enter = полноэкранный режим, Ctrl + P = сделать скриншот"
+
+msgid "Game"
+msgstr "Игра"
+
+msgid "Game faster"
+msgstr "Ускорить темп"
+
+msgid "Game slower"
+msgstr "Замедлить темп"
+
+msgid "Group 1"
+msgstr "Группа 1"
+
+msgid "Group 2"
+msgstr "Группа 2"
+
+msgid "Group 3"
+msgstr "Группа 3"
+
+msgid "Group 4"
+msgstr "Группа 4"
+
+msgid "Group 5"
+msgstr "Группа 5"
+
+msgid "Group 6"
+msgstr "Группа 6"
+
+msgid "Group 7"
+msgstr "Группа 7"
+
+msgid "Group 8"
+msgstr "Группа 8"
+
+msgid "Group 9"
+msgstr "Группа 9"
+
+msgid "Health Bars"
+msgstr "Полоски HP"
+
+msgid "Health bars"
+msgstr "Полоски HP"
+
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgid "Interval"
+msgstr "Интервал"
+
+msgid "Keys"
+msgstr "Клавиши"
+
+msgid "Menu Scale must be a number (e.g. 1.0)."
+msgstr "Масштаб меню должен быть числом (например 1.0)."
+
+msgid "Menu Scale must be between 0.25 and 4.0."
+msgstr "Масштаб меню должен быть от 0.25 до 4.0."
+
+msgid "Move"
+msgstr "Движение"
+
+msgid "Music on / off"
+msgstr "Музыка вкл/выкл"
+
+msgid "On"
+msgstr "Вкл."
+
+msgid "Pause"
+msgstr "Пауза"
+
+msgid "Place structure"
+msgstr "Разместить"
+
+msgid "Press the new key for \"%s\". Esc = cancel, Delete = no key."
+msgstr "Нажмите на новую кнопку для \"%s\". Esc = отмена, Delete = стереть кнопку."
+
+msgid "Profile Log"
+msgstr "Лог профилирования"
+
+msgid "Quick load"
+msgstr "Быстрая загрузка"
+
+msgid "Quick save"
+msgstr "Быстрое сохр."
+
+msgid "Repair / Return"
+msgstr "Ремонт / Возврат"
+
+msgid "Return after repair"
+msgstr "Возврат после"
+
+msgid "Screenshot"
+msgstr "Скриншот"
+
+msgid "Scroll down"
+msgstr "Камера вниз"
+
+msgid "Scroll left"
+msgstr "Камера влево"
+
+msgid "Scroll right"
+msgstr "Камера вправо"
+
+msgid "Scroll up"
+msgstr "Камера вверх"
+
+msgid "Show FPS"
+msgstr "Счётчик FPS"
+
+msgid "Show time"
+msgstr "Часы"
+
+msgid "Skip 2 min."
+msgstr "Пропустить 2 мин."
+
+msgid "Skip 30 sec."
+msgstr "Пропустить 30 с."
+
+msgid "Sound on / off"
+msgstr "Звуки вкл/выкл"
+
+msgid "Standard zoom"
+msgstr "Дефолт зум"
+
+msgid "System"
+msgstr "Системное"
+
+msgid "Team Selection Colors"
+msgstr "Командные цвета в лобби"
+
+msgid "Weapon Range"
+msgstr "Радиус атаки"
+
+msgid "Weapon range"
+msgstr "Радиус атаки"
+
+msgid "Zoom 1x"
+msgstr "Зум 1x"
+
+msgid "Zoom 2x"
+msgstr "Зум 2x"
+
+msgid "Zoom 3x"
+msgstr "Зум 3x"
+
+msgid "Zoom Min / Max / Dots"
+msgstr "Зум Мин / Макс / Точки"
+
+msgid "\"%s\" = %s"
+msgstr "«%s» = %s"
+
+msgid "\"%s\" = %s (taken away from \"%s\")"
+msgstr "«%s» = %s (снята с «%s»)"
+
+msgid "\"%s\": no key."
+msgstr "«%s»: без клавиши."
+
+
+# GR_MOD: options (sliders, sound), music player
+msgid "Briefing Atreides"
+msgstr "Брифинг Атрейдесов"
+
+msgid "Briefing Harkonnen"
+msgstr "Брифинг Харконненов"
+
+msgid "Briefing Ordos"
+msgstr "Брифинг Ордосов"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Defeat"
+msgstr "Поражение"
+
+msgid "Finale Atreides"
+msgstr "Финал Атрейдесов"
+
+msgid "Finale Harkonnen"
+msgstr "Финал Харконненов"
+
+msgid "Finale Ordos"
+msgstr "Финал Ордосов"
+
+msgid "Game Speed"
+msgstr "Скорость игры"
+
+msgid "Intro"
+msgstr "Интро"
+
+msgid "Map Choice"
+msgstr "Выбор карты"
+
+msgid "Meanwhile"
+msgstr "Тем временем"
+
+msgid "Mentat announcements"
+msgstr "Оповещения ментата"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Music"
+msgstr "Музыка"
+
+msgid "Music Volume"
+msgstr "Громкость музыки"
+
+msgid "Music is off"
+msgstr "Музыка выключена"
+
+msgid "Next track"
+msgstr "Следующий трек"
+
+msgid "Now playing"
+msgstr "Сейчас играет"
+
+msgid "Options"
+msgstr "Настройки"
+
+msgid "Other"
+msgstr "Прочее"
+
+msgid "Paused"
+msgstr "Пауза"
+
+msgid "Peace"
+msgstr "Мир"
+
+msgid "Play"
+msgstr "Играть"
+
+msgid "Previous track"
+msgstr "Предыдущий трек"
+
+msgid "Scroll Speed"
+msgstr "Скорость прокрутки"
+
+msgid "Sound"
+msgstr "Звуки"
+
+msgid "Sound Volume"
+msgstr "Громкость звуков"
+
+msgid "Victory Atreides"
+msgstr "Победа Атрейдесов"
+
+msgid "Victory Harkonnen"
+msgstr "Победа Харконненов"
+
+msgid "Victory Ordos"
+msgstr "Победа Ордосов"
+
+msgid "Video"
+msgstr "Графика"
+
+msgid "Volume"
+msgstr "Громкость"
+
+
+# GR_MOD: damage of shotguns and flak in the tooltip
+msgid "pellets"
+msgstr "дроб."
+
+msgid "shells"
+msgstr "снар."
+
+msgid "(far: %d%%)"
+msgstr "(вдали: %d%%)"
+
+msgid "Shell damage"
+msgstr "Урон ядра"
+
+msgid "Flak chunks"
+msgstr "Осколки"
+
+
+# GR_MOD: Death Hand icon
+msgid "Death Hand Icon Size"
+msgstr "Значок Death Hand"
+
+
+# GR_MOD: statistics of the teams
+msgid "Team statistics"
+msgstr "Командная статистика"
+
+# GR_MOD: observers
+msgid "Observer"
+msgstr "Наблюдатель"
+
+msgid "Observers"
+msgstr "Наблюдатели"
+
+msgid "Watch only"
+msgstr "Наблюдать"
+
+msgid "Join as player"
+msgstr "Войти в игру"
+
+msgid "is an observer now."
+msgstr "теперь наблюдатель."
+
+msgid "There is no open slot!"
+msgstr "Нет свободного места!"
+
+msgid "All players"
+msgstr "Все игроки"
+
+msgid "Energy"
+msgstr "Энергия"
+
+msgid "defeated"
+msgstr "разбит"
+
+msgid "The game is over."
+msgstr "Игра окончена."
+
+# GR_MOD: chat channels
+msgid "To all"
+msgstr "Всем"
+
+msgid "To allies"
+msgstr "Союзникам"
+
+msgid "To observers"
+msgstr "Наблюдателям"
+
+msgid "Tab: channel"
+msgstr "Tab: канал"
+
+msgid "Bot"
+msgstr "Бот"
+
+msgid "Reveal the whole map"
+msgstr "Открыть всю карту"
+
+# GR_MOD: size of the folder logs
+msgid "Logs up to"
+msgstr "Логи до"
+
+msgid "%d MB"
+msgstr "%d МБ"
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Delete all logs of older sessions?"
+msgstr "Удалить логи всех прошлых запусков?"
+
+# GR_MOD: names of units and buildings, messages and tooltips that had no translation
+msgid "Medium Factory"
+msgstr "Средняя фабрика"
+
+msgid "Heavy Refinery"
+msgstr "Тяжёлая переработка"
+
+msgid "Holtzman Turret"
+msgstr "Турель Хольцмана"
+
+msgid "Spice Trap"
+msgstr "Ловушка спайса"
+
+msgid "Power Grid Center"
+msgstr "Центр энергосети"
+
+msgid "Power Storage"
+msgstr "Накопитель энергии"
+
+msgid "Drilling Tower"
+msgstr "Буровая вышка"
+
+msgid "Super Harvester"
+msgstr "Суперхарвестер"
+
+msgid "Fedaykin"
+msgstr "Федайкин"
+
+msgid "Grenadier"
+msgstr "Гренадер"
+
+msgid "Sardaukar"
+msgstr "Сардаукар"
+
+msgid "Flamethrower"
+msgstr "Огнемётчик"
+
+msgid "Desert Warrior"
+msgstr "Воин пустыни"
+
+msgid "Fremen Shooter"
+msgstr "Стрелок Фременов"
+
+msgid "Sniper"
+msgstr "Снайпер"
+
+msgid "Laser Tank"
+msgstr "Лазерный танк"
+
+msgid "Holtzman Tank"
+msgstr "Танк Хольцмана"
+
+msgid "Rocket Quad"
+msgstr "Ракетный квад"
+
+msgid "Sonic Quad"
+msgstr "Звуковой квад"
+
+msgid "Hexer"
+msgstr "Гексер"
+
+msgid "Hexer MLRS"
+msgstr "Гексер РСЗО"
+
+msgid "Tetrax"
+msgstr "Тетракс"
+
+msgid "Flamethrower Tetrax"
+msgstr "Огнемётный тетракс"
+
+msgid "Trident"
+msgstr "Трезубец"
+
+msgid "Mobile Howitzer"
+msgstr "Мобильная гаубица"
+
+msgid "Arc Tank"
+msgstr "Дуговой танк"
+
+msgid "Multiple Quad"
+msgstr "Многоцелевой квад"
+
+msgid "Prominence"
+msgstr "Протуберанец"
+
+msgid "Double Trike"
+msgstr "Двойной трайк"
+
+msgid "Spear"
+msgstr "Копьё"
+
+msgid "Rail Quad"
+msgstr "Рельсовый квад"
+
+msgid "Needle Quad"
+msgstr "Игольный квад"
+
+msgid "Retribution"
+msgstr "Возмездие"
+
+msgid "Flak Tank"
+msgstr "Зенитный танк"
+
+msgid "Scatter Tank"
+msgstr "Дробовой танк"
+
+msgid "Flanker"
+msgstr "Фланкер"
+
+msgid "Hover Tank"
+msgstr "Ховер"
+
+msgid "Hurricane"
+msgstr "Ураган"
+
+msgid "Drilling Platform"
+msgstr "Буровая платформа"
+
+msgid "Max:"
+msgstr "Max:"
+
+msgid "Quick save %d/%d"
+msgstr "Быстрое сохранение %d/%d"
+
+msgid "AutoSave %d/%d"
+msgstr "Автосохранение %d/%d"
+
+msgid "Pal"
+msgstr "Пал"
+
+msgid "Reload BMP sprites and faction colors from sprites.ini"
+msgstr "Перезагрузить BMP-спрайты и цвета фракций из sprites.ini"
+
+msgid "There are not enough free starting positions for all players!"
+msgstr "Не хватает свободных стартовых позиций для всех игроков!"
+
+msgid "auto"
+msgstr "авто"
+
+msgid "default"
+msgstr "обычный"
+
+msgid "You can deploy only on a Spice Bloom with a free 1x3 area."
+msgstr "Развернуть можно только на спайсовом бутоне, где свободны 3 клетки по вертикали."
+
+msgid "An order can hold at most 10 units"
+msgstr "В заказе может быть не больше 10 юнитов"
+
+msgid "Refinery upgraded: two harvesters can unload at once"
+msgstr "Переработка улучшена: могут разгружаться два харвестера сразу"
+
+msgid "No Corrino landing templates configured"
+msgstr "Не настроены группы десанта Коррино"
+
+msgid "No physically available Corrino landing tile"
+msgstr "Нет свободного места для десанта Коррино"
+
+msgid "A Fremen worm is already active"
+msgstr "Червь Фременов уже призван"
+
+msgid "No suitable sand tile for the worm"
+msgstr "Рядом нет подходящего песка для червя"
+
+msgid "Unable to spawn Saboteur"
+msgstr "Невозможно создать диверсанта"
+
+msgid "All Ornithopters return to this High-Tech Factory (ignoring all targets)"
+msgstr "Все орнитоптеры возвращаются к этой фабрике, не отвлекаясь на цели"
+
+msgid "Attack a unit, structure or position (Hotkey A: attack-move)"
+msgstr "Атаковать юнит, здание или точку (клавиша A: движение с атакой)"
+
+msgid "Tower Supply"
+msgstr "С вышек"
+
+msgid "Harvester will supply itself from owned drilling towers"
+msgstr "Харвестер будет сам загружаться на ваших буровых вышках"
+
+msgid "Harvesters will supply themselves from owned drilling towers"
+msgstr "Харвестеры будут сами загружаться на ваших буровых вышках"
+
+msgid "Palace ability"
+msgstr "Способность дворца"
+
+msgid "Upgrade: two harvesters can unload at once (Hotkey: U)"
+msgstr "Улучшить: смогут разгружаться два харвестера сразу (клавиша: U)"
+
+msgid "Repair the selected structures (Hotkey: R)"
+msgstr "Ремонтировать выбранные здания (клавиша: R)"
+
+msgid "Units will explore nearby areas and engage visible enemies"
+msgstr "Юниты будут разведывать местность рядом и атаковать замеченных врагов"
+
+msgid "Random Map..."
+msgstr "Случ. карта..."
+
+msgid "Base"
+msgstr "База"
+
+msgid "MCV"
+msgstr "MCV"
+
+msgid "Start with"
+msgstr "Старт"
+
+msgid "Starting spice"
+msgstr "Спайс на старте"
+
+msgid "Style"
+msgstr "Стиль"
+
+msgid "Natural"
+msgstr "Природный"
+
+msgid "Open desert"
+msgstr "Открытая пустыня"
+
+msgid "Rock islands"
+msgstr "Острова скал"
+
+msgid "Canyons"
+msgstr "Каньоны"
+
+msgid "Blobs (old generator)"
+msgstr "Кляксы (старый)"
+
+msgid "Blooms"
+msgstr "Бутоны"
+
+msgid "Mountains"
+msgstr "Горы"
+
+msgid "Dunes"
+msgstr "Дюны"
+
+msgid "Nothing"
+msgstr "Нет"
+
+msgid "Few"
+msgstr "Мало"
+
+msgid "Normal"
+msgstr "Обычно"
+
+msgid "Many"
+msgstr "Много"
+
+msgid "Very many"
+msgstr "Очень много"
+
+msgid "Harv."
+msgstr "Харв."
+
+msgid "Carr."
+msgstr "Керр."
+
+msgid "Combat"
+msgstr "Боевые"
+
+msgid "Symmetry"
+msgstr "Симметрия"
