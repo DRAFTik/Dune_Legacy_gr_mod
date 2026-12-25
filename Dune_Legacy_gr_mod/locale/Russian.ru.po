@@ -1899,8 +1899,8 @@ msgstr "Своя игра"
 
 #: src/Menu/CustomGameMenu.cpp:100
 #: src/Menu/CustomGamePlayers.cpp.cpp:83
-msgid "Multiple players per house"
-msgstr "Несколько игроков за один Дом"
+msgid "Two players per House"
+msgstr "Два игрока за Дом"
 
 #: src/Menu/CustomGameMenu.cpp:103
 msgid "Game Options..."
@@ -3670,3 +3670,54 @@ msgstr "Боевые"
 
 msgid "Symmetry"
 msgstr "Симметрия"
+
+msgid "King of the hill"
+msgstr "Царь горы"
+
+msgid "Arena"
+msgstr "Арена"
+
+msgid "Front line"
+msgstr "Линия фронта"
+
+msgid "Spice river"
+msgstr "Спайсовая река"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Generated"
+msgstr "Генератор"
+
+msgid "Random maps that were saved in the lobby"
+msgstr "Случайные карты, сохранённые в лобби"
+
+msgid "Map saved"
+msgstr "Карта сохранена"
+
+msgid "Gen."
+msgstr "Ген."
+
+msgid "Allies nearby"
+msgstr "Союзники рядом"
+
+msgid "Similar Map"
+msgstr "Похожая карта"
+
+msgid "Another random map with the same settings"
+msgstr "Другая случайная карта с теми же настройками"
+
+msgid "Rotation"
+msgstr "Поворотная"
+
+msgid "Islands"
+msgstr "Острова"
+
+msgid "Labyrinth"
+msgstr "Лабиринт"
+
+msgid "Fortress"
+msgstr "Крепость"
+
+msgid "Anti-air"
+msgstr "ПВО"
