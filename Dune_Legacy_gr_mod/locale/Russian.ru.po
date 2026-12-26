@@ -3721,3 +3721,21 @@ msgstr "Крепость"
 
 msgid "Anti-air"
 msgstr "ПВО"
+
+msgid "Host"
+msgstr "Сервер"
+
+msgid "The host has another version of the game!"
+msgstr "На сервере другая версия игры!"
+
+msgid "unknown"
+msgstr "неизвестна"
+
+msgid "Your version"
+msgstr "Ваша версия"
+
+msgid "Sandworms"
+msgstr "Черви"
+
+msgid "As on the map"
+msgstr "Как на карте"

@@ -1,0 +1,947 @@
+Dune Legacy gmod - sprite report
+This file is written by the game at every start. Do not edit it, edit sprites/sprites.ini.
+
+PROBLEMS IN sprites.ini
+  [Sprites] Flanker Ordos 2 : file 'Units/flanker/flankerR.dds' not found (looked in sprites/ and in the game folder)
+
+WHAT EACH UNIT DRAWS  ([UnitGraphics] = hull, [UnitGunGraphics] = gun)
+  Launcher             hull = (original picture) gun = -
+  SonicTank            hull = (original picture) gun = -
+  Deviator             hull = (original picture) gun = -
+  ImperialLasgunTank   hull = (original picture) gun = ImperialLasgunTank_Gun
+  HoltzmanTank         hull = (original picture) gun = HoltzmanTank_Gun
+  MobileHowitzer       hull = MobileHowitzer     gun = MobileHowitzer_Gun
+  Fedaykin             hull = (original picture) gun = -
+  SuperHarvester       hull = SuperHarvester     gun = -
+  RocketQuad           hull = RocketQuad         gun = -
+  SonicQuad            hull = SonicQuad          gun = -
+  Hexer                hull = Hexer_Base         gun = Hexer_Gun
+  HexerMLRS            hull = (original picture) gun = HexerMLRS_Gun
+  Tetrax               hull = Tetrax_Base        gun = Tetrax_Gun
+  FlamethrowerTetrax   hull = (original picture) gun = -
+  Trident              hull = Trident_Base       gun = Trident_Gun
+  ArcTank              hull = (original picture) gun = ArcTank_Gun
+  MultipleQuad         hull = MultipleQuad       gun = -
+  Prominence           hull = Prominence         gun = -
+  DoubleTrike          hull = DoubleTrike        gun = -
+  Spear                hull = (original picture) gun = Spear_Gun
+  RailQuad             hull = RailQuad           gun = -
+  NeedleQuad           hull = NeedleQuad         gun = -
+  Retribution          hull = Retribution_Base   gun = Retribution_Gun
+  FlakTank             hull = FlakTank_Base      gun = -
+  ScatterTank          hull = ScatterTank_Base   gun = ScatterTank_Gun
+  Flanker              hull = Flanker            gun = -
+  HoverTank            hull = HoverTank          gun = -
+  Hurricane            hull = (original picture) gun = Hurricane_Gun
+
+PICTURES LOADED FROM sprites.ini
+  zoom levels given in the file are listed per house; a house without an entry is recolored from Harkonnen.
+  faction pixels = pixels of the Harkonnen picture that the game can recolor (palette entries 144-150).
+
+  Tank_Base   (hull of Tank, Sonic Tank, Deviator, Laser Tank, ... (see [UnitGraphics]))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Tank_Gun   (gun of Tank)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Siegetank_Base   (hull of Siege Tank)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Siegetank_Gun   (gun of Siege Tank)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Devastator_Base   (hull of Devastator, Holtzman Tank, Launcher, Sonic Tank, Deviator)
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Devastator_Gun   (gun of Devastator)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Sonictank_Gun   (gun of Sonic Tank)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Launcher_Gun   (gun of Launcher)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Deviator_Gun   (gun of Deviator)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Quad   (Quad (one piece))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Trike   (Trike and Raider Trike (one piece))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Harvester   (Harvester)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  MCV   (MCV)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Carryall   (Carryall)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Ornithopter   (Ornithopter)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Trooper   (Trooper (and Fedaykin without an own picture))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Soldier   (Light Infantry)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Saboteur   (Saboteur)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  ConstructionYard   (Construction Yard)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Windtrap   (Windtrap)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Refinery   (Refinery)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Barracks   (Barracks)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  WOR   (WOR)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Radar   (Radar)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  LightFactory   (Light Factory)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Silo   (Spice Silo)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  HeavyFactory   (Heavy Factory)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  HighTechFactory   (Hightech Factory)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  IX   (House IX)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Palace   (Palace)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  RepairYard   (Repair Yard)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Starport   (Starport)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  GunTurret   (Gun Turret (and Holtzman Turret))
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  RocketTurret   (Rocket Turret)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  HoltzmanTurret   (Holtzman Turret)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  SpiceTrap   (Spice Trap)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  PowerStorage   (Power Storage (2x2 tiles, frames like the Silo))
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  RefineryDual   (Refinery after the upgrade to two slots (3x2 tiles, 23 frames: 0 construction, 1-4 idle, 5-22 slots A/B))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  PowerGridCenter   (Power Grid Center (2x2 tiles, 12 frames: 0 construction, 1 neutral, 2..11 exchange with Harkonnen..Novebruns))
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Wall   (Wall)
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Bullet_Plasma   (Plasma Hover Tank projectile)
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Bullet_MobileHowitzer   (Mobile Howitzer projectile)
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  ExplosionHuge
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  ExplosionPlasma
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Terrain
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 1048  -> OK
+  DestroyedStructure
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 7640  -> OK
+  RockDamage
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 504  -> OK
+  SandDamage
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 177  -> OK
+  SuperHarvester   (Super Harvester)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  HeavyRefinery   (Heavy Refinery)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  HoltzmanTank_Gun   (gun of HoltzmanTank (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  ImperialLasgunTank_Gun   (gun of ImperialLasgunTank (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  RocketQuad   (Rocket Quad (one piece))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  SonicQuad   (Sonic Quad (one piece, 8 views like the Quad))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Hexer_Base   (hull of Hexer (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Hexer_Gun   (gun of Hexer (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Tetrax_Base   (hull of Tetrax (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Tetrax_Gun   (gun of Tetrax (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  HexerMLRS_Gun   (Hexer MLRS rocket launcher (8 views))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  MediumFactory   (Medium Factory (2x3 tiles, frames like the Heavy Factory))
+      Harkonnen  file for zoom 2
+      no own file for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns  -> the base (Harkonnen) picture is used unchanged (buildings are never recolored)
+  Trident_Base   (hull of Trident (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Trident_Gun   (gun of Trident (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  ArcTank_Gun   (gun of Arc Tank (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  MultipleQuad   (Multiple Quad (one piece, like the Quad))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Prominence   (Prominence (one piece with 8 views, no turret))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  DoubleTrike   (Double Trike (one piece, like the Trike))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Spear_Gun   (gun of Spear (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  RailQuad   (Rail Quad (one piece, like the Quad))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  NeedleQuad   (Needle Quad (one piece, like the Quad))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Retribution_Base   (hull of Retribution (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Retribution_Gun   (gun of Retribution (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  FlakTank_Base   (hull of Flak Tank (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  ScatterTank_Base   (hull of Scatter Tank (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  ScatterTank_Gun   (gun of Scatter Tank (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Flanker   (Flanker bomber (8 views x 3 frames, like the Ornithopter))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+      recolored by the game for: Ordos
+      faction pixels: unknown
+  MobileHowitzer   (Mobile Howitzer travel configuration (8 views))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  MobileHowitzer_Base   (Mobile Howitzer deployed hull (8 views))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  MobileHowitzer_Gun   (Mobile Howitzer deployed gun (8 views))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  HoverTank   (Hover Tank (one piece: hull and gun in one picture))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Hurricane_Gun   (gun of Hurricane)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  PurpleSpice   (Purple Spice terrain (16 frames))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 0  -> WARNING: these houses will look exactly like Harkonnen!
+          Either paint the faction colored parts with the Harkonnen red (palette 144-150),
+          add a rule to [FactionColors] (e.g. PurpleSpice = 345-50, 60, 20), or give every house its own file.
+  SpiceBomb   (Spice Bomb stages (horizontal sheet, one tile per stage; SpiceBombFrames / SpiceBombFrameStep in [Options]))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 90  -> OK
+  SandDune   (dunes in the style of the Sega (horizontal sheet of 40 tiles; replaces the dunes of the terrain sheet; its sand gets the color of the terrain sheet))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: 0  -> WARNING: these houses will look exactly like Harkonnen!
+          Either paint the faction colored parts with the Harkonnen red (palette 144-150),
+          add a rule to [FactionColors] (e.g. SandDune = 345-50, 60, 20), or give every house its own file.
+  StructureOwnerMarker   (faction ownership marker overlay for structures)
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  low_power   (icon over the windtraps while the house lacks energy (visible to the owner and allies; horizontal sheet, LowPowerFrames / LowPowerFrameDuration / LowPowerOffsetX / LowPowerOffsetY in [Options]; one file for all houses: 'low_power Harkonnen <zoom> = file.bmp'))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Ping_Map   (animated ping on the map (horizontal sheet, PingFrames / PingFrameDuration in [Options]))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Ping_Minimap   (animated ping on the minimap (like Ping_Map, only zoom 2 is used, drawn 1:1))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  BountyContractMarker   (marker beside the health bar of an active bounty target (one static image per zoom level))
+      Harkonnen  file for zoom 2
+      recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+      faction pixels: unknown
+  Flamethrower   (Flamethrower (infantry sheet, 4 columns x 3 rows))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Grenadier   (Grenadier (infantry sheet, 4 columns x 3 rows))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  Sardaukar   (Sardaukar (infantry sheet, 4 columns x 3 rows))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+
+STRUCTURE OWNER MARKER  (animated overlay in the lower-left corner of a building)
+  frames in the sheet: 12, game cycles per frame: 4   (sprites.ini [Options] StructureOwnerMarkerFrames / ...FrameDuration;
+  ObjectData.ini can override both per structure; 'StructureOwnerMarker = 0' switches the marker off for a structure)
+  turn the faction red of building sprites into grey: no   (sprites.ini [Options] StructureNeutralizeFactionRamp)
+  Harkonnen  marker file for zoom 2
+  Atreides   marker file for zoom 2
+  Ordos      marker file for zoom 2
+  Fremen     marker file for zoom 2
+  Corrino    marker file for zoom 2
+  Mercenary  marker file for zoom 2
+  Vernius    marker file for zoom 2
+  Richese    marker file for zoom 2
+  Ecaz       marker file for zoom 2
+  Novebruns  marker file for zoom 2
+
+LOW POWER ICON  (over the windtraps of a house that lacks energy; seen by the owner and his allies)
+  frames in the sheet: 2, game cycles per frame: 12, offset from the centre: 0,0   (sprites.ini [Options] LowPowerFrames / LowPowerFrameDuration / LowPowerOffsetX / LowPowerOffsetY)
+  sprite file for zoom 2 (the same picture is used for every house, it is never recolored)
+
+SPICE BOMB SPRITE  (one frame per stage of the reserve of the bomb)
+  stages in the sheet: 7, reserve per stage: 1000   (sprites.ini [Options] SpiceBombFrames / SpiceBombFrameStep)
+  sprite file for zoom 2
+
+PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = file.bmp )
+  Tank_Base              hull of Tank, Sonic Tank, Deviator, Laser Tank, ... (see [UnitGraphics])
+  Tank_Gun               gun of Tank
+  Siegetank_Base         hull of Siege Tank
+  Siegetank_Gun          gun of Siege Tank
+  Devastator_Base        hull of Devastator, Holtzman Tank, Launcher, Sonic Tank, Deviator
+  Devastator_Gun         gun of Devastator
+  Sonictank_Gun          gun of Sonic Tank
+  Launcher_Gun           gun of Launcher
+  Deviator_Gun           gun of Deviator
+  Quad                   Quad (one piece)
+  Trike                  Trike and Raider Trike (one piece)
+  Harvester              Harvester
+  Harvester_Sand         Harvester while it harvests
+  MCV                    MCV
+  Carryall               Carryall
+  CarryallShadow         
+  Frigate                Frigate
+  FrigateShadow          
+  Ornithopter            Ornithopter
+  OrnithopterShadow      
+  Trooper                Trooper (and Fedaykin without an own picture)
+  Troopers               group of 3 Troopers
+  Soldier                Light Infantry
+  Infantry               group of 3 Light Infantry
+  Saboteur               Saboteur
+  Sandworm               Sandworm
+  ConstructionYard       Construction Yard
+  Windtrap               Windtrap
+  Refinery               Refinery
+  Barracks               Barracks
+  WOR                    WOR
+  Radar                  Radar
+  LightFactory           Light Factory
+  Silo                   Spice Silo
+  HeavyFactory           Heavy Factory
+  HighTechFactory        Hightech Factory
+  IX                     House IX
+  Palace                 Palace
+  RepairYard             Repair Yard
+  Starport               Starport
+  GunTurret              Gun Turret (and Holtzman Turret)
+  RocketTurret           Rocket Turret
+  HoltzmanTurret         Holtzman Turret
+  SpiceTrap              Spice Trap
+  PowerStorage           Power Storage (2x2 tiles, frames like the Silo)
+  RefineryDual           Refinery after the upgrade to two slots (3x2 tiles, 23 frames: 0 construction, 1-4 idle, 5-22 slots A/B)
+  PowerGridCenter        Power Grid Center (2x2 tiles, 12 frames: 0 construction, 1 neutral, 2..11 exchange with Harkonnen..Novebruns)
+  Wall                   Wall
+  Bullet_SmallRocket     
+  Bullet_MediumRocket    
+  Bullet_LargeRocket     
+  Bullet_Small           
+  Bullet_Medium          
+  Bullet_Large           
+  Bullet_Sonic           
+  Bullet_Plasma          Plasma Hover Tank projectile
+  Bullet_MobileHowitzer  Mobile Howitzer projectile
+  Hit_Gas                
+  Hit_ShellSmall         
+  Hit_ShellMedium        
+  Hit_ShellLarge         
+  ExplosionSmall         
+  ExplosionMedium1       
+  ExplosionMedium2       
+  ExplosionLarge1        
+  ExplosionLarge2        
+  ExplosionHuge          
+  ExplosionPlasma        
+  ExplosionSmallUnit     
+  ExplosionFlames        
+  FlameAttack            Flame attack animation (21 frames, horizontal strip)
+  ExplosionSpiceBloom    
+  DeadInfantry           
+  DeadAirUnit            
+  Smoke                  
+  SandwormShimmerMask    
+  Terrain                
+  DestroyedStructure     
+  RockDamage             
+  SandDamage             
+  Terrain_Hidden         
+  Terrain_Tracks         
+  Star                   
+  Fedaykin               Fedaykin (infantry sheet, 4 columns x 3 rows)
+  SuperHarvester         Super Harvester
+  HeavyRefinery          Heavy Refinery
+  HoltzmanTank_Base      hull of HoltzmanTank (8 views, tank scheme)
+  HoltzmanTank_Gun       gun of HoltzmanTank (8 views, drawn over the hull like the Tank gun)
+  ImperialLasgunTank_Base hull of ImperialLasgunTank (8 views, tank scheme)
+  ImperialLasgunTank_Gun gun of ImperialLasgunTank (8 views, drawn over the hull like the Tank gun)
+  RocketQuad             Rocket Quad (one piece)
+  SonicQuad              Sonic Quad (one piece, 8 views like the Quad)
+  Hexer_Base             hull of Hexer (8 views, tank scheme)
+  Hexer_Gun              gun of Hexer (8 views, drawn over the hull like the Tank gun)
+  Tetrax_Base            hull of Tetrax (8 views, tank scheme)
+  Tetrax_Gun             gun of Tetrax (8 views, drawn over the hull like the Tank gun)
+  HexerMLRS_Base         Hexer MLRS hull (8 views)
+  HexerMLRS_Gun          Hexer MLRS rocket launcher (8 views)
+  FlamethrowerTetrax_Base Flamethrower Tetrax hull (8 views)
+  FlamethrowerTetrax_Gun Flamethrower Tetrax gun (8 views)
+  MediumFactory          Medium Factory (2x3 tiles, frames like the Heavy Factory)
+  Trident_Base           hull of Trident (8 views, tank scheme)
+  Trident_Gun            gun of Trident (8 views, drawn over the hull like the Tank gun)
+  ArcTank_Base           hull of Arc Tank (8 views, tank scheme)
+  ArcTank_Gun            gun of Arc Tank (8 views, drawn over the hull like the Tank gun)
+  MultipleQuad           Multiple Quad (one piece, like the Quad)
+  Prominence             Prominence (one piece with 8 views, no turret)
+  DoubleTrike            Double Trike (one piece, like the Trike)
+  Spear_Base             hull of Spear (8 views, tank scheme)
+  Spear_Gun              gun of Spear (8 views, drawn over the hull like the Tank gun)
+  RailQuad               Rail Quad (one piece, like the Quad)
+  NeedleQuad             Needle Quad (one piece, like the Quad)
+  Retribution_Base       hull of Retribution (8 views, tank scheme)
+  Retribution_Gun        gun of Retribution (8 views, drawn over the hull like the Tank gun)
+  FlakTank_Base          hull of Flak Tank (8 views, tank scheme)
+  ScatterTank_Base       hull of Scatter Tank (8 views, tank scheme)
+  ScatterTank_Gun        gun of Scatter Tank (8 views, drawn over the hull like the Tank gun)
+  Flanker                Flanker bomber (8 views x 3 frames, like the Ornithopter)
+  MobileHowitzer         Mobile Howitzer travel configuration (8 views)
+  MobileHowitzer_Base    Mobile Howitzer deployed hull (8 views)
+  MobileHowitzer_Gun     Mobile Howitzer deployed gun (8 views)
+  HoverTank              Hover Tank (one piece: hull and gun in one picture)
+  Hurricane_Base         hull of Hurricane ('Hurricane' is accepted as alias)
+  Hurricane_Gun          gun of Hurricane
+  PurpleSpice            Purple Spice terrain (16 frames)
+  SpiceBomb              Spice Bomb stages (horizontal sheet, one tile per stage; SpiceBombFrames / SpiceBombFrameStep in [Options])
+  SandDune               dunes in the style of the Sega (horizontal sheet of 40 tiles; replaces the dunes of the terrain sheet; its sand gets the color of the terrain sheet)
+  StructureOwnerMarker   faction ownership marker overlay for structures
+  low_power              icon over the windtraps while the house lacks energy (visible to the owner and allies; horizontal sheet, LowPowerFrames / LowPowerFrameDuration / LowPowerOffsetX / LowPowerOffsetY in [Options]; one file for all houses: 'low_power Harkonnen <zoom> = file.bmp')
+  Ping_Map               animated ping on the map (horizontal sheet, PingFrames / PingFrameDuration in [Options])
+  Ping_Minimap           animated ping on the minimap (like Ping_Map, only zoom 2 is used, drawn 1:1)
+  BountyContractMarker   marker beside the health bar of an active bounty target (one static image per zoom level)
+  Flamethrower           Flamethrower (infantry sheet, 4 columns x 3 rows)
+  Grenadier              Grenadier (infantry sheet, 4 columns x 3 rows)
+  Sardaukar              Sardaukar (infantry sheet, 4 columns x 3 rows)
+  Sniper                 Sniper (infantry sheet, 4 columns x 3 rows)
+  Desert_Warrior         Desert Warrior (infantry sheet, 4 columns x 3 rows)
+  Fremen_Shooter         Fremen Shooter (infantry sheet, 4 columns x 3 rows)
+
+HOUSE NAMES: Harkonnen, Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
