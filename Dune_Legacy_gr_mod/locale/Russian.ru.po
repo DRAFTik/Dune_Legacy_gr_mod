@@ -1946,6 +1946,10 @@ msgstr "Должно быть не менее двух разных команд
 msgid "Random"
 msgstr "Случайно"
 
+#: src/Menu/CustomGamePlayers.cpp
+msgid "Own base"
+msgstr "Своя база"
+
 #: src/Menu/CustomGameStatsMenu.cpp:65
 msgid "Built Object"
 msgstr "Построено"
@@ -3739,3 +3743,23 @@ msgstr "Черви"
 
 msgid "As on the map"
 msgstr "Как на карте"
+
+# GR_MOD: the last step of the size of the folder logs
+msgid "No limit"
+msgstr "Без лимита"
+
+msgid "Delete everything in the folder logs?"
+msgstr "Удалить всё содержимое папки logs?"
+
+# GR_MOD: mines
+msgid "Minelayer"
+msgstr "Заградитель"
+
+msgid "Lay mines: click a tile or drag a line (Shift: add to the order)"
+msgstr "Ставить мины: щёлкните клетку или протяните линию (Shift: добавить к приказу)"
+
+msgid "The Minelayer has no place to reload."
+msgstr "Заградителю негде взять мины."
+
+msgid "The limit of mines is reached."
+msgstr "Достигнут предел числа мин."
