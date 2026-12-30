@@ -2,7 +2,7 @@ Dune Legacy gmod - sprite report
 This file is written by the game at every start. Do not edit it, edit sprites/sprites.ini.
 
 PROBLEMS IN sprites.ini
-  [Sprites] Flanker Ordos 2 : file 'Units/flanker/flankerR.dds' not found (looked in sprites/ and in the game folder)
+  none
 
 WHAT EACH UNIT DRAWS  ([UnitGraphics] = hull, [UnitGunGraphics] = gun)
   Launcher             hull = (original picture) gun = -
@@ -31,6 +31,7 @@ WHAT EACH UNIT DRAWS  ([UnitGraphics] = hull, [UnitGunGraphics] = gun)
   FlakTank             hull = FlakTank_Base      gun = -
   ScatterTank          hull = ScatterTank_Base   gun = ScatterTank_Gun
   Flanker              hull = Flanker            gun = -
+  Minelayer            hull = Minelayer          gun = -
   HoverTank            hull = HoverTank          gun = -
   Hurricane            hull = (original picture) gun = Hurricane_Gun
 
@@ -640,6 +641,7 @@ PICTURES LOADED FROM sprites.ini
   Flanker   (Flanker bomber (8 views x 3 frames, like the Ornithopter))
       Harkonnen  file for zoom 2
       Atreides   file for zoom 2
+      Ordos      file for zoom 2
       Fremen     file for zoom 2
       Corrino    file for zoom 2
       Mercenary  file for zoom 2
@@ -647,8 +649,17 @@ PICTURES LOADED FROM sprites.ini
       Richese    file for zoom 2
       Ecaz       file for zoom 2
       Novebruns  file for zoom 2
-      recolored by the game for: Ordos
-      faction pixels: unknown
+  Minelayer   (Minelayer (one piece, like the Quad))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
   MobileHowitzer   (Mobile Howitzer travel configuration (8 views))
       Harkonnen  file for zoom 2
       Atreides   file for zoom 2
@@ -923,6 +934,11 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   ScatterTank_Base       hull of Scatter Tank (8 views, tank scheme)
   ScatterTank_Gun        gun of Scatter Tank (8 views, drawn over the hull like the Tank gun)
   Flanker                Flanker bomber (8 views x 3 frames, like the Ornithopter)
+  Minelayer              Minelayer (one piece, like the Quad)
+  Mine                   a mine on the map (one picture)
+  Quarry                 ground after a quarry rift (horizontal sheet of up to 5 tiles with transparent parts: cut in rock, cut in sand, stone ridge, scree, cracks; missing tiles are drawn by the game)
+  QuarryRod              rod of the Novebruns palace in flight (16 views in one row like Bullet_LargeRocket; without it the game draws the rod)
+  Magma                  ground after a stone burner (horizontal sheet of up to 5 tiles: magma on rock, magma on sand, charred rock, obsidian, glowing veins with transparent background; missing tiles are drawn by the game)
   MobileHowitzer         Mobile Howitzer travel configuration (8 views)
   MobileHowitzer_Base    Mobile Howitzer deployed hull (8 views)
   MobileHowitzer_Gun     Mobile Howitzer deployed gun (8 views)
