@@ -32,10 +32,10 @@ WHAT EACH UNIT DRAWS  ([UnitGraphics] = hull, [UnitGunGraphics] = gun)
   ScatterTank          hull = ScatterTank_Base   gun = ScatterTank_Gun
   Flanker              hull = Flanker            gun = -
   Minelayer            hull = Minelayer          gun = -
-  HoverLauncher        hull = (original picture) gun = -
-  CombatTank           hull = (original picture) gun = -
-  ThermobaricLauncher  hull = (original picture) gun = -
-  VibroTank            hull = (original picture) gun = -
+  HoverLauncher        hull = HoverLauncher      gun = -
+  CombatTank           hull = CombatTank_Base    gun = CombatTank_Gun
+  ThermobaricLauncher  hull = ThermobaricLauncher_Base gun = -
+  VibroTank            hull = VibroTank          gun = -
   Minidrone            hull = (original picture) gun = -
   HoverTank            hull = HoverTank          gun = -
   Hurricane            hull = (original picture) gun = Hurricane_Gun
@@ -665,6 +665,61 @@ PICTURES LOADED FROM sprites.ini
       Richese    file for zoom 2
       Ecaz       file for zoom 2
       Novebruns  file for zoom 2
+  HoverLauncher   (Hover Launcher (one piece like the HoverTank; the launcher is HoverLauncher_Gun or part of this picture))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  CombatTank_Base   (hull of Combat Tank (8 views, tank scheme))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  CombatTank_Gun   (gun and rocket launcher of Combat Tank (8 views, drawn over the hull like the Tank gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  ThermobaricLauncher_Base   (Thermobaric Launcher (8 views; 'ThermobaricLauncher' is accepted as alias; the launcher is part of this picture or ThermobaricLauncher_Gun))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
+  VibroTank   (Vibro Tank (one piece, no turret, 8 views))
+      Harkonnen  file for zoom 2
+      Atreides   file for zoom 2
+      Ordos      file for zoom 2
+      Fremen     file for zoom 2
+      Corrino    file for zoom 2
+      Mercenary  file for zoom 2
+      Vernius    file for zoom 2
+      Richese    file for zoom 2
+      Ecaz       file for zoom 2
+      Novebruns  file for zoom 2
   MobileHowitzer   (Mobile Howitzer travel configuration (8 views))
       Harkonnen  file for zoom 2
       Atreides   file for zoom 2
@@ -944,7 +999,7 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   HoverLauncher_Gun      launcher of the Hover Launcher (8 views, drawn over the hull)
   CombatTank_Base        hull of Combat Tank (8 views, tank scheme)
   CombatTank_Gun         gun and rocket launcher of Combat Tank (8 views, drawn over the hull like the Tank gun)
-  ThermobaricLauncher_Base hull of Thermobaric Launcher (8 views, tank scheme)
+  ThermobaricLauncher_Base Thermobaric Launcher (8 views; 'ThermobaricLauncher' is accepted as alias; the launcher is part of this picture or ThermobaricLauncher_Gun)
   ThermobaricLauncher_Gun launcher of Thermobaric Launcher (8 views, drawn over the hull)
   VibroTank              Vibro Tank (one piece, no turret, 8 views)
   Minidrone              Minidrone (one piece, like the Quad)
