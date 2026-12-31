@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: dunelegacy 0.96.3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2013-02-17 01:13+0100\n"
-"PO-Revision-Date: 2026-11-28 15:00+0300\n"
+"PO-Revision-Date: 2026-12-31 10:30+0300\n"
 "Last-Translator: Richard Schaller <richard.schaller@gmx.de>\n"
 "Language-Team: Russian <>\n"
 "Language: ru\n"
@@ -174,6 +174,30 @@ msgstr "ENG"
 #: src/FileClasses/FileManager.cpp:108
 msgid "LanguagePakFiles"
 msgstr "ENGLISH.PAK,HARK.PAK,ATRE.PAK,ORDOS.PAK"
+
+# GR_MOD: campaigns of all factions
+msgid "House Vernius\nThe rulers of the machine world Ix build the most advanced technology of the Imperium. For them Arrakis is a source of money and a proving ground for new weapons."
+msgstr "Дом Верниус:\nПравители машинного мира Икс создают самую передовую технику Империи. Арракис для них - источник денег и полигон для нового оружия."
+
+# GR_MOD: campaigns of all factions
+msgid "House Richese\nRichese was once the leading technological power of the Imperium, until it had to give way to Ix. On Arrakis it seeks revenge and its former glory."
+msgstr "Дом Ричез:\nКогда-то Ричез был первой технологической державой Империи, но уступил это место Иксу. На Арракисе он ищет реванша и былой славы."
+
+# GR_MOD: campaigns of all factions
+msgid "House Ecaz\nEcaz is a green world of forests, famous for its fogwood, its art and its rare drugs. Its rulers have survived a long blood feud and know how to defend their interests."
+msgstr "Дом Эказ:\nЭказ - зелёный мир лесов, известный туманным деревом, искусством и редкими наркотиками. Его правители пережили долгую кровную вражду и умеют защищать свои интересы."
+
+# GR_MOD: campaigns of all factions
+msgid "House Novebruns\nMining is the business of House Novebruns. Wherever there is something to be dug out, its machines are the first to arrive, and it does not like to share the spice of Arrakis with anybody."
+msgstr "Дом Новебранс:\nДело Дома Новебранс - добыча ископаемых. Где есть что копать, его машины появляются первыми, и делиться спайсом Арракиса он ни с кем не намерен."
+
+# GR_MOD: campaigns of all factions
+msgid "The campaign of this house is not ready yet."
+msgstr "Кампания этого дома ещё не готова."
+
+# GR_MOD: campaigns of all factions
+msgid "Missing file:"
+msgstr "Нет файла:"
 
 #: src/FileClasses/TextManager.cpp:78
 msgid "@TEXTH.ENG|0#Description of House Harkonnen"
@@ -1083,7 +1107,7 @@ msgstr "Харвестер"
 
 #: src/Game.cpp:899
 msgid "@DUNE.ENG|124#full and awaiting pickup"
-msgstr " заполнен на %d%% и ждёт керриолл"
+msgstr " заполнен на %d%% и ждёт кэрриэлл"
 
 #: src/Game.cpp:901
 msgid "@DUNE.ENG|123#full and returning"
@@ -1099,7 +1123,7 @@ msgstr " заполнен на %d%%"
 
 #: src/Game.cpp:910
 msgid "@DUNE.ENG|128#empty and awaiting pickup"
-msgstr " пуст и ждёт керриолл"
+msgstr " пуст и ждёт кэрриэлл"
 
 #: src/Game.cpp:912
 msgid "@DUNE.ENG|127#empty and returning"
@@ -1386,6 +1410,14 @@ msgstr "Эти юниты доступны в космопорте. Указан
 msgid "Load Map"
 msgstr "Загрузить карту"
 
+# GR_MOD: map editor, missions of the campaigns
+msgid "Campaign"
+msgstr "Кампания"
+
+# GR_MOD: map editor, missions of the campaigns
+msgid "Missions of the campaigns (folder campaigns)"
+msgstr "Миссии кампаний (папка campaigns)"
+
 #: src/MapEditor/LoadMapWindow.cpp:72 src/Menu/CustomGameMenu.cpp:76
 msgid "SP User Maps"
 msgstr "Карты СП"
@@ -1588,7 +1620,7 @@ msgstr "Уровень 1:  Ветрогенератор, перерабатыв�
 
 #: src/MapEditor/MapSettingsWindow.cpp:232
 msgid "Level 2:  Radar, WOR, Silo, Trooper"
-msgstr "Уровень 2:  радар, WOR, силос, трупер"
+msgstr "Уровень 2:  радар, WOR, силос, труппер"
 
 #: src/MapEditor/MapSettingsWindow.cpp:233
 msgid "Level 3:  Light Factory, Trike"
@@ -1608,7 +1640,7 @@ msgstr "Уровень 6:  средняя РСЗО, ховер, мобильна
 
 #: src/MapEditor/MapSettingsWindow.cpp:237
 msgid "Level 7:  House IX, All Super Tanks, Ornithopter"
-msgstr "Уровень 7:  IX центр, все супер танки, орнитоптер"
+msgstr "Уровень 7:  центр IX, все супертанки, орнитоптер"
 
 #: src/MapEditor/MapSettingsWindow.cpp:238
 msgid "Level 8:  Palace, Trident"
@@ -1664,11 +1696,11 @@ msgstr "Случайное зерно:"
 
 #: src/MapEditor/NewMapWindow.cpp:133
 msgid "Rock:"
-msgstr "Скалы:"
+msgstr "Грунт:"
 
 #: src/MapEditor/NewMapWindow.cpp:146
 msgid "Spice:"
-msgstr "Спайс:"
+msgstr "Меланж:"
 
 #: src/MapEditor/NewMapWindow.cpp:223
 msgid "Create"
@@ -1719,7 +1751,7 @@ msgstr "Основные..."
 
 #: src/MapEditor/ReinforcementsWindow.cpp:65
 msgid "Reinforcements are brought by a carryall. Multiple reinforcements at the same time are combined."
-msgstr "Подкрепления доставляются керриоллом. Несколько подкреплений, прибывших одновременно, объединяются."
+msgstr "Подкрепления доставляются кэрриэллом. Несколько подкреплений, прибывших одновременно, объединяются."
 
 #: src/MapEditor/ReinforcementsWindow.cpp:81 src/MapEditor/TeamsWindow.cpp:72
 msgid "Move up"
@@ -1771,11 +1803,11 @@ msgstr "Тип команды"
 
 #: src/MapEditor/TeamsWindow.cpp:142
 msgid "Foot (Infantry, Troopers)"
-msgstr "Пехота (солдаты, штурмовики)"
+msgstr "Пехота (солдаты, трупперы)"
 
 #: src/MapEditor/TeamsWindow.cpp:143
 msgid "Wheeled (Trike, Raider, Quad)"
-msgstr "Колёсные (трицикл, рейдер, квад)"
+msgstr "Колёсные (трайк, рейдер, квад)"
 
 #: src/MapEditor/TeamsWindow.cpp:144
 msgid "Tracked (Tank, Launcher, Siege Tank,...)"
@@ -1783,7 +1815,7 @@ msgstr "Гусеничные (танк, ракетная установка, о�
 
 #: src/MapEditor/TeamsWindow.cpp:145
 msgid "Winged (Carryall, Ornithopter, Frigate)"
-msgstr "Летающие (керриолл, орнитоптер, фрегат)"
+msgstr "Летающие (кэрриэлл, орнитоптер, фрегат)"
 
 #: src/MapEditor/TeamsWindow.cpp:146
 msgid "Slither (Sandworm)"
@@ -2094,10 +2126,6 @@ msgstr "Отображение дальности"
 msgid "Damage Numbers"
 msgstr "Цифры урона"
 
-#: src/Menu/OptionsMenu.cpp:225
-msgid "Off"
-msgstr "Выкл."
-
 #: src/Menu/OptionsMenu.cpp:226
 msgid "All"
 msgstr "Все"
@@ -2291,7 +2319,7 @@ msgstr "Казармы WOR"
 
 #: src/sand.cpp:375
 msgid "@DUNE.ENG|195#Carryall"
-msgstr "Керриолл"
+msgstr "Кэрриэлл"
 
 #: src/sand.cpp:376
 msgid "@DUNE.ENG|217#Devastator"
@@ -2359,7 +2387,7 @@ msgstr "Солдат"
 
 #: src/sand.cpp:392
 msgid "@DUNE.ENG|205#Trooper"
-msgstr "Трупер"
+msgstr "Труппер"
 
 #: src/sand.cpp:393
 msgid "Sonic/Devast./Devia."
@@ -2371,7 +2399,7 @@ msgstr "Отряд солдат"
 
 #: src/sand.cpp:395
 msgid "@DUNE.ENG|201#Troopers"
-msgstr "Отряд труперов"
+msgstr "Отряд трупперов"
 
 #: src/sand.cpp:539
 msgid "top edge"
@@ -2439,11 +2467,11 @@ msgstr "Прибыл фрегат"
 
 #: src/structures/StarPort.cpp:399
 msgid "The order of the sold StarPort was moved to another StarPort"
-msgstr "Заказ был перенаправлен в другой Космопорт"
+msgstr "Заказ перенаправлен в другой космопорт"
 
 #: src/structures/StarPort.cpp:423
 msgid "Last StarPort sold: the order was cancelled without a refund"
-msgstr "Последний Космопорт был продан: заказ был отменен без возврата кредитов"
+msgstr "Последний космопорт продан: заказ отменён без возврата кредитов"
 
 #: src/structures/StarPort.cpp:613
 msgid "A Guild Frigate is coming to pick up your credits"
@@ -2451,7 +2479,7 @@ msgstr "Фрегат Гильдии прибудет за грузом с ваш
 
 #: src/structures/StarPort.cpp:651
 msgid "Carryalls will pick up your credits"
-msgstr "Кэрриолы перевезут груз с вашими кредитами"
+msgstr "Кэрриэллы перевезут груз с вашими кредитами"
 
 #: src/structures/StarPort.cpp:735
 msgid "Credits received from an ally:"
@@ -2475,15 +2503,11 @@ msgstr "Ремонт: "
 
 #: src/GameInterface.cpp:128
 msgid "Carryalls take damaged vehicles to the repair yard when their health is below this value (Off, 15%, 20%, 35%, 50%). Click to change."
-msgstr "Кэрриэлы доставляют поврежденные транспортные средства на ремонтную площадку, когда их здоровье становится ниже этого значения (выключено, 15%, 20%, 35%, 50%). Работает, только если у вас есть кэрриэлы. Нажмите, чтобы изменить."
+msgstr "Кэрриэллы отвозят повреждённую технику в ремонтную мастерскую, когда её здоровье ниже этого значения (выкл., 15%, 20%, 35%, 50%). Работает, только если у вас есть кэрриэллы. Нажмите, чтобы изменить."
 
 #: src/GameInterface.cpp:130
 msgid "Drop: "
 msgstr "Сброс: "
-
-#: src/GameInterface.cpp:130
-msgid "Back"
-msgstr "Вернуть"
 
 #: src/GameInterface.cpp:130
 msgid "Here"
@@ -2491,7 +2515,7 @@ msgstr "Оставить"
 
 #: src/GameInterface.cpp:132
 msgid "After the repair: Back = the Carryall takes the vehicle back to where it was picked up, Here = it stays at the repair yard. Click to change."
-msgstr "После ремонта: Вернуть = Кэрриэл доставит технику туда, откуда его забрали. Оставить = он останется на ремонтной площадке. Нажмите, чтобы изменить."
+msgstr "После ремонта: Назад = кэрриэлл отвезёт технику туда, откуда забрал. Оставить = она останется у ремонтной мастерской. Нажмите, чтобы изменить."
 
 #: src/GameInterface.cpp:146
 msgid "Power: "
@@ -2515,7 +2539,7 @@ msgstr "Харвестеры: "
 
 #: src/GameInterface.cpp:176
 msgid "Carryalls: "
-msgstr "Кэрриэлы: "
+msgstr "Кэрриэллы: "
 
 #: include/GUI/ObjectInterfaces/BuilderInterface.h:57
 msgid "Transfer $"
@@ -2543,11 +2567,11 @@ msgstr "Фрегат Гильдии (+25% наценки)"
 
 #: include/GUI/dune/StarPortTransferWindow.h:118
 msgid "Own Carryalls"
-msgstr "Собственные Кэрриэлы"
+msgstr "Собственные кэрриэллы"
 
 #: include/GUI/dune/StarPortTransferWindow.h:129
 msgid "Carryalls"
-msgstr "Кэрриэлы"
+msgstr "Кэрриэллы"
 
 #: include/GUI/dune/StarPortTransferWindow.h:151
 msgid "Send"
@@ -2555,7 +2579,7 @@ msgstr "Отправить"
 
 #: include/GUI/dune/StarPortTransferWindow.h:185
 msgid "This StarPort does not exist any more."
-msgstr "Этот Старпорт больше не существует."
+msgstr "Этот космопорт больше не существует."
 
 #: include/GUI/dune/StarPortTransferWindow.h:247
 msgid "Available:"
@@ -2567,7 +2591,7 @@ msgstr "кредиты"
 
 #: include/GUI/dune/StarPortTransferWindow.h:253
 msgid "No allied player with a StarPort."
-msgstr "Ни у одного союзного игрока нет Старпорта."
+msgstr "Ни у одного союзника нет космопорта."
 
 #: include/GUI/dune/StarPortTransferWindow.h:256
 msgid "Guild fee:"
@@ -2583,7 +2607,7 @@ msgstr "Фрегат Гильдии загрузит кредиты по при�
 
 #: include/GUI/dune/StarPortTransferWindow.h:259
 msgid "One Carryall carries up to"
-msgstr "Один кэрриэл вмещает до"
+msgstr "Один кэрриэлл вмещает до"
 
 #: include/GUI/dune/StarPortTransferWindow.h:259
 msgid "credits."
@@ -2591,7 +2615,7 @@ msgstr "кредиты."
 
 #: include/GUI/dune/StarPortTransferWindow.h:260
 msgid "Your Carryalls:"
-msgstr "Ваши кэрриэлы:"
+msgstr "Ваши кэрриэллы:"
 
 #: include/GUI/dune/StarPortTransferWindow.h:262
 msgid "Capacity:"
@@ -2654,7 +2678,6 @@ msgstr "Залп"
 
 msgid "Use all ready targeted palace abilities at once: click the centre of the area, the targets are spread around it"
 msgstr "Применить сразу все готовые прицельные абилки дворцов: укажите центр области, цели распределятся вокруг него"
-
 
 msgid "Automatic save failed!"
 msgstr "Не удалось сохранить карту автоматически!"
@@ -2719,12 +2742,6 @@ msgstr "вкл."
 msgid "off"
 msgstr "выкл."
 
-
-
-
-
-
-
 msgid "Cost"
 msgstr "Цена"
 
@@ -2746,7 +2763,7 @@ msgstr "Дальность"
 # Empty msgstr = the tooltip has no description.
 
 msgid "DESC_BARRACKS"
-msgstr "Готовят пехоту: солдат, труперов и особых бойцов Дома."
+msgstr "Готовят пехоту: солдат, трупперов и особых бойцов Дома."
 
 msgid "DESC_GUN_TURRET"
 msgstr "Дешёвая оборона от наземной техники. По воздуху не стреляет."
@@ -2803,7 +2820,7 @@ msgid "DESC_SPICE_SILO"
 msgstr "Увеличивает запас спайса, который может хранить база."
 
 msgid "DESC_SPICE_TRAP"
-msgstr "Сама собирает спайс из воздуха, без харвестеров. Повреждения и нехватка энергии снижают доход."
+msgstr "Сама собирает спайс из воздуха, без харвестеров. Повреждения, нехватка энергии и соседние ловушки снижают доход, песчаная буря повышает."
 
 msgid "DESC_STARPORT"
 msgstr "Заказ техники у Гильдии по меняющимся ценам. Груз доставляет фрегат."
@@ -2812,10 +2829,10 @@ msgid "DESC_WALL"
 msgstr "Преграждает путь наземным войскам и прикрывает базу."
 
 msgid "DESC_WINDTRAP"
-msgstr "Снабжает базу энергией. При повреждении даёт меньше."
+msgstr "Снабжает базу энергией. При повреждении даёт меньше. На краю песчаной бури работает лучше обычного, в её центре хуже."
 
 msgid "DESC_WOR"
-msgstr "Готовит пехоту: солдат, труперов и особых бойцов Дома."
+msgstr "Готовит пехоту: солдат, трупперов и особых бойцов Дома."
 
 msgid "DESC_ARC_TANK"
 msgstr "Бьёт молнией, которая перескакивает на соседние цели. Хорош против групп."
@@ -2830,7 +2847,7 @@ msgid "DESC_DEVASTATOR"
 msgstr "Тяжёлый и очень медленный танк с мощными пушками. Можно подорвать вручную, взрыв заденет всё вокруг."
 
 msgid "DESC_DEVIATOR"
-msgstr "Газовая ракета временно переманивает вражескую технику, а здания выводит из строя. Сам почти беззащитен."
+msgstr "Газовая ракета сводит технику с ума. На вашу сторону она не переходит.\n- Техника на время выходит из-под контроля и атакует всех подряд, своих и чужих\n- Заражается не каждая машина, харвестеры просто замирают\n- Пехоту газ травит\n- Заводы, ремонтная мастерская и дворец ненадолго останавливаются\n- Не действует на авиацию и червей"
 
 msgid "DESC_DOUBLE_TRIKE"
 msgstr "Прочнее обычного трайка, но медленнее. Хорош против пехоты."
@@ -2941,7 +2958,7 @@ msgid "DESC_SPEAR"
 msgstr "Рельсовая пушка пробивает все цели на линии огня. С каждой целью урон снижается."
 
 msgid "DESC_SUPER_HARVESTER"
-msgstr "Прочный харвестер с большим трюмом. Разгружается только на тяжёлой переработке, керриоллы его не возят."
+msgstr "Прочный харвестер с большим трюмом. Разгружается только на тяжёлой переработке, кэрриэллы его не возят."
 
 msgid "DESC_TANK"
 msgstr "Универсальная боевая машина. Хорош против техники, слабее против пехоты."
@@ -3021,7 +3038,6 @@ msgstr "Средний урон"
 
 msgid "Download"
 msgstr "Загрузки карт"
-
 
 # GR_MOD: options in tabs and the menu "Keys"
 msgid "(logs/performance_log.txt)"
@@ -3222,7 +3238,6 @@ msgstr "«%s» = %s (снята с «%s»)"
 msgid "\"%s\": no key."
 msgstr "«%s»: без клавиши."
 
-
 # GR_MOD: options (sliders, sound), music player
 msgid "Briefing Atreides"
 msgstr "Брифинг Атрейдесов"
@@ -3323,7 +3338,6 @@ msgstr "Графика"
 msgid "Volume"
 msgstr "Громкость"
 
-
 # GR_MOD: damage of shotguns and flak in the tooltip
 msgid "pellets"
 msgstr "дроб."
@@ -3340,11 +3354,9 @@ msgstr "Урон ядра"
 msgid "Flak chunks"
 msgstr "Осколки"
 
-
 # GR_MOD: Death Hand icon
 msgid "Death Hand Icon Size"
 msgstr "Значок Death Hand"
-
 
 # GR_MOD: statistics of the teams
 msgid "Team statistics"
@@ -3613,7 +3625,7 @@ msgid "Base"
 msgstr "База"
 
 msgid "MCV"
-msgstr "MCV"
+msgstr "МСБ"
 
 msgid "Start with"
 msgstr "Старт"
@@ -3667,7 +3679,7 @@ msgid "Harv."
 msgstr "Харв."
 
 msgid "Carr."
-msgstr "Керр."
+msgstr "Кэрр."
 
 msgid "Combat"
 msgstr "Боевые"
@@ -3752,6 +3764,45 @@ msgid "Delete everything in the folder logs?"
 msgstr "Удалить всё содержимое папки logs?"
 
 # GR_MOD: mines
+msgid "Hover Launcher"
+msgstr "Ховер-ракетница"
+
+msgid "Combat Tank"
+msgstr "Комбат-танк"
+
+msgid "Combat Tank Rockets"
+msgstr "Ракетница комбат-танка"
+
+msgid "Thermobaric Launcher"
+msgstr "Термобарическая установка"
+
+msgid "Vibro Tank"
+msgstr "Вибротанк"
+
+msgid "Minidrone"
+msgstr "Минидрон"
+
+msgid "Rockets"
+msgstr "Ракеты"
+
+msgid "Hacking power"
+msgstr "Сила взлома"
+
+msgid "Limit"
+msgstr "Предел"
+
+msgid "The limit of minidrones is reached."
+msgstr "Достигнут предел минидронов."
+
+msgid "Minidrones are hacking our vehicle!"
+msgstr "Минидроны взламывают нашу технику!"
+
+msgid "Minidrones have captured our vehicle!"
+msgstr "Минидроны захватили нашу технику!"
+
+msgid "Vehicle captured"
+msgstr "Техника захвачена"
+
 msgid "Minelayer"
 msgstr "Заградитель"
 
@@ -3763,3 +3814,311 @@ msgstr "Заградителю негде взять мины."
 
 msgid "The limit of mines is reached."
 msgstr "Достигнут предел числа мин."
+
+# GR_MOD: bounty hunters, quarry rift, sandstorms
+msgid "Bounty hunters are landing"
+msgstr "Высаживаются охотники за головами"
+
+msgid "The ground is cracking: quarry rift!"
+msgstr "Земля трескается: карьерный разрез!"
+
+msgid "A sandstorm is approaching!"
+msgstr "Приближается песчаная буря!"
+
+msgid "A great sandstorm is approaching!"
+msgstr "Приближается великая песчаная буря!"
+
+msgid "Sandstorms"
+msgstr "Песчаные бури"
+
+msgid "If not checked there are no sandstorms, and windtraps and spice traps always have an efficiency of 100%."
+msgstr "Если выключено, бурь нет, а КПД ветрогенераторов и ловушек спайса всегда 100%."
+
+msgid "Efficiency"
+msgstr "КПД"
+
+msgid "Storm frequency"
+msgstr "Частота бурь"
+
+msgid "Few storms"
+msgstr "Редко"
+
+msgid "Medium storms"
+msgstr "Средне"
+
+msgid "Frequent storms"
+msgstr "Часто"
+
+# GR_MOD: map editor: grounds and mines
+msgid "Mine"
+msgstr "Мина"
+
+msgid "Glowing veins (rock)"
+msgstr "Раскалённые жилы (камень)"
+
+msgid "Magma (rock)"
+msgstr "Магма (камень)"
+
+msgid "Charred rock"
+msgstr "Обугленный камень"
+
+msgid "Glowing veins (sand)"
+msgstr "Раскалённые жилы (песок)"
+
+msgid "Magma (sand)"
+msgstr "Магма (песок)"
+
+msgid "Obsidian"
+msgstr "Обсидиан"
+
+msgid "Rock below blown sand"
+msgstr "Скала, засыпанная песком"
+
+msgid "Stones (rock)"
+msgstr "Камни (скала)"
+
+msgid "Boulders (rock)"
+msgstr "Булыжники (скала)"
+
+msgid "Quarry cut (rock)"
+msgstr "Карьерный разрез (скала)"
+
+msgid "Stones (sand)"
+msgstr "Камни (песок)"
+
+msgid "Boulders (sand)"
+msgstr "Булыжники (песок)"
+
+msgid "Quarry cut (sand)"
+msgstr "Карьерный разрез (песок)"
+
+# GR_MOD: description of the Minelayer (production list)
+msgid "DESC_HOVER_LAUNCHER"
+msgstr "Парит над горами, техникой, стенами и турелями. Ракеты сами наводятся на цель."
+
+msgid "DESC_COMBAT_TANK"
+msgstr "Танк с двумя оружиями. Ракетница стреляет отдельно от пушки, на ходу и по авиации."
+
+msgid "DESC_THERMOBARIC_LAUNCHER"
+msgstr "Взрыв накрывает цель и четыре соседних тайла, земля на них горит. Страшен для пехоты и зданий."
+
+msgid "DESC_VIBRO_TANK"
+msgstr "Бьёт вибрацией всё вокруг себя, сам от неё не страдает.\n- Стреляет и на ходу\n- Задевает своих"
+
+msgid "DESC_MINIDRONE"
+msgstr "Одноразовый паук, захватывает технику.\n- Чем дороже и целее машина, тем больше нужно дронов\n- Нужно успеть, пока взлом не сбросился\n- Гибнущий дрон бьёт соседних разрядом"
+
+msgid "DESC_MINELAYER"
+msgstr "Ставит скрытые мины на пути врага. Сам не вооружён.\n- Мины пополняет за кредиты, обычно у лёгкой фабрики\n- Опустев, сам едет за новыми"
+
+# GR_MOD: descriptions of the palace abilities (tooltip of the ability icon).
+# The first line is the name, a line that begins with "- " is a point of the list, \n starts a new line.
+# {name} is replaced by the value of PalaceSpecialWeapons.ini or ObjectData.ini. A line whose value is switched off there
+# is not shown; {?name} is such a condition without showing the value. {cooldown} works for all abilities.
+# Without a translation the tooltip only shows "Palace ability".
+msgid "DESC_ABILITY_HARKONNEN"
+msgstr "Рука Смерти\n"
+"Баллистическая ракета по выбранной точке. Противник слышит предупреждение о пуске.\n"
+"- Урон: {damage} за каждую клетку взрыва\n"
+"- Радиус взрыва: {radius} кл.\n"
+"- Может отклониться от цели на {scatter} кл.\n"
+"- Задевает и своих, по авиации не бьёт\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_ATREIDES"
+msgstr "Налёт фланкеров\n"
+"Бомбардировщики прилетают с ближайшего к дворцу края карты и сами выбирают цели.\n"
+"- Фланкеров: {count}\n"
+"- Бомб за заход: {bombs}, урон каждой: {damage}\n"
+"- Приказов не слушаются\n"
+"- {?forever}Бомбят, пока их не собьют\n"
+"- Улетают через {duration} сек\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_ORDOS"
+msgstr "Диверсант\n"
+"Подрывник появляется в случайном месте карты и сам идёт к ближайшему зданию врага.\n"
+"- Диверсантов: {count}\n"
+"- Здание, до которого он дошёл, уничтожается целиком\n"
+"- Невидим, пока враг не окажется в {detection} кл. от него\n"
+"- Ему можно приказать выбрать другую цель\n"
+"- Гибнет при подрыве\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_FREMEN"
+msgstr "Зов червя\n"
+"Призывает песчаного червя, которым вы управляете.\n"
+"- Появляется на ближайшем песке в пределах {search} кл. от точки\n"
+"- Глотает технику и пехоту целиком\n"
+"- Съев юнитов на {satietyhp} HP, уходит под землю и больше не подчиняется\n"
+"- Съев юнитов: {satietyunits}, уходит под землю и больше не подчиняется\n"
+"- Одновременно призванных червей: до {max}\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_CORRINO"
+msgstr "Имперский десант\n"
+"Кэрриэллы высаживают пехоту и технику рядом с выбранной точкой.\n"
+"- Отряд случайный, вариантов: {templates}\n"
+"- Высадка не ближе {distance} кл. от вражеских зданий, если есть место\n"
+"- Каждая высокотехнологичная фабрика после первой: пехоты +{infantry}%, техники +{vehicles}%\n"
+"- Десант сразу под вашим управлением\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_MERCENARY"
+msgstr "Контракт на головы\n"
+"Помечает врагов в области. За каждую уничтоженную цель вам платят, кто бы её ни уничтожил.\n"
+"- Радиус: {radius} кл., действует {duration} сек\n"
+"- Награда: {reward}% от цены цели\n"
+"- За особо ценные цели: до {maxreward}%\n"
+"- Ваши войска атакуют помеченных даже в тумане войны\n"
+"- Через {delay} сек высаживаются охотники (групп: {hunters}) и сами идут за целями\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_VERNIUS"
+msgstr "Дуговой удар\n"
+"Молния бьёт в выбранную точку и расходится цепями по врагам.\n"
+"- Урон в центре: {damage}, радиус {radius} кл.\n"
+"- Дуги: до {targets} целей в радиусе {arcradius} кл., урон {arcdamage}\n"
+"- Каждая дуга перескакивает дальше до {jumps} раз\n"
+"- Производство и ветрогенераторы отключаются на {disable} сек\n"
+"- Достаёт авиацию, своих не задевает\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_RICHESE"
+msgstr "Имплозия нулевого поля\n"
+"Поле сжимается в выбранной точке, а затем волна энергии расходится от центра.\n"
+"- Радиус: {radius} кл.\n"
+"- Урон за всё время сжатия: {damage} в центре, {edgedamage} на краю\n"
+"- Начинается через {delay} сек, длится {duration} сек\n"
+"- Здание получает урон за каждую накрытую клетку\n"
+"- Притягивает юнитов к центру в радиусе {pullradius} кл.\n"
+"- Волна: радиус {waveradius} кл., урон {wavedamage} в центре, {waveedgedamage} на краю\n"
+"- Волна отбрасывает юнитов на расстояние до {push} кл.\n"
+"- Задевает всех: своих, врагов и авиацию\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_ECAZ"
+msgstr "Камнежог\n"
+"Безоружный фланкер вылетает из дворца, сбрасывает камнежог на цель и улетает за карту.\n"
+"- Прочность фланкера: {delivery} HP. Сбитый по пути роняет бомбу там, где упал\n"
+"- Пехота в радиусе {infantryradius} кл. гибнет сразу\n"
+"- Жар в радиусе {heatradius} кл.: юнитам до {heatunits} урона, зданиям до {heatstructures}\n"
+"- Магма: радиус {magmaradius} кл., каждая клетка держится {magmatime} сек\n"
+"- На магме юниты теряют {magmadamage} HP в секунду\n"
+"- Магма замедляет на {slowdown}%\n"
+"- Опасна и для своих, авиацию не задевает\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "DESC_ABILITY_NOVEBRUNS"
+msgstr "Карьерный разрез\n"
+"Дворец выпускает кинетический стержень. От места удара цепочка подрывов вскрывает ров, он тянется дальше по направлению полёта.\n"
+"- Стержней за один пуск: {rods}\n"
+"- Длина: {length} кл., ширина: {width} кл.\n"
+"- Первый взрыв через {warning} сек после удара, до этого видны трещины\n"
+"- Пехота на линии гибнет, технике {vehicledamage} урона\n"
+"- Зданию {structuredamage} урона за каждую клетку на линии\n"
+"- Ров не пропускает технику\n"
+"- {?passages}Кое-где в нём остаются проезды\n"
+"- На песке ров заносит через {sandtime} сек\n"
+"- Задевает и своих\n"
+"- Перезарядка: {cooldown} мин"
+
+msgid "New units leave the factory in HUNT mode"
+msgstr "Новые юниты выезжают с завода в режиме охоты"
+
+msgid "Caravan"
+msgstr "Караван"
+
+msgid "There are more teams than factions!\nOnly allies can play the same faction."
+msgstr "Команд больше, чем фракций!\nОдну фракцию могут играть только союзники."
+
+msgid "Skip"
+msgstr "Пропустить"
+
+msgid "Understood"
+msgstr "Понятно"
+
+msgid "Black vehicles in the desert"
+msgstr "Чёрные машины в пустыне"
+
+msgid "Commander, our lookouts report a black column. These are smugglers. They serve no House and carry spice past the Guild, from one edge of the desert to the other. They do not care who wins this war. All they want is to deliver their cargo."
+msgstr "Командир, наблюдатели сообщают о чёрной колонне. Это контрабандисты. Они не служат ни одному Дому и везут спайс в обход Гильдии, от одного края пустыни к другому. Им всё равно, кто победит в этой войне. Им нужно одно: довезти груз."
+
+msgid "A scout drives ahead, the trucks follow, the escort covers their flanks. The column is as fast as its slowest truck. They go around all bases and prefer rock, because no worm can reach them there. On rock they also rest and wait for storms to pass."
+msgstr "Впереди идёт разведчик, за ним грузовики, по бокам охрана. Скорость колонны равна скорости самого медленного грузовика. Они обходят все базы и держатся скал, потому что там их не достанет червь. На скалах они отдыхают и пережидают бури."
+
+msgid "The decision is yours, Commander. Let them pass and they will not touch us: they never shoot first, and our troops do not open fire on them without an order. To attack, select your units and right-click a black vehicle."
+msgstr "Решать вам, командир. Пропустите их, и они нас не тронут: первыми они не стреляют, а наши войска не откроют по ним огонь без приказа. Чтобы напасть, выделите юнитов и щёлкните правой кнопкой по чёрной машине."
+
+msgid "Every truck carries %d spice."
+msgstr "Каждый грузовик везёт %d спайса."
+
+msgid "Think about the price. The escort will answer our first shot."
+msgstr "Подумайте о цене. Охрана ответит на первый же наш выстрел."
+
+msgid "The trucks will run for the closest edge of the map."
+msgstr "Грузовики бросятся к ближайшему краю карты."
+
+msgid "The cargo spills only on sand, and a harvester has to collect it before the neighbours do."
+msgstr "Груз высыпается только на песок, и харвестер должен собрать его раньше соседей."
+
+msgid "If a single vehicle escapes, they will remember us, and the next caravans will be guarded better. If none escapes, nobody will ever know."
+msgstr "Если уйдёт хоть одна машина, нас запомнят, и следующие караваны будут охранять лучше. Если не уйдёт никто, об этом никто не узнает."
+
+msgid "The caravan has stopped"
+msgstr "Караван остановился"
+
+msgid "The smugglers rest on the rock, Commander. This takes about %d seconds, then they drive on. A standing column is an easy target, but think of the cargo: spice that falls on rock is lost. For a robbery it is better to wait until the trucks are on sand."
+msgstr "Контрабандисты устроили привал на скалах, командир. Примерно через %d секунд они поедут дальше. Стоящая колонна кажется лёгкой целью, но подумайте о грузе: спайс, упавший на скалы, пропадёт. Для грабежа лучше дождаться, пока грузовики выедут на песок."
+
+msgid "We have attacked the caravan"
+msgstr "Мы напали на караван"
+
+msgid "There is no way back, Commander: until this caravan has left, its escort shoots at us. Our allies are not concerned."
+msgstr "Назад пути нет, командир: пока этот караван не уйдёт, его охрана будет стрелять по нам. Наших союзников это не касается."
+
+msgid "The trucks are turning to the closest edge of the map. Cut off their way and stop them on sand."
+msgstr "Грузовики поворачивают к ближайшему краю карты. Перережьте им путь и остановите на песке."
+
+msgid "Leave no witnesses if you want to keep our name clean."
+msgstr "Не оставляйте свидетелей, если хотите сохранить наше доброе имя."
+
+msgid "The cargo is on the sand"
+msgstr "Груз на песке"
+
+msgid "The truck is destroyed and %d spice lies on the sand. It is not ours yet: send a harvester and cover it. Everybody who sees this field can take it, and worms hunt harvesters on open sand."
+msgstr "Грузовик уничтожен, на песке лежит %d спайса. Он ещё не наш: пошлите харвестер и прикройте его. Забрать спайс может любой, кто увидит это поле, а черви охотятся на харвестеры на открытом песке."
+
+msgid "The cargo is lost"
+msgstr "Груз пропал"
+
+msgid "The truck exploded on rock, Commander. The spice is gone, there is nothing to collect. Stop the next one on sand."
+msgstr "Грузовик взорвался на скалах, командир. Спайс пропал, собирать нечего. Следующий останавливайте на песке."
+
+msgid "They will remember us"
+msgstr "Нас запомнили"
+
+msgid "Some of the smugglers got away, Commander. Now they know who robbed them."
+msgstr "Часть контрабандистов ушла, командир. Теперь они знают, кто на них напал."
+
+msgid "The next caravans will have a stronger escort, for us and for everybody else."
+msgstr "Следующие караваны пойдут с усиленной охраной, и не только для нас, а для всех."
+
+msgid "They will also keep a greater distance from our bases if they find another way."
+msgstr "Наши базы они теперь будут обходить ещё дальше, если найдут другую дорогу."
+
+msgid "No witnesses"
+msgstr "Свидетелей нет"
+
+msgid "Nobody of the caravan got away. The desert has swallowed them, and the smugglers do not know whom to blame. The next caravan will come as if nothing had happened."
+msgstr "Из каравана не ушёл никто. Пустыня поглотила их, и контрабандисты не знают, кого винить. Следующий караван придёт как ни в чём не бывало."
+
+msgid "Somebody is robbing the caravan"
+msgstr "Караван грабят"
+
+msgid "%s has attacked the smugglers, Commander. This is not our fight: the escort shoots only at the attacker. But spilled spice belongs to whoever collects it first. A harvester with some cover could make a profit here."
+msgstr "На контрабандистов напал дом %s, командир. Это не наш бой: охрана стреляет только по нападавшему. Но рассыпанный спайс достанется тому, кто первым его соберёт. Харвестер с прикрытием мог бы здесь поживиться."
+
+# GR_MOD: kinetic rods of the Novebruns palace
+msgid "Kinetic rods are approaching: quarry rift!"
+msgstr "К нам летят кинетические стержни: карьерный разрез!"

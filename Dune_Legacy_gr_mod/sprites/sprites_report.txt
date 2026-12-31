@@ -32,6 +32,11 @@ WHAT EACH UNIT DRAWS  ([UnitGraphics] = hull, [UnitGunGraphics] = gun)
   ScatterTank          hull = ScatterTank_Base   gun = ScatterTank_Gun
   Flanker              hull = Flanker            gun = -
   Minelayer            hull = Minelayer          gun = -
+  HoverLauncher        hull = (original picture) gun = -
+  CombatTank           hull = (original picture) gun = -
+  ThermobaricLauncher  hull = (original picture) gun = -
+  VibroTank            hull = (original picture) gun = -
+  Minidrone            hull = (original picture) gun = -
   HoverTank            hull = HoverTank          gun = -
   Hurricane            hull = (original picture) gun = Hurricane_Gun
 
@@ -355,7 +360,7 @@ PICTURES LOADED FROM sprites.ini
   RockDamage
       Harkonnen  file for zoom 2
       recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
-      faction pixels: 504  -> OK
+      faction pixels: 325  -> OK
   SandDamage
       Harkonnen  file for zoom 2
       recolored by the game for: Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
@@ -935,6 +940,14 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   ScatterTank_Gun        gun of Scatter Tank (8 views, drawn over the hull like the Tank gun)
   Flanker                Flanker bomber (8 views x 3 frames, like the Ornithopter)
   Minelayer              Minelayer (one piece, like the Quad)
+  HoverLauncher          Hover Launcher (one piece like the HoverTank; the launcher is HoverLauncher_Gun or part of this picture)
+  HoverLauncher_Gun      launcher of the Hover Launcher (8 views, drawn over the hull)
+  CombatTank_Base        hull of Combat Tank (8 views, tank scheme)
+  CombatTank_Gun         gun and rocket launcher of Combat Tank (8 views, drawn over the hull like the Tank gun)
+  ThermobaricLauncher_Base hull of Thermobaric Launcher (8 views, tank scheme)
+  ThermobaricLauncher_Gun launcher of Thermobaric Launcher (8 views, drawn over the hull)
+  VibroTank              Vibro Tank (one piece, no turret, 8 views)
+  Minidrone              Minidrone (one piece, like the Quad)
   Mine                   a mine on the map (one picture)
   Quarry                 ground after a quarry rift (horizontal sheet of up to 5 tiles with transparent parts: cut in rock, cut in sand, stone ridge, scree, cracks; missing tiles are drawn by the game)
   QuarryRod              rod of the Novebruns palace in flight (16 views in one row like Bullet_LargeRocket; without it the game draws the rod)
@@ -961,3 +974,15 @@ PICTURE NAMES THAT CAN BE USED IN sprites.ini  ( <Picture> <House> <Zoom 0-2> = 
   Fremen_Shooter         Fremen Shooter (infantry sheet, 4 columns x 3 rows)
 
 HOUSE NAMES: Harkonnen, Atreides, Ordos, Fremen, Corrino, Mercenary, Vernius, Richese, Ecaz, Novebruns
+
+HERALDS  ([Heralds] <House> = <file>, best size 166x182; a house without a line keeps the built-in herald)
+  campaigns.ini: campaigns/harkonnen/../../sprites/heralds/harkonnen.dds : loaded, 83x91
+  campaigns.ini: campaigns/atreides/../../sprites/heralds/atreides.dds : loaded, 83x91
+  campaigns.ini: campaigns/ordos/../../sprites/heralds/ordos.dds : loaded, 83x91
+  campaigns.ini: campaigns/fremen/../../sprites/heralds/fremen.dds : loaded, 82x91
+  campaigns.ini: campaigns/corrino/../../sprites/heralds/corrino.dds : loaded, 83x91
+  campaigns.ini: campaigns/mercenary/../../sprites/heralds/mercenary.dds : loaded, 83x91
+  campaigns.ini: campaigns/vernius/../../sprites/heralds/vernius.dds : loaded, 82x91
+  campaigns.ini: campaigns/richese/../../sprites/heralds/richese.dds : loaded, 82x91
+  campaigns.ini: campaigns/ecaz/../../sprites/heralds/ecaz.dds : loaded, 82x91
+  campaigns.ini: campaigns/novebruns/../../sprites/heralds/novebruns.dds : loaded, 82x91
